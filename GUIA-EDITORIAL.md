@@ -19,7 +19,7 @@ Esta guía la sigue la tarea automática de cada domingo, y sirve también para 
 - Español de Chile, claro y directo. El público **no** es experto en economía: cero jerga técnica, sin siglas sin explicar y pocas cifras. Lo que importa es "qué significa para un dirigente".
 - Tono serio y responsable, sin consignas ni adjetivos panfletarios. El análisis puede ser crítico, pero siempre debe estar respaldado por datos o hechos verificables.
 - Pieza de libre distribución para gremios de distintas sensibilidades: no tomar partido por partidos ni por figuras. Describir lo que hacen el Gobierno, la oposición y el Congreso, y explicar qué implica para los trabajadores.
-- **Toda cifra debe tener fuente** (INE, Banco Central, Dipres, Senado o Cámara, encuestas con nombre y fecha, prensa identificada). Si un dato no se pudo confirmar, no se pone. Se usa la cifra exacta, no aproximaciones del tipo "algo más de".
+- **Toda cifra debe tener fuente** (INE, Banco Central, Dipres, Senado o Cámara, encuestas con nombre y fecha, prensa identificada). **Los datos se toman de la fuente primaria** (el comunicado del INE o del Banco Central, el informe de la encuestadora, el comunicado oficial de la organización), no de la prensa que los reproduce; la prensa se cita solo si no hay fuente primaria disponible. Si un dato no se pudo confirmar, no se pone. Se usa la cifra exacta, no aproximaciones del tipo "algo más de".
 - **Comparar peras con peras:** no mezclar inflación promedio anual con inflación a diciembre, ni cifras nominales con reales, sin aclararlo.
 - Fechas: "9 nov" o "9–12 nov" en el carrusel, y "9 de noviembre" en el sitio.
 

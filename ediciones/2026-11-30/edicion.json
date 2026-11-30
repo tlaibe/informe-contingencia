@@ -128,17 +128,17 @@
     "pregunta": "¿Cuánto desempleo hay?",
     "valor": "10,0%",
     "semaforo": "rojo",
-    "estado": "Máximo en cinco años",
-    "texto": "Sube 1,6 puntos en un año y entre las mujeres llega a 10,7%. Son 1.036.291 personas sin trabajo.",
+    "estado": "Llega a dos dígitos",
+    "texto": "Sube 1,6 puntos en un año y entre las mujeres llega a 10,7%. Las personas desocupadas aumentan 19,7%.",
     "fuente": "INE, desempleo ago–oct (27 nov)"
    },
    {
     "pregunta": "¿Cómo va la industria?",
     "valor": "-3,3%",
     "semaforo": "rojo",
-    "estado": "Cae más de lo esperado",
-    "texto": "La producción industrial de octubre cayó 3,3% en un año; se esperaba -2,9%. El comercio bajó 1,7%.",
-    "fuente": "Bloomberg Línea con datos oficiales (30 nov)"
+    "estado": "Cae en un año",
+    "texto": "La producción industrial de octubre cayó 3,3% en un año: la minería bajó 5,9% y la manufactura 2,1%.",
+    "fuente": "INE, producción industrial octubre (30 nov)"
    },
    {
     "pregunta": "¿Más empleo informal?",
@@ -154,11 +154,11 @@
     "semaforo": "rojo",
     "estado": "Las ve graves",
     "texto": "Las considera graves o muy graves. El 82% cree que falta financiamiento estatal.",
-    "fuente": "Encuesta UNAB-Ipsos, vía La Tercera (24 nov)"
+    "fuente": "Encuesta Nacional de Salud UNAB-Ipsos (24 nov)"
    }
   ],
-  "sintesis": "El desempleo llegó a 10% y la industria y el comercio cayeron en octubre. En salud, 9 de cada 10 personas ven graves las listas de espera y la mayoría cree que faltan recursos.",
-  "fuentes": "INE, Bloomberg Línea y UNAB-Ipsos"
+  "sintesis": "El desempleo llegó a 10% y la producción industrial cayó en octubre, con la minería a la cabeza. En salud, 9 de cada 10 personas ven graves las listas de espera y la mayoría cree que faltan recursos.",
+  "fuentes": "INE y Encuesta Nacional de Salud UNAB-Ipsos"
  },
  "noticias": [
   {
@@ -301,10 +301,10 @@
   {
    "fecha": "2026-11-30",
    "tema": "Economía",
-   "medio": "Bloomberg Línea",
-   "titulo": "Economía de Chile profundiza su contracción en octubre por caída de la industria y el comercio",
-   "resumen": "Producción industrial -3,3% y manufactura -2,1% en un año; las ventas minoristas crecieron 2,2%.",
-   "url": "https://www.bloomberglinea.com/latinoamerica/chile/economia-de-chile-profundiza-su-contraccion-en-octubre-por-caida-de-la-industria-y-el-comercio/"
+   "medio": "INE",
+   "titulo": "Índice de Producción Industrial disminuyó 3,3% interanualmente en octubre de 2026",
+   "resumen": "Minería -5,9%, manufactura -2,1% y electricidad, gas y agua +0,8% en doce meses.",
+   "url": "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/11/30/%C3%ADndice-de-producci%C3%B3n-industrial-disminuy%C3%B3-3-3-interanualmente-en-octubre-de-2026"
   },
   {
    "fecha": "2026-11-26",
