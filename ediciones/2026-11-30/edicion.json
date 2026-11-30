@@ -22,14 +22,14 @@
     "texto": "El Senado aprobó el informe de la comisión mixta 44 a 4 y la Cámara 113 a 9. La mixta repuso Agricultura y $131.008 millones para programas de empleo del Sence (Emol, Meganoticias, 25 nov)."
    },
    {
-    "cifra": "3 a 2",
-    "etiqueta": "aprobó la comisión",
-    "titulo": "Acusación contra Rabat",
-    "texto": "La Cámara vota hoy la acusación contra el ministro de Justicia por rebajas de condena. La comisión la aprobó 3 a 2. Si pasa, Rabat queda suspendido y decide el Senado (Emol, BioBioChile, 30 nov)."
+    "cifra": "75 votos",
+    "etiqueta": "no bastaron",
+    "titulo": "Rabat sigue en Justicia",
+    "texto": "La Cámara rechazó la acusación: 75 a favor, 69 en contra y 9 abstenciones. Se necesitaban 77, la mayoría de los presentes. El PDG se dividió: 9 a favor, 2 en contra y 3 abstenciones (30 nov)."
    }
   ],
   "cierre_titulo": "Lo clave de la semana",
-  "cierre": "El Gobierno cerró el Presupuesto, la Sala Cuna y el reajuste, pero enfrenta hoy la acusación contra Rabat. Y con desempleo de 10%, la renovación de contratas es el frente de diciembre."
+  "cierre": "El Gobierno cerró el Presupuesto, la Sala Cuna y el reajuste, y Rabat sobrevivió a la acusación. Pero con desempleo de 10%, la renovación de contratas es el frente de diciembre."
  },
  "frentes": [
   {
@@ -67,23 +67,6 @@
    }
   },
   {
-   "id": "ac-rabat",
-   "frente": "Acusación constitucional contra el ministro Rabat",
-   "pasos": "Presentación|Comisión revisora|Sala de la Cámara|Senado",
-   "paso_actual": 3,
-   "en_que_va": "Diez diputados de oposición presentaron el 12 de noviembre una acusación contra el ministro de Justicia, Fernando Rabat, con tres capítulos: rebajas de condena a 56 condenados por delitos sexuales contra menores, rebajas a tres condenados por crímenes de lesa humanidad y entrega de información errónea o incompleta al Congreso (Emol, BioBioChile, CNN Chile). La comisión revisora la aprobó el viernes 27 por 3 votos a 2; su recomendación no obliga a la Sala (Emol, CNN Chile).",
-   "que_viene": "La Sala de la Cámara la vota este lunes 30 de noviembre; la votación se estimaba entre las 18:00 y las 20:00 (T13). Se aprueba por mayoría simple de los presentes: con 155 diputados, 78 votos (Emol). Si se aprueba, Rabat queda suspendido y el Senado decide; si el Senado lo declara culpable, queda destituido e inhabilitado por cinco años (CNN Chile).",
-   "que_hacer": "Seguir el resultado y su efecto en la relación del Gobierno con el Congreso en diciembre, cuando se tramita el reajuste.",
-   "detalle": "El PNL (ocho diputados) anunció voto en contra; el PDG, con 15 diputados, dio libertad de acción (T13, CNN Chile, Emol). En la comisión, el diputado Raúl Soto dijo que Justicia entregó más de 1.800 decretos de rebaja de condena firmados en ocho meses, no todos por delitos sexuales (Emol). La defensa, a cargo de Juan Ignacio Piña, sostiene que se trata de una discusión de interpretación de la ley (Emol, CNN Chile).",
-   "carrusel": {
-    "titulo": "Acusación contra Rabat",
-    "etiqueta": "Sala de la Cámara",
-    "color": "naranjo",
-    "texto": "La Cámara vota hoy la acusación al ministro de Justicia por rebajas de condena. La comisión la aprobó **3 a 2**. Se necesita mayoría de los presentes: **78 votos** si asisten 155.",
-    "proximo": "votación en Sala, lun 30 nov"
-   }
-  },
-  {
    "id": "sala-cuna",
    "frente": "Sala Cuna Universal",
    "pasos": "Senado|Comisión de Trabajo|Comisión de Hacienda|Sala de la Cámara|Tercer trámite en el Senado|Promulgación y Diario Oficial|Ley",
@@ -108,7 +91,24 @@
    "en_que_va": "El lunes 23 de noviembre la Cámara aprobó gran parte de los cambios del Senado y lo pendiente pasó a una comisión mixta, que despachó su informe el martes 24 (BioBioChile). El miércoles 25, la Cámara aprobó ese informe por 113 votos a favor, 9 en contra y 9 abstenciones (Meganoticias) y el Senado por 44 a 4 (Emol). El Presupuesto quedó despachado del Congreso, por $105,8 billones más US$6.297 millones (Meganoticias). La mixta repuso Agricultura por unanimidad, con $10.000 millones más para INDAP destinados a Prodesal y riego (El Desconcierto, Meganoticias), y $131.008 millones para programas de empleo del Sence (El Desconcierto). También repuso Interior, Cultura, Mujer y $1.879 millones para sitios de memoria (Emol, El Desconcierto).",
    "que_viene": "Debe ser promulgado y publicado en el Diario Oficial para regir desde el 1 de enero de 2027.",
    "que_hacer": "Revisar en el texto final qué pasó con los programas y servicios de cada gremio y preparar el seguimiento de su ejecución en 2027.",
-   "detalle": "En Educación se autorizó financiar 40.000 horas docentes; las otras 43.000, de un total de 83.000, se cubrirán con retiros de profesores e incentivos al retiro durante 2027 (El Desconcierto, T13). La reposición en Mujer no revierte el cierre de Prodemu, previsto para comienzos de 2027 (El Desconcierto). Se repuso el Subsidio de Protección del Patrimonio Familiar del Serviu y los gastos variables de la Ley de Seguridad Municipal (El Desconcierto, BioBioChile). Los recursos de los expresidentes pasan a la Segpres, con fiscalización de Contraloría (El Desconcierto, T13). En el Senado votaron en contra Karim Bianchi, Camila Flores, Alejandro Kusanovic y Vanessa Kaiser (Emol)."
+   "detalle": "En Educación se autorizó financiar 40.000 horas docentes; las otras 43.000, de un total de 83.000, se cubrirán con retiros de profesores e incentivos al retiro durante 2027 (El Desconcierto, T13). La reposición en Mujer no revierte el cierre de Prodemu, previsto para comienzos de 2027 (El Desconcierto). Se repuso el Subsidio de Protección del Patrimonio Familiar del Serviu y los gastos variables de la Ley de Seguridad Municipal (El Desconcierto, BioBioChile). Los recursos de los expresidentes pasan a la Segpres, con fiscalización de Contraloría (El Desconcierto, T13). En el Senado votaron en contra Karim Bianchi, Camila Flores, Alejandro Kusanovic y Vanessa Kaiser (Emol).",
+   "carrusel": {
+    "titulo": "Presupuesto 2027",
+    "etiqueta": "Despachado",
+    "color": "azul",
+    "texto": "Senado (**44 a 4**) y Cámara (**113 a 9**) aprobaron la comisión mixta. Se repuso Agricultura, con **$10.000 millones** más para INDAP, y **$131.008 millones** para empleo del Sence.",
+    "proximo": "publicación en el Diario Oficial"
+   }
+  },
+  {
+   "id": "ac-rabat",
+   "frente": "Acusación constitucional contra el ministro Rabat",
+   "pasos": "Presentación|Comisión revisora|Sala de la Cámara|Rechazada",
+   "paso_actual": 4,
+   "en_que_va": "Diez diputados de oposición presentaron el 12 de noviembre una acusación contra el ministro de Justicia, Fernando Rabat, con tres capítulos: rebajas de condena a 56 condenados por delitos sexuales contra menores, rebajas a tres condenados por crímenes de lesa humanidad y entrega de información errónea o incompleta al Congreso (Emol, BioBioChile, CNN Chile). La comisión revisora la aprobó el viernes 27 por 3 votos a 2; su recomendación no obliga a la Sala (Emol, CNN Chile).",
+   "que_viene": "El lunes 30 de noviembre la Cámara rechazó la acusación por 75 votos a favor, 69 en contra y 9 abstenciones, con 2 ausencias: se necesitaban 77 votos, la mayoría de los presentes (Cooperativa, Radio Paulina). El PDG votó dividido: 9 a favor, 2 en contra y 3 abstenciones. La acusación no pasa al Senado y Rabat sigue en el cargo.",
+   "que_hacer": "Seguir qué pasa con las rebajas de condena ya resueltas y la relación del Gobierno con el Congreso durante la tramitación del reajuste.",
+   "detalle": "El PNL (ocho diputados) anunció voto en contra; el PDG, con 15 diputados, dio libertad de acción (T13, CNN Chile, Emol). En la comisión, el diputado Raúl Soto dijo que Justicia entregó más de 1.800 decretos de rebaja de condena firmados en ocho meses, no todos por delitos sexuales (Emol). La defensa, a cargo de Juan Ignacio Piña, sostiene que se trata de una discusión de interpretación de la ley (Emol, CNN Chile)."
   },
   {
    "id": "mk4",
@@ -162,15 +162,15 @@
  },
  "noticias": [
   {
-   "fecha": "2026-11-29",
+   "fecha": "2026-11-30",
    "tema": "Acusación constitucional",
-   "medio": "Emol",
-   "titulo": "AC contra Rabat llega a su etapa decisiva: Las polémicas, los votos en duda y la confianza del Gobierno",
-   "resumen": "Se necesitan 78 votos con 155 presentes; el PNL vota en contra y hay diputados indecisos.",
-   "url": "https://www.emol.com/noticias/Nacional/2026/11/29/1218523/acusacion-constitucional-rabat-votacion-clave.html",
+   "medio": "Cooperativa",
+   "titulo": "Cámara Baja rechazó la acusación constitucional contra el ministro Fernando Rabat",
+   "resumen": "75 votos a favor, 69 en contra y 9 abstenciones; no alcanzó los 77 votos necesarios.",
+   "url": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/camara-baja-rechazo-la-acusacion-constitucional-contra-el-ministro/2026-11-30/180011.html",
    "carrusel": true,
    "orden_carrusel": 6,
-   "titulo_carrusel": "Acusación contra Rabat llega a su etapa decisiva: los votos en duda"
+   "titulo_carrusel": "Cámara rechazó la acusación constitucional contra el ministro Fernando Rabat"
   },
   {
    "fecha": "2026-11-27",
