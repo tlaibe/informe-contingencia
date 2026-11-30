@@ -13,7 +13,7 @@
     "cifra": "4,6%",
     "etiqueta": "reajuste acordado",
     "titulo": "Reajuste: hay acuerdo",
-    "texto": "Gobierno y 13 de las 16 organizaciones de la Mesa pactaron 2,3% en diciembre y 2,3% en septiembre de 2027. Si el IPC supera lo proyectado, el reajuste sube (El Mostrador, La Tercera, 27 nov)."
+    "texto": "Gobierno y 12 de las 16 organizaciones de la Mesa pactaron 2,3% en diciembre y 2,3% en septiembre de 2027. Si el IPC de noviembre supera 4,6%, la diferencia se suma (CUT, 28 nov)."
    },
    {
     "cifra": "44 votos",
@@ -22,14 +22,14 @@
     "texto": "El Senado aprobó el informe de la comisión mixta 44 a 4 y la Cámara 113 a 9. La mixta repuso Agricultura y $131.008 millones para programas de empleo del Sence (Emol, Meganoticias, 25 nov)."
    },
    {
-    "cifra": "26%",
-    "etiqueta": "aprueba a Kast",
-    "titulo": "Leve alza del Presidente",
-    "texto": "Criteria (29 nov): la aprobación de Kast sube 3 puntos, a 26%, y la desaprobación baja a 64%, en la semana del Presupuesto y la Sala Cuna. Es su segunda alza seguida (DF)."
+    "cifra": "3 a 2",
+    "etiqueta": "aprobó la comisión",
+    "titulo": "Acusación contra Rabat",
+    "texto": "La Cámara vota hoy la acusación contra el ministro de Justicia por rebajas de condena. La comisión la aprobó 3 a 2. Si pasa, Rabat queda suspendido y decide el Senado (Emol, BioBioChile, 30 nov)."
    }
   ],
   "cierre_titulo": "Lo clave de la semana",
-  "cierre": "El Gobierno cerró en una semana el Presupuesto, la Sala Cuna y el reajuste. Pero el desempleo llegó a 10% y la circular de Hacienda sobre contratas abre el frente de diciembre."
+  "cierre": "El Gobierno cerró el Presupuesto, la Sala Cuna y el reajuste, pero enfrenta hoy la acusación contra Rabat. Y con desempleo de 10%, la renovación de contratas es el frente de diciembre."
  },
  "frentes": [
   {
@@ -37,33 +37,50 @@
    "frente": "Reajuste del sector público",
    "pasos": "Pliego|Negociación|Acuerdo|Congreso|Ley",
    "paso_actual": 4,
-   "en_que_va": "El jueves 26 de noviembre el Gobierno ofreció 4,6% en tres cuotas: 1,6% en diciembre, 1,5% en mayo y 1,5% en septiembre (La Tercera). La Mesa del Sector Público, que había partido pidiendo 6,3% y luego bajó a 5,6%, pedía pagarlo completo en diciembre. El viernes 27 se cerró el acuerdo con 13 de las 16 organizaciones: 4,6% nominal en dos cuotas, 2,3% desde el 1 de diciembre de 2026 y 2,3% desde el 1 de septiembre de 2027 (El Mostrador, BioBioChile, El Dínamo). Cubre la inflación de noviembre de 2025 a noviembre de 2026, con una proyección de 0,3% para noviembre: si el IPC efectivo es mayor, el reajuste sube en esa diferencia (La Tercera, El Mostrador). Incluye un bono de término de negociación de $180.000 o $90.000, según el tramo de remuneraciones (El Dínamo, BioBioChile). No firmaron Fedeprus, Fenats Nacional y Fenafuch (El Mostrador).",
-   "que_viene": "El proyecto de ley que materializa el acuerdo ingresaría al Congreso el lunes 30 de noviembre (Radio U. de Chile, La Tercera). El lunes 7 de diciembre el INE publica el IPC de noviembre, que define si se activa la cláusula de ajuste.",
-   "que_hacer": "Seguir el texto del proyecto en el Congreso para que recoja lo firmado (cuotas, cláusula de IPC, bonos y compromisos sobre contratas) y revisar el IPC del 7 de diciembre.",
-   "detalle": "Laura San Martín (Mesa del Sector Público): «No tuvimos un reajuste real, pero sí recuperamos el poder adquisitivo» (BioBioChile, El Dínamo). El ministro Quiroz habló de una negociación «seria, respetuosa y de buena fe». El presidente de la CUT, José Manuel Díaz, dijo que la central es «garante» del acuerdo (BioBioChile). Los pagos por una sola vez se reajustan en el mismo porcentaje. Para los conductores de maquinaria pesada municipal se acordó una asignación de 15% del sueldo base (El Dínamo). Sobre contratas, Hacienda se comprometió a una nueva circular con criterios objetivos y a una mesa de Dipres, la Subsecretaría de Hacienda y el Servicio Civil que revisará caso a caso las no renovaciones ya notificadas, con posibilidad de revertirlas (El Mostrador, Radio U. de Chile). Según La Tercera, Quiroz se había comprometido con el Partido Nacional Libertario a un reajuste solo por IPC. El dato del IPC a 12 meses de octubre fue 4,5% (INE).",
+   "en_que_va": "El viernes 27 de noviembre hubo dos reuniones con el ministro de Hacienda, el subsecretario del Trabajo, Dipres y el Servicio Civil (CUT, Comunicado N° 7, 28 nov). El Gobierno ofreció primero 4,6% en tres etapas y la Mesa contrapropuso 2,3% en diciembre y 2,3% en mayo. La propuesta final fue 4,6% nominal en dos etapas: 2,3% en diciembre de 2026 y 2,3% en septiembre de 2027. Si el IPC de noviembre supera 4,6%, la diferencia se incorporará durante la tramitación. Los beneficios anuales se reajustan 4,6% en montos y líneas de corte, y el Bono Especial de Término de Negociación sube a $180.000 y $90.000. Según la CUT, 12 de las 16 organizaciones suscribirán el Protocolo de Acuerdo. Además, el Gobierno se comprometió a incluir en la ley de reajuste o por vía administrativa: bonificación de zonas para VTF, una norma de indemnidad salarial, $1.800 millones más para la bonificación de Trato al Usuario en APS, 1,5% más en el componente colectivo del PMG de JUNJI, 20% más de cupos de retiro en universidades estatales, ajuste del plazo de retiro de profesores y asistentes de la educación, liberación de jornada el 17 de septiembre y el 24 y 31 de diciembre para la educación, homologación de la asignación de operadores de maquinaria pesada municipal y extensión del teletrabajo por un año (CUT).",
+   "que_viene": "Según la CUT, la tramitación del proyecto de ley de reajuste se inicia el martes 1 de diciembre. El lunes 7 de diciembre el INE publica el IPC de noviembre, que define si el reajuste sube. La Mesa redacta el Protocolo de Acuerdo y la Agenda Laboral 2027.",
+   "que_hacer": "Revisar que el proyecto recoja todo lo firmado: etapas, cláusula de IPC, bono, compromisos sectoriales y normas sobre contratas. Participar en las Mesas de Trabajo 2027.",
+   "detalle": "Mesas de Trabajo 2027 ratificadas: Trabajo Decente, Inteligencia Artificial, Incentivo al Retiro, Cuidado Infantil y Salud Mental, más el Comité de Ausentismo y las mesas sectoriales. El Gobierno advirtió que, sin acuerdo, convocaría las mesas con su propia agenda (CUT). Laura San Martín (Mesa del Sector Público): «No tuvimos un reajuste real, pero sí recuperamos el poder adquisitivo» (BioBioChile, El Dínamo). El ministro Quiroz habló de una negociación «seria, respetuosa y de buena fe». El presidente de la CUT, José Manuel Díaz, dijo que la central es «garante» del acuerdo (BioBioChile). Según La Tercera, Quiroz se había comprometido con el Partido Nacional Libertario a un reajuste solo por IPC. El IPC a 12 meses de octubre fue 4,5% (INE). La prensa informó 13 firmantes (El Mostrador, La Tercera); el comunicado oficial de la CUT dice 12.",
    "carrusel": {
     "titulo": "Reajuste del Sector Público",
-    "etiqueta": "Ingresa al Congreso",
+    "etiqueta": "Al Congreso",
     "color": "naranjo",
-    "texto": "Acuerdo con 13 de 16 organizaciones: **4,6%** en dos cuotas (**2,3%** en dic y **2,3%** en sep 2027) y bono de hasta **$180.000**. Si el IPC a noviembre supera lo proyectado, el reajuste sube.",
-    "proximo": "ingreso al Congreso, lun 30 nov · IPC, 7 dic"
+    "texto": "Acuerdo con 12 de 16 organizaciones: **4,6%** en dos etapas (**2,3%** en dic y **2,3%** en sep 2027) y bono de **$180.000** y **$90.000**. Si el IPC de noviembre supera 4,6%, la diferencia se suma.",
+    "proximo": "inicia tramitación, mar 1 dic · IPC, lun 7 dic"
    }
   },
   {
    "id": "contratas",
    "frente": "Renovación de contratas 2027",
    "pasos": "Circular de Hacienda|Notificaciones|Reconsideración|Revisión con asociaciones|Vencimiento 31 dic",
-   "paso_actual": 2,
-   "en_que_va": "El 25 de noviembre Hacienda emitió la Circular N° 26, firmada por el ministro Quiroz, con instrucciones para la no renovación de funcionarios a contrata, cuyos cargos duran por regla general hasta el 31 de diciembre (Duplos, DF). Pide que la no renovación se haga por acto administrativo y se notifique con su texto íntegro, y que cada servicio tenga una etapa de reconsideración. La Mesa del Sector Público y la CUT rechazaron la «actuación unilateral» y acusan que se eliminaron orientaciones de versiones anteriores, como criterios objetivos, años de servicio y evaluaciones de desempeño (DF, El Dínamo). En el acuerdo del reajuste, Hacienda se comprometió a emitir una nueva circular con criterios objetivos y a revisar caso a caso las no renovaciones ya notificadas (El Mostrador).",
-   "que_viene": "Las reconsideraciones deben resolverse a más tardar en la primera quincena de diciembre. Desde la tercera semana de diciembre, la Subsecretaría de Hacienda, el Servicio Civil y Dipres revisarán las presentaciones de las asociaciones (DF). Falta conocer la nueva circular comprometida.",
-   "que_hacer": "Pedir copia del acto administrativo a cada funcionario notificado, presentar la reconsideración dentro del plazo y reunir los casos para la mesa de revisión.",
+   "paso_actual": 3,
+   "en_que_va": "El 25 de noviembre Hacienda emitió la Circular N° 26, firmada por el ministro Quiroz, con instrucciones para la no renovación de funcionarios a contrata, cuyos cargos duran por regla general hasta el 31 de diciembre (Duplos, DF). Pide que la no renovación se haga por acto administrativo y se notifique con su texto íntegro, y que cada servicio tenga una etapa de reconsideración. La Mesa del Sector Público y la CUT rechazaron la «actuación unilateral» y acusan que se eliminaron orientaciones de versiones anteriores, como criterios objetivos, años de servicio y evaluaciones de desempeño (DF, El Dínamo). El viernes 27, como parte del acuerdo, el ministro anunció un Oficio Circular Complementario que ratifica que la no renovación requiere actos administrativos fundados, con criterios objetivos y conforme a la Ley 19.880; pide especial atención a funcionarios en edad de jubilar, con enfermedades catastróficas o terminales, o que puedan postular a incentivos al retiro; y adelanta al 1 de diciembre la comisión que revisará las presentaciones de las asociaciones (CUT, Comunicado N° 7).",
+   "que_viene": "El martes 1 de diciembre se instala la comisión (Subsecretaría de Hacienda, Servicio Civil y Dipres) que conocerá las presentaciones de las asociaciones y velará por que los jefes de servicio cumplan ambos oficios (CUT). Las reconsideraciones deben resolverse a más tardar en la primera quincena de diciembre (DF).",
+   "que_hacer": "Exigir el acto administrativo fundado a cada funcionario notificado, presentar reconsideraciones con participación de la asociación y llevar a la comisión los casos de personas en edad de jubilar o con enfermedades graves.",
    "detalle": "La circular pide dar facilidades para usar feriado legal, días administrativos u horas compensadas a quienes no sean renovados (Duplos). La ANEF, por medio de su presidente José Pérez Debelli, dijo que Hacienda emitirá un oficio complementario que fortalece el rol de las asociaciones, la reconsideración y la fundamentación de las decisiones, y citó la Ley 19.880 de procedimiento administrativo (BioBioChile). La circular no permite saber cuántos funcionarios dejarán sus cargos (Duplos).",
    "carrusel": {
     "titulo": "Contratas: circular de Hacienda",
-    "etiqueta": "Notificaciones",
+    "etiqueta": "Reconsideración",
     "color": "naranjo",
-    "texto": "La **Circular N° 26** regula las no renovaciones al 31 de diciembre. Los gremios acusan que quitó criterios objetivos. En el acuerdo del reajuste, Hacienda prometió una nueva circular y revisar caso a caso.",
-    "proximo": "reconsideraciones, 1ª quincena dic"
+    "texto": "Un oficio complementario exige **actos fundados** con criterios objetivos y especial atención a quienes están en edad de jubilar o con enfermedades graves. La comisión revisora se instala el **1 dic**.",
+    "proximo": "comisión revisora, mar 1 dic"
+   }
+  },
+  {
+   "id": "ac-rabat",
+   "frente": "Acusación constitucional contra el ministro Rabat",
+   "pasos": "Presentación|Comisión revisora|Sala de la Cámara|Senado",
+   "paso_actual": 3,
+   "en_que_va": "Diez diputados de oposición presentaron el 12 de noviembre una acusación contra el ministro de Justicia, Fernando Rabat, con tres capítulos: rebajas de condena a 56 condenados por delitos sexuales contra menores, rebajas a tres condenados por crímenes de lesa humanidad y entrega de información errónea o incompleta al Congreso (Emol, BioBioChile, CNN Chile). La comisión revisora la aprobó el viernes 27 por 3 votos a 2; su recomendación no obliga a la Sala (Emol, CNN Chile).",
+   "que_viene": "La Sala de la Cámara la vota este lunes 30 de noviembre; la votación se estimaba entre las 18:00 y las 20:00 (T13). Se aprueba por mayoría simple de los presentes: con 155 diputados, 78 votos (Emol). Si se aprueba, Rabat queda suspendido y el Senado decide; si el Senado lo declara culpable, queda destituido e inhabilitado por cinco años (CNN Chile).",
+   "que_hacer": "Seguir el resultado y su efecto en la relación del Gobierno con el Congreso en diciembre, cuando se tramita el reajuste.",
+   "detalle": "El PNL (ocho diputados) anunció voto en contra; el PDG, con 15 diputados, dio libertad de acción (T13, CNN Chile, Emol). En la comisión, el diputado Raúl Soto dijo que Justicia entregó más de 1.800 decretos de rebaja de condena firmados en ocho meses, no todos por delitos sexuales (Emol). La defensa, a cargo de Juan Ignacio Piña, sostiene que se trata de una discusión de interpretación de la ley (Emol, CNN Chile).",
+   "carrusel": {
+    "titulo": "Acusación contra Rabat",
+    "etiqueta": "Sala de la Cámara",
+    "color": "naranjo",
+    "texto": "La Cámara vota hoy la acusación al ministro de Justicia por rebajas de condena. La comisión la aprobó **3 a 2**. Se necesita mayoría de los presentes: **78 votos** si asisten 155.",
+    "proximo": "votación en Sala, lun 30 nov"
    }
   },
   {
@@ -91,14 +108,7 @@
    "en_que_va": "El lunes 23 de noviembre la Cámara aprobó gran parte de los cambios del Senado y lo pendiente pasó a una comisión mixta, que despachó su informe el martes 24 (BioBioChile). El miércoles 25, la Cámara aprobó ese informe por 113 votos a favor, 9 en contra y 9 abstenciones (Meganoticias) y el Senado por 44 a 4 (Emol). El Presupuesto quedó despachado del Congreso, por $105,8 billones más US$6.297 millones (Meganoticias). La mixta repuso Agricultura por unanimidad, con $10.000 millones más para INDAP destinados a Prodesal y riego (El Desconcierto, Meganoticias), y $131.008 millones para programas de empleo del Sence (El Desconcierto). También repuso Interior, Cultura, Mujer y $1.879 millones para sitios de memoria (Emol, El Desconcierto).",
    "que_viene": "Debe ser promulgado y publicado en el Diario Oficial para regir desde el 1 de enero de 2027.",
    "que_hacer": "Revisar en el texto final qué pasó con los programas y servicios de cada gremio y preparar el seguimiento de su ejecución en 2027.",
-   "detalle": "En Educación se autorizó financiar 40.000 horas docentes; las otras 43.000, de un total de 83.000, se cubrirán con retiros de profesores e incentivos al retiro durante 2027 (El Desconcierto, T13). La reposición en Mujer no revierte el cierre de Prodemu, previsto para comienzos de 2027 (El Desconcierto). Se repuso el Subsidio de Protección del Patrimonio Familiar del Serviu y los gastos variables de la Ley de Seguridad Municipal (El Desconcierto, BioBioChile). Los recursos de los expresidentes pasan a la Segpres, con fiscalización de Contraloría (El Desconcierto, T13). En el Senado votaron en contra Karim Bianchi, Camila Flores, Alejandro Kusanovic y Vanessa Kaiser (Emol).",
-   "carrusel": {
-    "titulo": "Presupuesto 2027",
-    "etiqueta": "Despachado",
-    "color": "azul",
-    "texto": "Senado (**44 a 4**) y Cámara (**113 a 9**) aprobaron la comisión mixta. Se repuso Agricultura, con **$10.000 millones** más para INDAP, y **$131.008 millones** para empleo del Sence.",
-    "proximo": "publicación en el Diario Oficial"
-   }
+   "detalle": "En Educación se autorizó financiar 40.000 horas docentes; las otras 43.000, de un total de 83.000, se cubrirán con retiros de profesores e incentivos al retiro durante 2027 (El Desconcierto, T13). La reposición en Mujer no revierte el cierre de Prodemu, previsto para comienzos de 2027 (El Desconcierto). Se repuso el Subsidio de Protección del Patrimonio Familiar del Serviu y los gastos variables de la Ley de Seguridad Municipal (El Desconcierto, BioBioChile). Los recursos de los expresidentes pasan a la Segpres, con fiscalización de Contraloría (El Desconcierto, T13). En el Senado votaron en contra Karim Bianchi, Camila Flores, Alejandro Kusanovic y Vanessa Kaiser (Emol)."
   },
   {
    "id": "mk4",
@@ -152,22 +162,33 @@
  },
  "noticias": [
   {
+   "fecha": "2026-11-29",
+   "tema": "Acusación constitucional",
+   "medio": "Emol",
+   "titulo": "AC contra Rabat llega a su etapa decisiva: Las polémicas, los votos en duda y la confianza del Gobierno",
+   "resumen": "Se necesitan 78 votos con 155 presentes; el PNL vota en contra y hay diputados indecisos.",
+   "url": "https://www.emol.com/noticias/Nacional/2026/11/29/1218523/acusacion-constitucional-rabat-votacion-clave.html",
+   "carrusel": true,
+   "orden_carrusel": 6,
+   "titulo_carrusel": "Acusación contra Rabat llega a su etapa decisiva: los votos en duda"
+  },
+  {
    "fecha": "2026-11-27",
    "tema": "Reajuste",
    "medio": "El Mostrador",
    "titulo": "Gobierno y gremios del sector público acuerdan reajuste de 4,6 %: tres organizaciones no firman",
-   "resumen": "Dos cuotas de 2,3%, en diciembre y septiembre de 2027; Fedeprus, Fenats Nacional y Fenafuch no firmaron.",
-   "url": "https://www.elmostrador.cl/noticias/pais/2026/11/27/gobierno-y-gremios-del-sector-publico-acuerdan-reajuste-de-46-tres-organizaciones-no-firman/",
-   "carrusel": true,
-   "orden_carrusel": 1
+   "resumen": "Dos etapas de 2,3%, en diciembre y septiembre de 2027; según la CUT, firmaron 12 de las 16 organizaciones.",
+   "url": "https://www.elmostrador.cl/noticias/pais/2026/11/27/gobierno-y-gremios-del-sector-publico-acuerdan-reajuste-de-46-tres-organizaciones-no-firman/"
   },
   {
    "fecha": "2026-11-27",
    "tema": "Reajuste",
    "medio": "BioBioChile",
    "titulo": "Gobierno y gremios del sector público llegan a acuerdo: reajuste salarial será de 4,6%",
-   "resumen": "Incluye bono de término de negociación de $180.000 y $90.000, y compromisos sobre contratas.",
-   "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/11/27/gobierno-y-gremios-del-sector-publico-llegan-a-acuerdo-reajuste-salarial-sera-de-46.shtml"
+   "resumen": "Incluye bono de término de negociación de $180.000 y $90.000, y un oficio complementario sobre contratas.",
+   "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/11/27/gobierno-y-gremios-del-sector-publico-llegan-a-acuerdo-reajuste-salarial-sera-de-46.shtml",
+   "carrusel": true,
+   "orden_carrusel": 1
   },
   {
    "fecha": "2026-11-27",
@@ -275,10 +296,7 @@
    "medio": "BioBioChile",
    "titulo": "Peso chileno fue el cuarto más devaluado por alza del dólar y Banco Central descarta intervenir",
    "resumen": "El dólar cerró en $1.038 el 25 de noviembre; Rosanna Costa descartó intervenir por ahora.",
-   "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/11/26/peso-chileno-fue-el-cuarto-mas-devaluado-por-alza-del-dolar-y-banco-central-descarta-intervenir.shtml",
-   "carrusel": true,
-   "orden_carrusel": 6,
-   "titulo_carrusel": "Peso chileno, el cuarto más devaluado por alza del dólar; Banco Central descarta intervenir"
+   "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/11/26/peso-chileno-fue-el-cuarto-mas-devaluado-por-alza-del-dolar-y-banco-central-descarta-intervenir.shtml"
   },
   {
    "fecha": "2026-11-29",
