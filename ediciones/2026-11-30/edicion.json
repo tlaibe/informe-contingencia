@@ -129,16 +129,16 @@
     "valor": "10,0%",
     "semaforo": "rojo",
     "estado": "Máximo en cinco años",
-    "texto": "Sube 1,6 puntos en un año. Son 1.036.291 personas sin trabajo, la tasa más alta desde 2021.",
+    "texto": "Sube 1,6 puntos en un año y entre las mujeres llega a 10,7%. Son 1.036.291 personas sin trabajo.",
     "fuente": "INE, ENE agosto–octubre, 27 nov; El Dínamo"
    },
    {
-    "pregunta": "¿Y entre las mujeres?",
-    "valor": "10,7%",
+    "pregunta": "¿Cómo va la industria?",
+    "valor": "-3,3%",
     "semaforo": "rojo",
-    "estado": "Sube más rápido",
-    "texto": "El desempleo femenino subió 1,9 puntos en un año; el de los hombres, 1,2 puntos, a 9,4%.",
-    "fuente": "INE, ENE agosto–octubre, 27 nov"
+    "estado": "Cae más de lo esperado",
+    "texto": "La producción industrial de octubre cayó 3,3% en un año; se esperaba -2,9%. El comercio bajó 1,7%.",
+    "fuente": "Bloomberg Línea, 30 nov, con datos del INE"
    },
    {
     "pregunta": "¿Hay más empleo informal?",
@@ -149,16 +149,16 @@
     "fuente": "INE, ENE agosto–octubre, 27 nov"
    },
    {
-    "pregunta": "¿Cuánto vale el dólar?",
-    "valor": "$1.038",
-    "semaforo": "amarillo",
-    "estado": "Peso debilitado",
-    "texto": "Cierre del 25 nov, en niveles no vistos en años. El Banco Central descarta intervenir por ahora.",
-    "fuente": "BioBioChile, 26 nov"
+    "pregunta": "¿Y las listas de espera?",
+    "valor": "89%",
+    "semaforo": "rojo",
+    "estado": "Las ve graves",
+    "texto": "Las considera graves o muy graves. El 82% cree que falta financiamiento estatal.",
+    "fuente": "Encuesta Nacional de Salud UNAB-Ipsos, vía La Tercera, 24 nov"
    }
   ],
-  "sintesis": "El desempleo llegó a 10%, con más mujeres sin trabajo y más informalidad, y el dólar sobre $1.000 presiona los precios. Por eso importa la cláusula del reajuste: si el IPC de noviembre supera lo proyectado, el reajuste sube.",
-  "fuentes": "INE y BioBioChile"
+  "sintesis": "El desempleo llegó a 10% y la industria y el comercio cayeron en octubre. En salud, 9 de cada 10 personas ven graves las listas de espera y la mayoría cree que faltan recursos.",
+  "fuentes": "INE, Bloomberg Línea y UNAB-Ipsos"
  },
  "noticias": [
   {
@@ -197,14 +197,6 @@
    "titulo": "Gobierno cierra acuerdo por reajuste del sector público: alza salarial cubrirá la inflación a noviembre de 2026",
    "resumen": "Si la inflación en 12 meses supera 4,6%, el reajuste sube; el INE publica el IPC el 7 de diciembre.",
    "url": "https://www.latercera.com/pulso/noticia/gobierno-cierra-acuerdo-por-reajuste-del-sector-publico-alza-salarial-cubrira-la-inflacion-a-noviembre-del-2026/"
-  },
-  {
-   "fecha": "2026-11-26",
-   "tema": "Reajuste",
-   "medio": "La Tercera",
-   "titulo": "Gobierno entrega su primera propuesta de reajuste al sector público: 4,6%",
-   "resumen": "La primera oferta era en tres cuotas (diciembre, mayo y septiembre); los gremios pedían 5,6% de una vez.",
-   "url": "https://www.latercera.com/pulso/noticia/gobierno-entrega-su-primera-propuesta-de-reajuste-al-sector-publico/"
   },
   {
    "fecha": "2026-11-26",
@@ -284,14 +276,6 @@
   },
   {
    "fecha": "2026-11-26",
-   "tema": "Sala cuna",
-   "medio": "La Tercera",
-   "titulo": "La Moneda intenta capitalizar la aprobación de Sala Cuna Universal y extender su despliegue hasta regiones",
-   "resumen": "Ministros y delegados presidenciales difundirán la ley en regiones.",
-   "url": "https://www.latercera.com/politica/noticia/la-moneda-intenta-capitalizar-la-aprobacion-de-sala-cuna-universal-y-extender-su-despliegue-hasta-regiones/"
-  },
-  {
-   "fecha": "2026-11-26",
    "tema": "Economía",
    "medio": "BioBioChile",
    "titulo": "Peso chileno fue el cuarto más devaluado por alza del dólar y Banco Central descarta intervenir",
@@ -313,6 +297,30 @@
    "titulo": "Profesores marchan contra recortes en educación y advierten posibles despidos y fusión de cursos",
    "resumen": "Paro y marcha nacional docente contra el Presupuesto 2027 en Santiago.",
    "url": "https://www.pauta.cl/actualidad/2026/11/24/profesores-marchan-contra-recortes-en-educacion-y-advierten-posibles-despidos-y-fusion-de-cursos.html"
+  },
+  {
+   "fecha": "2026-11-30",
+   "tema": "Economía",
+   "medio": "Bloomberg Línea",
+   "titulo": "Economía de Chile profundiza su contracción en octubre por caída de la industria y el comercio",
+   "resumen": "Producción industrial -3,3% y manufactura -2,1% en un año; las ventas minoristas crecieron 2,2%.",
+   "url": "https://www.bloomberglinea.com/latinoamerica/chile/economia-de-chile-profundiza-su-contraccion-en-octubre-por-caida-de-la-industria-y-el-comercio/"
+  },
+  {
+   "fecha": "2026-11-26",
+   "tema": "Vivienda",
+   "medio": "24 Horas",
+   "titulo": "Exención de IVA en viviendas nuevas comienza el 1 de diciembre: revisa los requisitos y plazos clave",
+   "resumen": "Rige hasta el 30 de noviembre de 2027 para la primera venta de viviendas con recepción final hasta el 17 de octubre; es voluntaria para las inmobiliarias.",
+   "url": "https://www.24horas.cl/te-sirve/exencion-de-iva-en-viviendas-nuevas-comienza-1-diciembre-requisitos"
+  },
+  {
+   "fecha": "2026-11-24",
+   "tema": "Salud",
+   "medio": "La Tercera (vía UNAB)",
+   "titulo": "Encuesta Nacional de Salud UNAB: un 89% de los chilenos considera grave la situación de las listas de espera",
+   "resumen": "El 82% cree que el sistema sufre por falta de financiamiento estatal; 94% apoya elegir entre atención pública y privada.",
+   "url": "https://noticias.unab.cl/la-tercera-encuesta-nacional-de-salud-unab-un-89-de-los-chilenos-considera-grave-la-situacion-de-las-listas-de-espera/"
   }
  ]
 }
