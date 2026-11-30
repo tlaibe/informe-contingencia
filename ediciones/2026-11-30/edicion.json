@@ -130,7 +130,7 @@
     "semaforo": "rojo",
     "estado": "Máximo en cinco años",
     "texto": "Sube 1,6 puntos en un año y entre las mujeres llega a 10,7%. Son 1.036.291 personas sin trabajo.",
-    "fuente": "INE, ENE agosto–octubre, 27 nov; El Dínamo"
+    "fuente": "INE, desempleo ago–oct (27 nov)"
    },
    {
     "pregunta": "¿Cómo va la industria?",
@@ -138,15 +138,15 @@
     "semaforo": "rojo",
     "estado": "Cae más de lo esperado",
     "texto": "La producción industrial de octubre cayó 3,3% en un año; se esperaba -2,9%. El comercio bajó 1,7%.",
-    "fuente": "Bloomberg Línea, 30 nov, con datos del INE"
+    "fuente": "Bloomberg Línea con datos oficiales (30 nov)"
    },
    {
-    "pregunta": "¿Hay más empleo informal?",
+    "pregunta": "¿Más empleo informal?",
     "valor": "27,0%",
     "semaforo": "rojo",
     "estado": "Sube la informalidad",
-    "texto": "Casi 3 de cada 10 ocupados son informales, 0,8 puntos más que hace un año. El empleo total cae 0,4%.",
-    "fuente": "INE, ENE agosto–octubre, 27 nov"
+    "texto": "Casi 3 de cada 10 ocupados son informales, 0,8 puntos más que hace un año.",
+    "fuente": "INE, desempleo ago–oct (27 nov)"
    },
    {
     "pregunta": "¿Y las listas de espera?",
@@ -154,7 +154,7 @@
     "semaforo": "rojo",
     "estado": "Las ve graves",
     "texto": "Las considera graves o muy graves. El 82% cree que falta financiamiento estatal.",
-    "fuente": "Encuesta Nacional de Salud UNAB-Ipsos, vía La Tercera, 24 nov"
+    "fuente": "Encuesta UNAB-Ipsos, vía La Tercera (24 nov)"
    }
   ],
   "sintesis": "El desempleo llegó a 10% y la industria y el comercio cayeron en octubre. En salud, 9 de cada 10 personas ven graves las listas de espera y la mayoría cree que faltan recursos.",

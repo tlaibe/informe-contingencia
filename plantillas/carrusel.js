@@ -123,11 +123,11 @@
       const luz = css(el('span'), `display:flex;align-items:center;gap:10px;font-size:23px;font-weight:700;color:${txt}`);
       luz.append(css(el('span'), `width:18px;height:18px;border-radius:50%;background:${dot}`), document.createTextNode(i.estado));
       c.append(css(el('span', null, i.pregunta), 'font-size:28px;font-weight:700'), css(el('span', null, i.valor), 'font-size:80px;font-weight:800;line-height:1'), luz, css(rich('p', null, i.texto), `margin:0;font-size:22px;line-height:1.35;font-weight:500;color:${BODY}`));
+      // La fuente va en cada recuadro, al pie, para que se sepa de dónde viene cada dato.
+      if (i.fuente) c.append(css(el('span', null, 'Fuente: ' + i.fuente), `margin-top:auto;padding-top:4px;font-size:17px;line-height:1.3;font-weight:600;color:${GRAY}`));
       grid.append(c);
     });
-    const pie = css(el('div'), `display:flex;align-items:center;gap:20px;font-size:20px;font-weight:600;color:${GRAY}`);
-    pie.append(css(el('div'), `width:64px;height:5px;background:${ORANGE};border-radius:3px`), el('span', null, 'Fuentes: ' + (ed.economia.fuentes || '')));
-    s.append(encabezado(2), titulo('Datos en fácil', ed.economia.titulo || 'Los datos de la semana', 60), grid, cajaAzul('En síntesis', ed.economia.sintesis, 24), pie);
+    s.append(encabezado(2), titulo('Datos en fácil', ed.economia.titulo || 'Los datos de la semana', 60), grid, cajaAzul('En síntesis', ed.economia.sintesis, 24));
     return s;
   }
 
