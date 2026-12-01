@@ -22,6 +22,8 @@ Esta guía la sigue la tarea automática de cada domingo, y sirve también para 
 - **Toda cifra debe tener fuente** (INE, Banco Central, Dipres, Senado o Cámara, encuestas con nombre y fecha, prensa identificada). **Los datos se toman de la fuente primaria** (el comunicado del INE o del Banco Central, el informe de la encuestadora, el comunicado oficial de la organización), no de la prensa que los reproduce; la prensa se cita solo si no hay fuente primaria disponible. Si un dato no se pudo confirmar, no se pone. Se usa la cifra exacta, no aproximaciones del tipo "algo más de".
 - **Comparar peras con peras:** no mezclar inflación promedio anual con inflación a diciembre, ni cifras nominales con reales, sin aclararlo.
 - Fechas: "9 nov" o "9–12 nov" en el carrusel, y "9 de noviembre" en el sitio.
+- **Solo lo nuevo de la semana.** Antes de escribir, leer completa la edición anterior y compararla con lo que se encontró. Cada sección (resumen, frentes, datos y noticias) parte de la pregunta "¿qué pasó o cambió desde el lunes pasado?". No se repite una cifra, un titular, una noticia ni un texto ya publicado, salvo que haya un hecho nuevo, y en ese caso se dice explícitamente qué cambió. Si un tema no tuvo novedades, se acorta o se saca.
+- **Priorizar por relevancia, no por volumen.** Se destaca lo que más afecta a los dirigentes esa semana (plazos, votaciones, anuncios, datos que cambian su situación), no lo que más aparece en prensa.
 
 ## Fuentes que se revisan cada semana
 
@@ -50,13 +52,19 @@ Como plantilla se usa la edición anterior: se copia su `edicion.json` y se actu
 
 ## Producción paso a paso
 
-1. Investigar la semana con las fuentes de arriba: qué pasó, qué viene en los próximos 7 días y qué datos se publicaron.
+1. Leer la edición anterior completa y anotar qué se publicó. Luego investigar la semana con las fuentes de arriba: qué pasó, qué viene en los próximos 7 días y qué datos se publicaron. Quedarse solo con lo nuevo o lo que cambió.
 2. Crear `ediciones/<lunes>/edicion.json` con `estado: "borrador"` y agregarla a `ediciones/index.json` con el mismo estado.
 3. Generar el carrusel con `node scripts/generar-carrusel.js <lunes>`. Si el script avisa de desbordes, acortar los textos indicados y repetir hasta que no haya avisos.
 4. Revisar las imágenes generadas, mirándolas, antes de dar la edición por lista.
 5. Hacer commit y push a `main`. El borrador queda visible solo en `?ed=<lunes>`; la portada del sitio sigue mostrando la última edición publicada.
-6. Enviar el aviso de revisión, con el link del borrador, las 5 imágenes, un resumen de los cambios respecto de la semana anterior y las dudas o datos que no se pudieron confirmar.
+6. Enviar el aviso de revisión, con el link del borrador, las 5 imágenes, un resumen de los cambios respecto de la semana anterior, la lista de lo que se mantuvo de la edición anterior y por qué, y las dudas o datos que no se pudieron confirmar.
 7. **Publicar solo con aprobación explícita:** cambiar `estado` a `"publicada"` en `edicion.json` y en `index.json`, y hacer commit y push. Desde ese momento la edición pasa a ser la vigente en la portada.
+
+## Registro de correcciones
+
+Cada corrección de fondo que hacen Tomás o Andrés a un borrador se anota aquí como regla, para que no se repita. Antes de preparar una edición, leer esta lista.
+
+- **1 dic 2026:** los borradores repetían información de la semana anterior. Regla: comparar siempre con la edición anterior y publicar solo lo nuevo o lo que cambió (ver "Criterios de escritura").
 
 ## Estadísticas de visitas
 
