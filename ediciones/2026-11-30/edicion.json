@@ -129,24 +129,24 @@
     "valor": "10,0%",
     "semaforo": "rojo",
     "estado": "Llega a dos dígitos",
-    "texto": "Sube 1,6 puntos en un año y entre las mujeres llega a 10,7%. Las personas desocupadas aumentan 19,7%.",
+    "texto": "Sube 1,6 puntos en un año y en mujeres llega a 10,7%. La informalidad sube a 27,0%.",
     "fuente": "INE, desempleo ago–oct (27 nov)"
    },
    {
-    "pregunta": "¿Cómo va la industria?",
-    "valor": "-3,3%",
+    "pregunta": "¿Y la economía en octubre?",
+    "valor": "-1,7%",
     "semaforo": "rojo",
     "estado": "Cae en un año",
-    "texto": "La producción industrial de octubre cayó 3,3% en un año: la minería bajó 5,9% y la manufactura 2,1%.",
-    "fuente": "INE, producción industrial octubre (30 nov)"
+    "texto": "La actividad cayó 1,7% frente a octubre de 2025. Sin minería bajó 1,0% y la minería, 7,2%.",
+    "fuente": "Banco Central, Imacec (1 dic)"
    },
    {
-    "pregunta": "¿Más empleo informal?",
-    "valor": "27,0%",
+    "pregunta": "¿Preocupa el empleo?",
+    "valor": "35%",
     "semaforo": "rojo",
-    "estado": "Sube la informalidad",
-    "texto": "Casi 3 de cada 10 ocupados son informales, 0,8 puntos más que hace un año.",
-    "fuente": "INE, desempleo ago–oct (27 nov)"
+    "estado": "Se duplica",
+    "texto": "Lo pide como prioridad del Gobierno, frente a 18% en abril–mayo. El 62% ve mala la economía.",
+    "fuente": "Encuesta CEP N° 97, 9 oct–17 nov"
    },
    {
     "pregunta": "¿Y las listas de espera?",
@@ -157,8 +157,8 @@
     "fuente": "Encuesta Nacional de Salud UNAB-Ipsos (24 nov)"
    }
   ],
-  "sintesis": "El desempleo llegó a 10% y la producción industrial cayó en octubre, con la minería a la cabeza. En salud, 9 de cada 10 personas ven graves las listas de espera y la mayoría cree que faltan recursos.",
-  "fuentes": "INE y Encuesta Nacional de Salud UNAB-Ipsos"
+  "sintesis": "La economía cayó 1,7% en octubre y el desempleo llegó a 10%. La gente lo siente: el empleo se duplicó como prioridad y 62% ve mala la economía. En salud, 9 de cada 10 ven graves las listas de espera.",
+  "fuentes": "INE, Banco Central, CEP y UNAB-Ipsos"
  },
  "noticias": [
   {
@@ -210,14 +210,6 @@
    "titulo_carrusel": "Circular de Hacienda sobre contratas abre disputa con la Mesa del Sector Público"
   },
   {
-   "fecha": "2026-11-26",
-   "tema": "Contratas",
-   "medio": "Diario Financiero",
-   "titulo": "Circular de Hacienda entrega instrucciones para la no renovación de funcionarios públicos que se desempeñan en calidad de contrata",
-   "resumen": "Exige acto administrativo y etapa de reconsideración; una comisión revisará casos desde la tercera semana de diciembre.",
-   "url": "https://www.df.cl/economia-y-politica/laboral-personas/circular-de-hacienda-entrega-instrucciones-para-la-no-renovacion-de"
-  },
-  {
    "fecha": "2026-11-25",
    "tema": "Presupuesto",
    "medio": "Emol",
@@ -254,14 +246,6 @@
    "carrusel": true,
    "orden_carrusel": 3,
    "titulo_carrusel": "INE: la tasa de desocupación llegó a 10,0% en el trimestre agosto–octubre"
-  },
-  {
-   "fecha": "2026-11-27",
-   "tema": "Empleo",
-   "medio": "El Dínamo",
-   "titulo": "Desempleo marca su máximo en cinco años tras alcanzar un 10%",
-   "resumen": "Más de un millón de personas sin trabajo, la tasa más alta desde el trimestre marzo-mayo de 2021.",
-   "url": "https://www.eldinamo.cl/economia/2026/11/27/desempleo-marca-su-maximo-en-cinco-anos-tras-alcanzar-un-10/"
   },
   {
    "fecha": "2026-11-25",
@@ -321,6 +305,22 @@
    "titulo": "Encuesta Nacional de Salud UNAB: un 89% de los chilenos considera grave la situación de las listas de espera",
    "resumen": "El 82% cree que el sistema sufre por falta de financiamiento estatal; 94% apoya elegir entre atención pública y privada.",
    "url": "https://noticias.unab.cl/la-tercera-encuesta-nacional-de-salud-unab-un-89-de-los-chilenos-considera-grave-la-situacion-de-las-listas-de-espera/"
+  },
+  {
+   "fecha": "2026-12-01",
+   "tema": "Economía",
+   "medio": "Banco Central",
+   "titulo": "Imacec octubre 2026",
+   "resumen": "La actividad cayó 1,7% en doce meses; el Imacec no minero bajó 1,0% y la minería 7,2%.",
+   "url": "https://www.bcentral.cl/areas/estadisticas/imacec"
+  },
+  {
+   "fecha": "2026-12-01",
+   "tema": "Encuestas",
+   "medio": "CEP",
+   "titulo": "Encuesta CEP N° 97, octubre-noviembre 2026",
+   "resumen": "El empleo pasa a ser la tercera prioridad (35%, desde 18%) y 62% evalúa mal la economía del país.",
+   "url": "https://www.cepchile.cl/encuesta/encuesta-cep-n-97-octubre-noviembre-2026/"
   }
  ]
 }
