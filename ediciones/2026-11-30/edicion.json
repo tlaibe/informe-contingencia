@@ -16,10 +16,10 @@
     "texto": "Ingresó el 1 dic con discusión inmediata: 2,3% en diciembre y 2,3% en septiembre de 2027, bono de $180.000 o $90.000 y aguinaldo de Navidad de $74.481. Lo firmaron 12 de 16 gremios (Emol, CUT)."
    },
    {
-    "cifra": "44 votos",
-    "etiqueta": "Presupuesto despachado",
-    "titulo": "Presupuesto 2027 listo",
-    "texto": "El Senado aprobó el informe de la comisión mixta 44 a 4 y la Cámara 113 a 9. La mixta repuso Agricultura y $131.008 millones para programas de empleo del Sence (Emol, Meganoticias, 25 nov)."
+    "cifra": "1.085",
+    "etiqueta": "notificados de no renovación",
+    "titulo": "Contratas: suben los avisos",
+    "texto": "Al menos 1.085 funcionarios en 19 servicios fueron notificados de que no seguirán (registro despidoskast.cl, 2 dic). No hay cifra oficial y las reconsideraciones vencen la primera quincena de diciembre."
    },
    {
     "cifra": "75 votos",
@@ -29,7 +29,7 @@
    }
   ],
   "cierre_titulo": "Lo clave de la semana",
-  "cierre": "El Gobierno cerró el Presupuesto, la Sala Cuna y el reajuste, y Rabat sobrevivió a la acusación. Pero con desempleo de 10%, la renovación de contratas es el frente de diciembre."
+  "cierre": "El Gobierno cerró la Sala Cuna y el reajuste, y Rabat sobrevivió a la acusación. Pero con desempleo de 10% y más de mil funcionarios notificados, las contratas son el frente de diciembre."
  },
  "frentes": [
   {
@@ -84,23 +84,6 @@
    }
   },
   {
-   "id": "presupuesto",
-   "frente": "Presupuesto 2027",
-   "pasos": "Subcomisiones|Comisión Especial Mixta (CEMP)|Cámara|Senado|Tercer trámite y comisión mixta|Ley",
-   "paso_actual": 6,
-   "en_que_va": "El lunes 23 de noviembre la Cámara aprobó gran parte de los cambios del Senado y lo pendiente pasó a una comisión mixta, que despachó su informe el martes 24 (BioBioChile). El miércoles 25, la Cámara aprobó ese informe por 113 votos a favor, 9 en contra y 9 abstenciones (Meganoticias) y el Senado por 44 a 4 (Emol). El Presupuesto quedó despachado del Congreso, por $105,8 billones más US$6.297 millones (Meganoticias). La mixta repuso Agricultura por unanimidad, con $10.000 millones más para INDAP destinados a Prodesal y riego (El Desconcierto, Meganoticias), y $131.008 millones para programas de empleo del Sence (El Desconcierto). También repuso Interior, Cultura, Mujer y $1.879 millones para sitios de memoria (Emol, El Desconcierto).",
-   "que_viene": "Debe ser promulgado y publicado en el Diario Oficial para regir desde el 1 de enero de 2027.",
-   "que_hacer": "Revisar en el texto final qué pasó con los programas y servicios de cada gremio y preparar el seguimiento de su ejecución en 2027.",
-   "detalle": "En Educación se autorizó financiar 40.000 horas docentes; las otras 43.000, de un total de 83.000, se cubrirán con retiros de profesores e incentivos al retiro durante 2027 (El Desconcierto, T13). La reposición en Mujer no revierte el cierre de Prodemu, previsto para comienzos de 2027 (El Desconcierto). Se repuso el Subsidio de Protección del Patrimonio Familiar del Serviu y los gastos variables de la Ley de Seguridad Municipal (El Desconcierto, BioBioChile). Los recursos de los expresidentes pasan a la Segpres, con fiscalización de Contraloría (El Desconcierto, T13). En el Senado votaron en contra Karim Bianchi, Camila Flores, Alejandro Kusanovic y Vanessa Kaiser (Emol).",
-   "carrusel": {
-    "titulo": "Presupuesto 2027",
-    "etiqueta": "Despachado",
-    "color": "azul",
-    "texto": "Senado (**44 a 4**) y Cámara (**113 a 9**) aprobaron la comisión mixta. Se repuso Agricultura, con **$10.000 millones** más para INDAP, y **$131.008 millones** para empleo del Sence.",
-    "proximo": "publicación en el Diario Oficial"
-   }
-  },
-  {
    "id": "ac-rabat",
    "frente": "Acusación constitucional contra el ministro Rabat",
    "pasos": "Presentación|Comisión revisora|Sala de la Cámara|Rechazada",
@@ -108,7 +91,14 @@
    "en_que_va": "Diez diputados de oposición presentaron el 12 de noviembre una acusación contra el ministro de Justicia, Fernando Rabat, con tres capítulos: rebajas de condena a 56 condenados por delitos sexuales contra menores, rebajas a tres condenados por crímenes de lesa humanidad y entrega de información errónea o incompleta al Congreso (Emol, BioBioChile, CNN Chile). La comisión revisora la aprobó el viernes 27 por 3 votos a 2; su recomendación no obliga a la Sala (Emol, CNN Chile).",
    "que_viene": "El lunes 30 de noviembre la Cámara rechazó la acusación por 75 votos a favor, 69 en contra y 9 abstenciones, con 2 ausencias: se necesitaban 77 votos, la mayoría de los presentes (Cooperativa, Radio Paulina). El PDG votó dividido: 9 a favor, 2 en contra y 3 abstenciones. La acusación no pasa al Senado y Rabat sigue en el cargo.",
    "que_hacer": "Seguir qué pasa con las rebajas de condena ya resueltas y la relación del Gobierno con el Congreso durante la tramitación del reajuste.",
-   "detalle": "El PNL (ocho diputados) anunció voto en contra; el PDG, con 15 diputados, dio libertad de acción (T13, CNN Chile, Emol). En la comisión, el diputado Raúl Soto dijo que Justicia entregó más de 1.800 decretos de rebaja de condena firmados en ocho meses, no todos por delitos sexuales (Emol). La defensa, a cargo de Juan Ignacio Piña, sostiene que se trata de una discusión de interpretación de la ley (Emol, CNN Chile)."
+   "detalle": "El PNL (ocho diputados) anunció voto en contra; el PDG, con 15 diputados, dio libertad de acción (T13, CNN Chile, Emol). En la comisión, el diputado Raúl Soto dijo que Justicia entregó más de 1.800 decretos de rebaja de condena firmados en ocho meses, no todos por delitos sexuales (Emol). La defensa, a cargo de Juan Ignacio Piña, sostiene que se trata de una discusión de interpretación de la ley (Emol, CNN Chile).",
+   "carrusel": {
+    "titulo": "Acusación contra Rabat",
+    "etiqueta": "Rechazada",
+    "color": "azul",
+    "texto": "La Cámara la rechazó con **75 votos** a favor, **69** en contra y **9** abstenciones: se necesitaban **77**. No pasa al Senado y Rabat sigue como ministro de Justicia.",
+    "proximo": "sin trámite pendiente"
+   }
   },
   {
    "id": "mk4",
@@ -211,33 +201,6 @@
    "titulo_carrusel": "Circular de Hacienda sobre contratas abre disputa con la Mesa del Sector Público"
   },
   {
-   "fecha": "2026-11-25",
-   "tema": "Presupuesto",
-   "medio": "Emol",
-   "titulo": "Senado despacha a ley Presupuesto 2027 tras aprobar informe de Comisión Mixta con 44 votos a favor",
-   "resumen": "Cuatro votos en contra; el proyecto quedó en condiciones de convertirse en ley.",
-   "url": "https://www.emol.com/noticias/Nacional/2026/11/25/1218199/senado-despacha-presupuesto2027-informe-mixta.html",
-   "carrusel": true,
-   "orden_carrusel": 2,
-   "titulo_carrusel": "Senado despacha el Presupuesto 2027 tras aprobar la comisión mixta con 44 votos"
-  },
-  {
-   "fecha": "2026-11-24",
-   "tema": "Presupuesto",
-   "medio": "BioBioChile",
-   "titulo": "Comisión Mixta despacha acuerdo por Presupuesto 2027 con reposición de partidas clave",
-   "resumen": "Se repusieron Interior, Agricultura, Cultura y Mujer, entre otras partidas.",
-   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/11/24/comision-mixta-despacha-acuerdo-por-presupuesto-2027-con-reposicion-de-partidas-clave.shtml"
-  },
-  {
-   "fecha": "2026-11-25",
-   "tema": "Presupuesto",
-   "medio": "El Desconcierto",
-   "titulo": "Presupuesto 2027: Comisión Mixta repone fondos para sitios de memoria y partidas sociales",
-   "resumen": "$131.008 millones para el Sence y 40.000 horas docentes financiadas en Educación.",
-   "url": "https://eldesconcierto.cl/actualidad/presupuesto-2027-comision-mixta-repone-fondos-sitios-memoria-y-partidas-sociales-n5464373"
-  },
-  {
    "fecha": "2026-11-27",
    "tema": "Empleo",
    "medio": "INE",
@@ -321,7 +284,10 @@
    "medio": "CEP",
    "titulo": "Encuesta CEP N° 97, octubre-noviembre 2026",
    "resumen": "El empleo pasa a ser la tercera prioridad (35%, desde 18%) y 62% evalúa mal la economía del país.",
-   "url": "https://www.cepchile.cl/encuesta/encuesta-cep-n-97-octubre-noviembre-2026/"
+   "url": "https://www.cepchile.cl/encuesta/encuesta-cep-n-97-octubre-noviembre-2026/",
+   "carrusel": true,
+   "orden_carrusel": 2,
+   "titulo_carrusel": "Encuesta CEP: el empleo se duplica como prioridad y 62% ve mala la economía"
   }
  ]
 }
