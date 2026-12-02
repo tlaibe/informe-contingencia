@@ -56,7 +56,7 @@
    "paso_actual": 3,
    "en_que_va": "El 25 de noviembre Hacienda emitió la Circular N° 26, firmada por el ministro Quiroz, con instrucciones para la no renovación de funcionarios a contrata, cuyos cargos duran por regla general hasta el 31 de diciembre (Duplos, DF). Pide que la no renovación se haga por acto administrativo y se notifique con su texto íntegro, y que cada servicio tenga una etapa de reconsideración. La Mesa del Sector Público y la CUT rechazaron la «actuación unilateral» y acusan que se eliminaron orientaciones de versiones anteriores, como criterios objetivos, años de servicio y evaluaciones de desempeño (DF, El Dínamo). El viernes 27, como parte del acuerdo, el ministro anunció un Oficio Circular Complementario que ratifica que la no renovación requiere actos administrativos fundados, con criterios objetivos y conforme a la Ley 19.880; pide especial atención a funcionarios en edad de jubilar, con enfermedades catastróficas o terminales, o que puedan postular a incentivos al retiro; y adelanta al 1 de diciembre la comisión que revisará las presentaciones de las asociaciones (CUT, Comunicado N° 7). Al 2 de diciembre, al menos 1.085 funcionarios habían sido notificados de que no seguirán, en 19 servicios con denuncias de las asociaciones, según el registro despidoskast.cl, que elabora Danilo Herrera (Monitoreo Legislativo) a partir de comunicados de asociaciones y prensa. No hay una cifra oficial consolidada, y estar notificado no significa haber salido: hay reconsideraciones en curso.",
    "que_viene": "El martes 1 de diciembre se instala la comisión (Subsecretaría de Hacienda, Servicio Civil y Dipres) que conocerá las presentaciones de las asociaciones y velará por que los jefes de servicio cumplan ambos oficios (CUT). Las reconsideraciones deben resolverse a más tardar en la primera quincena de diciembre (DF).",
-   "que_hacer": "Exigir el acto administrativo fundado a cada funcionario notificado, presentar reconsideraciones con participación de la asociación y llevar a la comisión los casos de personas en edad de jubilar o con enfermedades graves.",
+   "que_hacer": "Exigir el acto administrativo fundado a cada funcionario notificado, presentar reconsideraciones con participación de la asociación y llevar a la comisión los casos de personas en edad de jubilar o con enfermedades graves. El conteo actualizado de no renovaciones por servicio se puede seguir en despidoskast.cl, de Danilo Herrera (Monitoreo Legislativo).",
    "detalle": "La circular pide dar facilidades para usar feriado legal, días administrativos u horas compensadas a quienes no sean renovados (Duplos). La ANEF, por medio de su presidente José Pérez Debelli, dijo que Hacienda emitirá un oficio complementario que fortalece el rol de las asociaciones, la reconsideración y la fundamentación de las decisiones, y citó la Ley 19.880 de procedimiento administrativo (BioBioChile). La circular no permite saber cuántos funcionarios dejarán sus cargos (Duplos).",
    "carrusel": {
     "titulo": "Contratas: circular de Hacienda",
@@ -163,6 +163,17 @@
    "titulo_carrusel": "Gobierno ingresa reajuste al sector público: alza de 4,6% y bono especial de hasta $180 mil"
   },
   {
+   "fecha": "2026-12-02",
+   "tema": "Contratas",
+   "medio": "despidoskast.cl",
+   "titulo": "Despidos Kast: no renovaciones y despidos en el Estado",
+   "resumen": "Registro de Danilo Herrera (Monitoreo Legislativo) con los casos por servicio, a partir de asociaciones y prensa: al menos 1.085 notificados en 19 servicios al 2 de diciembre.",
+   "url": "https://despidoskast.cl",
+   "carrusel": true,
+   "orden_carrusel": 4,
+   "titulo_carrusel": "Registro de no renovaciones en el Estado: +1.085 notificados en 19 servicios"
+  },
+  {
    "fecha": "2026-11-30",
    "tema": "Acusación constitucional",
    "medio": "Cooperativa",
@@ -195,10 +206,7 @@
    "medio": "El Dínamo",
    "titulo": "La circular de Hacienda sobre no renovación de funcionarios a contrata que abre disputa con Mesa del Sector Público",
    "resumen": "La Mesa acusa que se eliminaron criterios objetivos; las reconsideraciones vencen en la primera quincena de diciembre.",
-   "url": "https://www.eldinamo.cl/politica/2026/11/26/la-circular-de-hacienda-sobre-no-renovacion-de-funcionarios-a-contrata-que-abre-disputa-con-mesa-del-sector-publico/",
-   "carrusel": true,
-   "orden_carrusel": 4,
-   "titulo_carrusel": "Circular de Hacienda sobre contratas abre disputa con la Mesa del Sector Público"
+   "url": "https://www.eldinamo.cl/politica/2026/11/26/la-circular-de-hacienda-sobre-no-renovacion-de-funcionarios-a-contrata-que-abre-disputa-con-mesa-del-sector-publico/"
   },
   {
    "fecha": "2026-11-27",
