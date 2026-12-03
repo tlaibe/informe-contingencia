@@ -67,6 +67,23 @@
    }
   },
   {
+   "id": "art-102-dirigentes",
+   "frente": "Reporte de sueldos y horas de dirigentes sindicales en empresas del Estado",
+   "pasos": "Indicación al proyecto de reajuste|Cámara|Senado|Ley",
+   "paso_actual": 2,
+   "en_que_va": "En la tramitación del proyecto de reajuste se agregó un nuevo artículo 102. Durante 2027, cada trimestre, las empresas en que el Estado tenga representación o aportes de capital mayoritario deberán informar a la Comisión de Trabajo y Seguridad Social de la Cámara las remuneraciones de los dirigentes sindicales, las horas que dedican a funciones sindicales o gremiales y las que destinan a sus funciones laborales (texto de la indicación N° 17 al proyecto, boletín 18.940).",
+   "que_viene": "La norma sigue la suerte del proyecto de reajuste, con discusión inmediata: debe pasar por la Sala de la Cámara y por el Senado, donde puede modificarse o eliminarse.",
+   "que_hacer": "Los sindicatos de empresas con participación estatal deben saber que, si la norma se aprueba, sus remuneraciones y horas sindicales se informarán al Congreso cada trimestre de 2027. Conviene plantear la discusión a los parlamentarios antes de la votación en Sala y en el Senado.",
+   "detalle": "El artículo se refiere solo a los dirigentes sindicales: no exige informar lo mismo de otros cargos de esas empresas. Tampoco dice qué hará la Comisión de Trabajo con la información ni si será pública. La norma no formó parte de los temas del acuerdo con la Mesa del Sector Público que informó la CUT (Comunicado N° 7, 28 nov). Ese acuerdo incluía, en cambio, una norma de indemnidad salarial en respuesta a las demandas de libertad sindical.",
+   "carrusel": {
+    "titulo": "Sueldos de dirigentes sindicales",
+    "etiqueta": "Nuevo en el reajuste",
+    "color": "naranjo",
+    "texto": "Se agregó un **artículo 102**: en 2027, las empresas con representación o capital mayoritario del Estado deberán informar **cada trimestre** a la Comisión de Trabajo los sueldos y **horas sindicales** de sus dirigentes.",
+    "proximo": "votación del reajuste en Sala y Senado"
+   }
+  },
+  {
    "id": "sala-cuna",
    "frente": "Sala Cuna Universal",
    "pasos": "Senado|Comisión de Trabajo|Comisión de Hacienda|Sala de la Cámara|Tercer trámite en el Senado|Promulgación y Diario Oficial|Ley",
@@ -81,23 +98,6 @@
     "color": "azul",
     "texto": "Aprobada por **27 votos** a **13**; falta la firma del Presidente y el Diario Oficial. El tope de **20%** al copago quedó en el proyecto de reajuste (art. 83): las salas cuna no podrán cobrar más de 20% sobre el aporte.",
     "proximo": "promulgación · tope al copago, en ley de reajuste"
-   }
-  },
-  {
-   "id": "ac-rabat",
-   "frente": "Acusación constitucional contra el ministro Rabat",
-   "pasos": "Presentación|Comisión revisora|Sala de la Cámara|Rechazada",
-   "paso_actual": 4,
-   "en_que_va": "Diez diputados de oposición presentaron el 12 de noviembre una acusación contra el ministro de Justicia, Fernando Rabat, con tres capítulos: rebajas de condena a 56 condenados por delitos sexuales contra menores, rebajas a tres condenados por crímenes de lesa humanidad y entrega de información errónea o incompleta al Congreso (Emol, BioBioChile, CNN Chile). La comisión revisora la aprobó el viernes 27 por 3 votos a 2; su recomendación no obliga a la Sala (Emol, CNN Chile).",
-   "que_viene": "El lunes 30 de noviembre la Cámara rechazó la acusación por 75 votos a favor, 69 en contra y 9 abstenciones, con 2 ausencias: se necesitaban 77 votos, la mayoría de los presentes (Cooperativa, Radio Paulina). El PDG votó dividido: 9 a favor, 2 en contra y 3 abstenciones. La acusación no pasa al Senado y Rabat sigue en el cargo.",
-   "que_hacer": "Seguir qué pasa con las rebajas de condena ya resueltas y la relación del Gobierno con el Congreso durante la tramitación del reajuste.",
-   "detalle": "El PNL (ocho diputados) anunció voto en contra; el PDG, con 15 diputados, dio libertad de acción (T13, CNN Chile, Emol). En la comisión, el diputado Raúl Soto dijo que Justicia entregó más de 1.800 decretos de rebaja de condena firmados en ocho meses, no todos por delitos sexuales (Emol). La defensa, a cargo de Juan Ignacio Piña, sostiene que se trata de una discusión de interpretación de la ley (Emol, CNN Chile).",
-   "carrusel": {
-    "titulo": "Acusación contra Rabat",
-    "etiqueta": "Rechazada",
-    "color": "azul",
-    "texto": "La Cámara la rechazó con **75 votos** a favor, **69** en contra y **9** abstenciones: se necesitaban **77**. No pasa al Senado y Rabat sigue como ministro de Justicia.",
-    "proximo": "sin trámite pendiente"
    }
   },
   {
