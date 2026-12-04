@@ -58,19 +58,25 @@
         "servicio": "SLEP Chiloé",
         "titulo": "Julio, el mejor profesor de música de Chile",
         "texto": "En noviembre ganó el **Global Teacher Prize Chile** por su trabajo en Puqueldón, donde une la música con el patrimonio ancestral. Semanas después, el SLEP le notificó que no renovará su contrato desde febrero de 2027.",
-        "fuente": "The Clinic y La Cuarta, 3 dic"
+        "fuente": "The Clinic y La Cuarta, 3 dic",
+        "destacado": "El mejor profesor de música de Chile",
+        "nombre": "Julio · 17 años en escuelas rurales de Chiloé"
       },
       {
         "cifra": "2 despidos",
         "etiqueta": "en un mismo hogar",
         "servicio": "Minecon e Interior",
         "titulo": "Mauricio y Elisa",
-        "texto": "Mauricio es ingeniero civil y llevaba **13 años** en el Ministerio de Economía. Elisa es psicóloga y llevaba **2 años** en el Ministerio del Interior. Los dos fueron notificados de que no seguirán en 2027.",
-        "fuente": "Testimonio recibido por el Radar"
+        "texto": "Él es ingeniero civil y llevaba **13 años** en el Ministerio de Economía. Ella es psicóloga y llevaba **2 años** en el Ministerio del Interior. Los dos fueron notificados de que no seguirán en 2027.",
+        "fuente": "Testimonio recibido por el Radar",
+        "destacado": "Una pareja despedida",
+        "nombre": "Mauricio y Elisa · tres hijos"
       }
     ],
-    "cierre_titulo": "Lo que no muestran las cifras",
-    "cierre": "Cada no renovación es una familia que llega a fin de año sin saber de qué vivirá en enero, con un desempleo de 10%."
+    "cierre_titulo": "Despidos sin criterio de desempeño",
+    "cierre": "En Desarrollo Social, el IND y la Seremi de Salud del Biobío, las asociaciones informan que sus socios despedidos tenían calificación Lista 1 o 2, las más altas (despidoskast.cl).",
+    "kicker": "Casos",
+    "titulo": "A quiénes están despidiendo"
   },
   "servicio": {
     "nombre": "Dirección del Trabajo",

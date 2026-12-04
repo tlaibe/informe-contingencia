@@ -109,30 +109,24 @@
     return s;
   }
 
-  // 03 Historias humanas
+  // 03 Historias (casos)
   function historias() {
     const h = ed.historias;
     const s = base('#F4F5F7');
     const cuerpo = css(el('div'), 'display:flex;flex-direction:column;gap:22px;flex-grow:1;justify-content:space-between');
     h.items.forEach((r) => {
-      const c = tarjeta(`padding:34px 40px;display:flex;flex-direction:column;gap:16px;border-left:12px solid ${ORANGE};flex-grow:1;justify-content:center`);
-      const cab = css(el('div'), 'display:flex;justify-content:space-between;align-items:flex-start;gap:20px');
-      const [num, ...uni] = String(r.cifra).split(' ');
-      const cifra = css(el('span', null, num), `font-size:84px;font-weight:800;color:${ORANGE};line-height:1`);
-      if (uni.length) cifra.append(css(el('span', null, ' ' + uni.join(' ')), 'font-size:36px;font-weight:800'));
-      const ci = css(el('div'), 'display:flex;flex-direction:column;gap:4px');
-      ci.append(cifra, css(el('span', null, r.etiqueta), `font-size:20px;font-weight:600;color:${GRAY}`));
-      cab.append(ci, css(el('span', null, r.servicio), `flex:none;font-size:19px;font-weight:700;background:${NAVY};color:#fff;border-radius:999px;padding:8px 18px`));
+      const c = tarjeta(`padding:32px 40px;display:flex;flex-direction:column;gap:12px;border-left:12px solid ${ORANGE};flex-grow:1;justify-content:center`);
       c.append(
-        cab,
-        css(el('h3', null, r.titulo), 'margin:0;font-size:36px;line-height:1.15;font-weight:800'),
-        css(rich('p', null, r.texto), `margin:0;font-size:25px;line-height:1.45;font-weight:500;color:${BODY}`),
+        css(el('span', null, r.servicio), `align-self:flex-start;font-size:19px;font-weight:700;background:${NAVY};color:#fff;border-radius:999px;padding:8px 18px`),
+        css(el('h3', null, r.destacado), `margin:0;font-size:42px;line-height:1.08;font-weight:800;color:${ORANGE}`),
+        css(el('span', null, r.nombre), 'font-size:27px;font-weight:800'),
+        css(rich('p', null, r.texto), `margin:0;font-size:24px;line-height:1.45;font-weight:500;color:${BODY}`),
         fuente(r.fuente)
       );
       cuerpo.append(c);
     });
-    cuerpo.append(cajaAzul(h.cierre_titulo, h.cierre, 27));
-    s.append(encabezado(3), titulo('Historias humanas', 'Detrás de las cifras', 64), cuerpo);
+    cuerpo.append(cajaAzul(h.cierre_titulo, h.cierre, 23));
+    s.append(encabezado(3), titulo(h.kicker || 'Historias humanas', h.titulo || 'Detrás de las cifras', 58), cuerpo);
     return s;
   }
 

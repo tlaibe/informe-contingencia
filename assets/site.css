@@ -134,3 +134,5 @@ a { color: var(--orange-text); }
 .ic-fuentes { margin: 0; padding-left: 1.2rem; display: grid; gap: 6px; font-size: .9rem; }
 .ic-select { max-width: 100%; }
 .ic-select select { max-width: 100%; min-width: 0; text-overflow: ellipsis; }
+.ic-pol-item h3.ic-destacado { color: var(--orange-text); font-size: 1.5rem; font-weight: 800; line-height: 1.15; }
+.ic-nombre { font-weight: 800; }

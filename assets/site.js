@@ -166,11 +166,12 @@
 
     const h = ed.historias;
     if (h) {
-      const s = seccion('Historias humanas', 'Detrás de las cifras.');
+      const s = seccion(h.titulo || 'Historias humanas', h.kicker || '');
       const grid = el('div', 'ic-pol');
       (h.items || []).forEach((r) => {
-        const c = tarjetaCifra(r.cifra, r.etiqueta, r.titulo, r.texto, r.fuente, 'ic-historia');
-        if (r.servicio) c.insertBefore(el('span', 'ic-tag', r.servicio), c.firstChild);
+        const c = el('article', 'ic-card ic-pol-item ic-historia');
+        if (r.servicio) c.append(el('span', 'ic-tag', r.servicio));
+        c.append(el('h3', 'ic-destacado', r.destacado || r.titulo), el('span', 'ic-nombre', r.nombre || ''), rich('p', null, r.texto), fuente(r.fuente));
         grid.append(c);
       });
       s.append(grid, sintesis(h.cierre_titulo, h.cierre));
