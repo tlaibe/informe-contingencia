@@ -10,7 +10,7 @@ const { chromium } = require('playwright');
 
 const raiz = path.resolve(__dirname, '..');
 const id = process.argv[2];
-if (!/^\d{4}-\d{2}-\d{2}$/.test(id || '')) { console.error('Uso: node scripts/generar-carrusel.js AAAA-MM-DD'); process.exit(1); }
+if (!/^\d{4}-\d{2}-\d{2}(-[a-z0-9-]+)?$/.test(id || '')) { console.error('Uso: node scripts/generar-carrusel.js AAAA-MM-DD'); process.exit(1); }
 const edPath = path.join(raiz, 'ediciones', id, 'edicion.json');
 if (!fs.existsSync(edPath)) { console.error('No existe ' + edPath); process.exit(1); }
 const ed = JSON.parse(fs.readFileSync(edPath, 'utf8'));
@@ -24,7 +24,12 @@ const server = http.createServer((req, res) => {
   fs.createReadStream(file).pipe(res);
 });
 
-const nombres = ['01-portada', '02-datos-en-facil', '03-resumen-politico', '04-seguimiento-legislativo', '05-noticias-de-la-semana'];
+// Las ediciones especiales ("tipo": "especial") usan su propia plantilla y nombres de lámina.
+const especial = ed.tipo === 'especial';
+const plantilla = especial ? 'especial.html' : 'carrusel.html';
+const nombres = especial
+  ? ['01-portada', '02-reporte-global', '03-historias-humanas', '04-impacto-por-servicio', '05-alerta-sindical', '06-que-hacer']
+  : ['01-portada', '02-datos-en-facil', '03-resumen-politico', '04-seguimiento-legislativo', '05-noticias-de-la-semana'];
 
 server.listen(0, '127.0.0.1', async () => {
   const port = server.address().port;
@@ -35,7 +40,7 @@ server.listen(0, '127.0.0.1', async () => {
   const problemas = [];
   page.on('pageerror', (e) => problemas.push('Error en la plantilla: ' + e.message));
   for (let n = 1; n <= nombres.length; n++) {
-    await page.goto(`http://127.0.0.1:${port}/plantillas/carrusel.html?ed=${id}&lamina=${n}`);
+    await page.goto(`http://127.0.0.1:${port}/plantillas/${plantilla}?ed=${id}&lamina=${n}`);
     await page.waitForSelector('body[data-listo="1"]', { timeout: 20000 });
     // Revisión de desborde: cualquier elemento que se salga del cuadro de 1080 × 1350.
     const desborde = await page.evaluate(() => {
@@ -59,15 +64,15 @@ server.listen(0, '127.0.0.1', async () => {
   const items = nombres.map((n) => `<figure><img src="${n}.png" alt="${n}" loading="lazy"><figcaption><a href="${n}.png" download data-goatcounter-click="descarga/${id}/${n}">Descargar ${n}.png</a></figcaption></figure>`).join('\n');
   fs.writeFileSync(path.join(salida, 'index.html'), `<!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Carrusel N° ${ed.numero} · Radar Informativo</title>
+<title>${especial ? 'Edición especial' : 'Carrusel N° ' + ed.numero} · Radar Informativo</title>
 <link rel="stylesheet" href="../../../assets/fonts.css">
 <style>body{margin:0;background:#F4F5F7;color:#0B2D5E;font-family:Montserrat,system-ui,sans-serif;padding:24px}
 main{max-width:1100px;margin:0 auto}h1{font-size:1.5rem}a{color:#C2410C;font-weight:700}
 .grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
 figure{margin:0;background:#fff;border-radius:12px;padding:12px}img{width:100%;height:auto;display:block;border-radius:6px}figcaption{margin-top:8px;font-size:.85rem}</style>
 <script data-goatcounter="https://radar-ii.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></head>
-<body><main><p><a href="../../../?ed=${id}">← Volver al informe</a></p>
-<h1>Carrusel · Edición N° ${ed.numero} · ${ed.rango}</h1>
+<body><main>${especial ? '<p><a href="../../../">← Ir al Radar Informativo</a></p>' : `<p><a href="../../../?ed=${id}">← Volver al informe</a></p>`}
+<h1>Carrusel · ${especial ? 'Edición especial · ' + ed.portada.tema : 'Edición N° ' + ed.numero} · ${ed.rango}</h1>
 <p>Láminas de 1080 × 1350 px para Instagram, LinkedIn o WhatsApp.</p>
 <div class="grid">${items}</div></main></body></html>
 `);

@@ -1,0 +1,207 @@
+{
+  "id": "2026-12-03-especial",
+  "tipo": "especial",
+  "numero": "Especial",
+  "estado": "borrador",
+  "rango": "3 de diciembre de 2026",
+  "portada": {
+    "kicker": "Edición especial · 3 de diciembre 2026",
+    "tema": "Despidos en el Estado",
+    "bajada": "Cifras, historias y qué hacer ante las no renovaciones de contratas para 2027."
+  },
+  "global": {
+    "cifra": "+1.273",
+    "etiqueta": "funcionarios notificados de que no seguirán",
+    "texto": "En **40 servicios**, según el registro **despidoskast.cl**, con datos de asociaciones y prensa. Son el **1,1% del personal a contrata** del gobierno central. No hay cifra oficial: el Servicio Civil la tendrá a mediados de diciembre.",
+    "fuente": "despidoskast.cl, actualizado al 3 dic",
+    "barras_titulo": "Dónde se concentran",
+    "barras": [
+      {
+        "servicio": "Ministerio de Educación",
+        "valor": 145,
+        "texto": "145",
+        "fuente": "ANDIME, 2 dic"
+      },
+      {
+        "servicio": "Dirección del Trabajo",
+        "valor": 100,
+        "texto": "100",
+        "fuente": "ANEF, 30 nov"
+      },
+      {
+        "servicio": "Ministerio de Desarrollo Social",
+        "valor": 88,
+        "texto": "88",
+        "fuente": "ASOFUMI, 1 dic"
+      },
+      {
+        "servicio": "Subsecretaría de Prevención del Delito",
+        "valor": 83,
+        "texto": "83",
+        "fuente": "La Tercera, 1 dic"
+      },
+      {
+        "servicio": "Servicio Nacional de Migraciones",
+        "valor": 82,
+        "texto": "82",
+        "fuente": "AFUNAMIG, 30 nov"
+      }
+    ],
+    "cierre_titulo": "Donde más pesa",
+    "cierre": "En el Ministerio de la Mujer, los despidos llegan al 11,9% de su personal a contrata: 63 de 530 personas, entre el ministerio y SernamEG. Le siguen el IND (7%) y Bienes Nacionales (6,6%)."
+  },
+  "historias": {
+    "items": [
+      {
+        "cifra": "17 años",
+        "etiqueta": "en escuelas rurales de Chiloé",
+        "servicio": "SLEP Chiloé",
+        "titulo": "Julio, el mejor profesor de música de Chile",
+        "texto": "En noviembre ganó el **Global Teacher Prize Chile** por su trabajo en Puqueldón, donde une la música con el patrimonio ancestral. Semanas después, el SLEP le notificó que no renovará su contrato desde febrero de 2027.",
+        "fuente": "The Clinic y La Cuarta, 3 dic"
+      },
+      {
+        "cifra": "2 despidos",
+        "etiqueta": "en un mismo hogar",
+        "servicio": "Minecon e Interior",
+        "titulo": "Mauricio y Elisa",
+        "texto": "Mauricio es ingeniero civil y llevaba **13 años** en el Ministerio de Economía. Elisa es psicóloga y llevaba **2 años** en el Ministerio del Interior. Los dos fueron notificados de que no seguirán en 2027.",
+        "fuente": "Testimonio recibido por el Radar"
+      }
+    ],
+    "cierre_titulo": "Lo que no muestran las cifras",
+    "cierre": "Cada no renovación es una familia que llega a fin de año sin saber de qué vivirá en enero, con un desempleo de 10%."
+  },
+  "servicio": {
+    "nombre": "Dirección del Trabajo",
+    "titulo": "Jibarización de la DT",
+    "cifras": [
+      {
+        "cifra": "100",
+        "etiqueta": "no renovaciones notificadas",
+        "fuente": "ANEF, 30 nov"
+      },
+      {
+        "cifra": "705",
+        "etiqueta": "fiscalizadores a contrata: 55% del total",
+        "fuente": "Dipres, dotación a jun 2026"
+      },
+      {
+        "cifra": "-50",
+        "etiqueta": "cupos de personal en el Presupuesto 2027",
+        "fuente": "Dipres, proyecto 2027"
+      }
+    ],
+    "bloques": [
+      {
+        "titulo": "Qué está en juego",
+        "texto": "La DT es la que fiscaliza que se respeten los derechos laborales. Los 100 casos equivalen a **8% de su personal a contrata** (1.264 personas). No se ha informado cuántos son fiscalizadores, y la ANEF advierte que podrían superar los 300."
+      },
+      {
+        "titulo": "Más trabajo, menos manos",
+        "texto": "En 2025 hubo **498 mil despidos** por necesidades de la empresa, la cifra más alta desde la pandemia (DT). Ahora el desempleo llega a 10% (INE) y la dotación máxima de la DT baja de 2.389 a 2.339 personas."
+      }
+    ],
+    "cierre_titulo": "Lo clave",
+    "cierre": "Menos personal en la DT es menos fiscalización justo cuando más se necesita. Las asociaciones piden saber con qué criterio se eligió a los despedidos; el director David Oddó no las recibió el 30 nov (ANEF)."
+  },
+  "que_hacer": {
+    "pasos": [
+      {
+        "titulo": "Revisa la notificación",
+        "plazo": "Hoy",
+        "texto": "Debe ser un **acto administrativo fundado**, entregado en persona o por carta certificada. Un WhatsApp o una llamada no sirven."
+      },
+      {
+        "titulo": "Pide reconsideración",
+        "plazo": "Antes del 10 dic",
+        "texto": "Ante tu servicio, con antecedentes nuevos. Los servicios deben enviar a Hacienda los fundamentos de cada caso antes del **10 dic**."
+      },
+      {
+        "titulo": "Sube a la comisión",
+        "plazo": "Desde el 15 dic",
+        "texto": "Lo que no se resuelva en el servicio pasa a una instancia con el subsecretario de Hacienda, Dipres y el Servicio Civil."
+      },
+      {
+        "titulo": "Recurso de protección",
+        "plazo": "30 días",
+        "texto": "En la Corte de Apelaciones, **30 días corridos** desde la notificación. Pide orden de no innovar para seguir trabajando mientras se resuelve."
+      }
+    ],
+    "proteger_titulo": "Casos que exigen especial cuidado",
+    "proteger": "Más de 5 años a contrata (confianza legítima), edad de jubilar o incentivo al retiro, enfermedades graves o más de 180 días de licencia (exige pasar antes por COMPIN), sumarios pendientes y denunciantes por Ley Karin o probidad.",
+    "cierre_titulo": "Ninguna causal es automática",
+    "cierre": "El mal desempeño debe ser proporcional, la reestructuración, formalizada antes, y el recorte, demostrado con cifras. Siempre hay que justificar por qué esa persona y no otra."
+  },
+  "fuentes": [
+    {
+      "texto": "despidoskast.cl, registro de no renovaciones (3 dic)",
+      "url": "https://despidoskast.cl"
+    },
+    {
+      "texto": "BioBioChile: ANEF alerta por más de 700 desvinculaciones (30 nov)",
+      "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/11/30/anef-alerta-por-mas-de-700-desvinculaciones-al-vencer-plazo-para-renovar-contratas-en-el-estado.shtml"
+    },
+    {
+      "texto": "ANEF: ANEF y ANDIME rechazan 145 desvinculaciones en el Mineduc (3 dic)",
+      "url": "https://anef.cl/anef-y-andime-rechazan-145-desvinculaciones-en-el-ministerio-de-educacion-y-exigen-fundamentos-a-las-autoridades/"
+    },
+    {
+      "texto": "The Clinic: denuncian más de 80 despidos en la Subsecretaría de Prevención del Delito (30 nov)",
+      "url": "https://www.theclinic.cl/2026/11/30/una-verdadera-masacre-laboral-denuncian-mas-de-80-despidos-de-funcionarios-en-la-subsecretaria-de-prevencion-del-delito"
+    },
+    {
+      "texto": "La Tercera: gobierno activa catastro interno y abre revisión de casos (1 dic)",
+      "url": "https://www.latercera.com/nacional/noticia/el-dia-despues-de-las-no-renovaciones-de-contratas-de-kast-gobierno-activa-catastro-interno-y-abre-revision-de-casos/"
+    },
+    {
+      "texto": "The Clinic: SLEP de Chiloé desvincula a profesor elegido como el mejor docente de música de Chile (3 dic)",
+      "url": "https://www.theclinic.cl/2026/12/03/slep-de-chiloe-desvincula-a-profesor-elegido-como-el-mejor-docente-de-musica-de-chile-a-semanas-de-haber-recibido-el-reconocimiento/"
+    },
+    {
+      "texto": "La Cuarta: despiden a profesor recién galardonado con el Global Teacher Prize (3 dic)",
+      "url": "https://www.lacuarta.com/chile/noticia/debido-a-los-recortes-despiden-a-profesor-recien-galardonado-con-el-global-teacher-prize-el-nobel-de-educacion/"
+    },
+    {
+      "texto": "Dipres: dotación de la Dirección del Trabajo, Proyecto de Ley de Presupuestos 2027",
+      "url": "https://www.dipres.gob.cl/597/articles-432001_doc_pdf.pdf"
+    },
+    {
+      "texto": "Veredictum: Reajuste sector público, idea de legislar aprobada unánime (3 dic)",
+      "url": "https://veredictum.cl/reajuste-sector-publico-idea-de-legislar-aprobada-unanime/"
+    },
+    {
+      "texto": "DOE: Gobierno ingresa proyecto de reajuste del sector público del 4,6% (Boletín 18.940-05)",
+      "url": "https://actualidadjuridica.doe.cl/gobierno-ingresa-proyecto-de-reajuste-del-sector-publico-del-46/"
+    },
+    {
+      "texto": "El Clarín: los servicios públicos que comienzan a perder sus equipos profesionales (1 dic)",
+      "url": "https://www.elclarin.cl/2026/12/01/despidos-estado-servicios-publicos-kast/"
+    },
+    {
+      "texto": "CNN Chile: 498 mil despidos por necesidades de la empresa en 2025, según la DT (18 feb)",
+      "url": "https://www.cnnchile.com/negocios/alza-de-despidos-por-necesidades-de-la-empresa-498-mil-casos-en-2025-la-cifra-mas-alta-desde-la-pandemia_20260218/"
+    }
+  ],
+  "sindical": {
+    "kicker": "Alerta sindical",
+    "titulo": "Persecución de dirigentes",
+    "cifra": "proyecto de reajuste",
+    "etiqueta": "Artículo 102 nuevo",
+    "fuente": "Boletín 18.940-05",
+    "norma": "El 2 de diciembre, el Gobierno ingresó indicaciones al proyecto. Una agrega un artículo 102: durante 2027, cada trimestre, las empresas con capital mayoritario del Estado (como Codelco o ENAP) deberán informar a la Comisión de Trabajo de la Cámara **el sueldo de cada dirigente sindical** y sus horas sindicales y laborales.",
+    "bloques": [
+      {
+        "titulo": "Por qué preocupa",
+        "texto": "Las horas de trabajo sindical son un **derecho legal** (art. 249 del Código del Trabajo). Además, la información se pide individualizada, lo que expone los datos personales de los trabajadores. Podría afectar la **libertad sindical**."
+      },
+      {
+        "titulo": "Socava la buena fe del acuerdo con la Mesa",
+        "texto": "La norma se incluye en **la misma ley que refleja el acuerdo** firmado con la Mesa del Sector Público, perjudicando a los mismos trabajadores que el proyecto debería beneficiar y proteger."
+      }
+    ],
+    "cierre_titulo": "Lo que viene",
+    "cierre": "La Comisión de Hacienda aprobó la idea de legislar el 3 dic. La votación en particular sigue el lunes 14 dic, con la meta de llegar a la Sala ese mismo día. Ese es el plazo para pedir que se elimine.",
+    "antecifra": "Indicación del Gobierno al"
+  }
+}
