@@ -61,10 +61,17 @@
         "fuente": "The Clinic y La Cuarta, 3 dic",
         "destacado": "El mejor profesor de música de Chile",
         "nombre": "Julio · 17 años en escuelas rurales de Chiloé"
+      },
+      {
+        "servicio": "Instituto Nacional de Deportes",
+        "destacado": "Despedidos tras denunciar maltrato",
+        "nombre": "18 socios de ASOFIND, todos calificados en Lista 1",
+        "texto": "Entre los no renovados hay funcionarios con denuncias vigentes por maltrato laboral bajo la **Ley Karin** y la única socia de la asociación en Aysén, lo que ASOFIND califica de represalia. Las jefaturas directas no fueron consultadas.",
+        "fuente": "Comunicado ASOFIND N° 5, 1 dic"
       }
     ],
-    "cierre_titulo": "Despidos sin criterio de desempeño",
-    "cierre": "En Desarrollo Social, el IND y la Seremi de Salud del Biobío, las asociaciones informan que sus socios despedidos tenían calificación Lista 1 o 2, las más altas (despidoskast.cl).",
+    "cierre_titulo": "Un patrón que preocupa",
+    "cierre": "En la Seremi de Salud de La Araucanía, 8 de los 10 despedidos son mujeres y 9 son socios de la asociación (AFUSSA). En Aduanas desvincularon al expresidente de su gremio (ANFACH).",
     "kicker": "Casos",
     "titulo": "A quiénes están despidiendo"
   },
@@ -178,6 +185,14 @@
     {
       "texto": "CNN Chile: 498 mil despidos por necesidades de la empresa en 2025, según la DT (18 feb)",
       "url": "https://www.cnnchile.com/negocios/alza-de-despidos-por-necesidades-de-la-empresa-498-mil-casos-en-2025-la-cifra-mas-alta-desde-la-pandemia_20260218/"
+    },
+    {
+      "texto": "ASOFIND: Comunicado N° 5 sobre desvinculaciones en el IND (1 dic)",
+      "url": "https://asofind.cl/comunicado-asofind-no5/"
+    },
+    {
+      "texto": "Radio Nuevo Mundo: 8 de los 10 despedidos de la Seremi de Salud de La Araucanía son mujeres (30 nov)",
+      "url": "https://radionuevomundo.cl/2026/11/sesgo-de-genero-y-persecucion-sindical-8-de-los-10-funcionarios-despedidos-de-la-seremi-de-salud-de-la-araucania-son-mujeres/"
     }
   ],
   "sindical": {
