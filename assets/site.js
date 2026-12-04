@@ -9,12 +9,14 @@
   const meta = lista.find((e) => e.id === pedida) || vig;
   if (!meta) { $('ic-kicker').textContent = 'Aún no hay ediciones publicadas.'; return; }
   const ed = await IC.edicion(meta.id);
+  const especial = ed.tipo === 'especial';
 
   // Selector y archivo: solo ediciones publicadas, más la que se está viendo si es borrador.
   const visibles = lista.filter((e) => (e.estado === 'publicada' && e.archivo !== false) || e.id === meta.id).sort((a, b) => b.id.localeCompare(a.id));
   const sel = $('ic-ediciones');
   visibles.forEach((e) => {
-    const o = new Option('N° ' + e.numero + ' · ' + e.rango + (e.estado !== 'publicada' ? ' (borrador)' : ''), e.id);
+    const nombre = e.tipo === 'especial' ? 'Especial · ' + (e.tema || '') + ' · ' + e.rango : 'N° ' + e.numero + ' · ' + e.rango;
+    const o = new Option(nombre + (e.estado !== 'publicada' ? ' (borrador)' : ''), e.id);
     o.selected = e.id === meta.id;
     sel.append(o);
   });
@@ -25,7 +27,7 @@
     const li = el('li');
     const a = el('a');
     a.href = e.id === (vig && vig.id) ? './' : '?ed=' + encodeURIComponent(e.id);
-    a.append(el('span', null, 'Edición N° ' + e.numero + ' · ' + e.rango));
+    a.append(el('span', null, IC.etiqueta(e)));
     if (e.id === (vig && vig.id)) a.append(el('span', 'actual', 'Vigente'));
     li.append(a);
     $('ic-archivo').append(li);
@@ -34,15 +36,27 @@
   // Sin ediciones previas no hay archivo que mostrar.
   $('archivo').style.display = visibles.length < 2 ? 'none' : '';
 
+  // En la portada, avisa si hay una edición especial publicada más nueva que la vigente.
+  const ultimaEspecial = lista.filter((e) => e.tipo === 'especial' && e.estado === 'publicada').sort((a, b) => b.id.localeCompare(a.id))[0];
+  if (!pedida && ultimaEspecial && vig && ultimaEspecial.id > vig.id) {
+    const aviso = $('ic-aviso-especial');
+    aviso.href = '?ed=' + encodeURIComponent(ultimaEspecial.id);
+    $('ic-aviso-tema').textContent = (ultimaEspecial.tema || '') + ' · ' + ultimaEspecial.rango;
+    aviso.hidden = false;
+  }
+
   // Encabezado
-  $('ic-kicker').textContent = 'Edición N° ' + ed.numero + ' · ' + ed.rango;
+  $('ic-kicker').textContent = especial ? ed.portada.kicker || ('Edición especial · ' + ed.rango) : 'Edición N° ' + ed.numero + ' · ' + ed.rango;
   $('ic-bajada').textContent = (ed.portada && ed.portada.bajada) || '';
-  document.title = 'Radar Informativo N° ' + ed.numero + ' · Ingeniería Institucional';
+  if (especial && ed.portada.tema) { $('ic-tema').textContent = ed.portada.tema; $('ic-tema').hidden = false; }
+  document.title = (especial ? 'Radar Informativo · Edición especial: ' + ed.portada.tema : 'Radar Informativo N° ' + ed.numero) + ' · Ingeniería Institucional';
   $('ic-borrador').hidden = ed.estado === 'publicada';
-  $('ic-anterior').hidden = !(ed.estado === 'publicada' && vig && ed.id !== vig.id);
+  $('ic-anterior').hidden = !(ed.estado === 'publicada' && vig && ed.id !== vig.id && !especial);
   const desc = $('ic-descarga');
   desc.href = 'ediciones/' + ed.id + '/carrusel/';
   desc.hidden = false;
+
+  if (especial) { edicionEspecial(ed); return; }
 
   // 02 Resumen político
   (ed.resumen.items || []).forEach((r) => {
@@ -97,4 +111,121 @@
     });
     $('ic-noticias').append(g);
   });
+
+  // Edición especial: mismas secciones que su carrusel (reporte global, historias, servicio, alerta sindical, qué hacer y fuentes).
+  function edicionEspecial(ed) {
+    document.querySelectorAll('.ic-semanal').forEach((s) => { s.hidden = true; });
+    const cont = $('ic-especial');
+    cont.hidden = false;
+    let n = 0;
+    const seccion = (titulo, intro) => {
+      const s = el('section', 'ic-panel');
+      const h = el('div', 'ic-sec');
+      h.append(el('span', 'ic-sec-n', String(++n).padStart(2, '0') + '.'), el('h2', null, titulo));
+      s.append(h);
+      if (intro) s.append(el('p', 'ic-intro', intro));
+      cont.append(s);
+      return s;
+    };
+    const sintesis = (titulo, texto) => { const d = el('div', 'ic-sintesis'); d.append(el('span', null, titulo), el('p', null, texto)); return d; };
+    const fuente = (t) => el('span', 'ic-src', 'Fuente: ' + t);
+    const tarjetaCifra = (cifra, etiqueta, titulo, texto, src, extra) => {
+      const c = el('article', 'ic-card ic-pol-item' + (extra ? ' ' + extra : ''));
+      c.append(el('span', 'ic-pol-num', cifra), el('span', 'ic-pol-lab', etiqueta));
+      if (titulo) c.append(el('h3', null, titulo));
+      if (texto) c.append(rich('p', null, texto));
+      if (src) c.append(fuente(src));
+      return c;
+    };
+
+    const g = ed.global;
+    if (g) {
+      const s = seccion('Reporte global', 'Los despidos en cifras.');
+      const hero = el('article', 'ic-card ic-hero-cifra');
+      const izq = el('div', 'ic-pol-item');
+      izq.append(el('span', 'ic-pol-num', g.cifra), el('span', 'ic-pol-lab', g.etiqueta));
+      const der = el('div');
+      der.append(rich('p', null, g.texto), fuente(g.fuente));
+      hero.append(izq, der);
+      const barras = el('div', 'ic-card ic-bars');
+      barras.append(el('h3', null, g.barras_titulo || 'Dónde se concentran'));
+      const max = Math.max(...(g.barras || []).map((b) => b.valor));
+      (g.barras || []).forEach((b, i) => {
+        const fila = el('div');
+        const head = el('div', 'ic-bar-head');
+        head.append(el('span', null, b.servicio), el('span', 'ic-src', b.fuente));
+        const track = el('div', 'ic-bar-track');
+        const bar = el('div', 'ic-bar' + (i === 0 ? ' top' : ''));
+        bar.style.width = Math.round((b.valor / max) * 80) + '%';
+        track.append(bar, el('span', 'ic-bar-val', b.texto));
+        fila.append(head, track);
+        barras.append(fila);
+      });
+      s.append(hero, barras, sintesis(g.cierre_titulo, g.cierre));
+    }
+
+    const h = ed.historias;
+    if (h) {
+      const s = seccion('Historias humanas', 'Detrás de las cifras.');
+      const grid = el('div', 'ic-pol');
+      (h.items || []).forEach((r) => {
+        const c = tarjetaCifra(r.cifra, r.etiqueta, r.titulo, r.texto, r.fuente, 'ic-historia');
+        if (r.servicio) c.insertBefore(el('span', 'ic-tag', r.servicio), c.firstChild);
+        grid.append(c);
+      });
+      s.append(grid, sintesis(h.cierre_titulo, h.cierre));
+    }
+
+    const v = ed.servicio;
+    if (v) {
+      const s = seccion('Impacto por servicio', v.titulo + (v.nombre ? ' · ' + v.nombre : ''));
+      const grid = el('div', 'ic-grid');
+      (v.cifras || []).forEach((c) => grid.append(tarjetaCifra(c.cifra, c.etiqueta, null, null, c.fuente)));
+      const bloques = el('div', 'ic-pol');
+      (v.bloques || []).forEach((b) => { const c = el('article', 'ic-card ic-pol-item'); c.append(el('h3', null, b.titulo), rich('p', null, b.texto)); bloques.append(c); });
+      s.append(grid, bloques, sintesis(v.cierre_titulo, v.cierre));
+    }
+
+    const a = ed.sindical;
+    if (a) {
+      const s = seccion(a.titulo, a.kicker);
+      const norma = el('article', 'ic-card ic-pol-item ic-historia');
+      norma.append(el('span', 'ic-tag', a.fuente), el('span', 'ic-pol-lab', (a.antecifra ? a.antecifra + ' ' : '') + a.cifra + ' · ' + a.etiqueta), rich('p', null, a.norma));
+      const bloques = el('div', 'ic-pol');
+      (a.bloques || []).forEach((b) => { const c = el('article', 'ic-card ic-pol-item'); c.append(el('h3', null, b.titulo), rich('p', null, b.texto)); bloques.append(c); });
+      s.append(norma, bloques, sintesis(a.cierre_titulo, a.cierre));
+    }
+
+    const q = ed.que_hacer;
+    if (q) {
+      const s = seccion('¿Qué hacer?', 'Guía para dirigentes.');
+      const ol = el('ol', 'ic-pasos');
+      (q.pasos || []).forEach((p) => {
+        const li = el('li', 'ic-paso');
+        const card = el('div', 'ic-card');
+        const head = el('div', 'ic-paso-head');
+        head.append(el('h3', null, p.titulo), el('span', 'ic-pill azul', p.plazo));
+        card.append(head, rich('p', null, p.texto));
+        li.append(card);
+        ol.append(li);
+      });
+      s.append(ol);
+      if (q.proteger) { const c = el('div', 'ic-card ic-alerta'); c.append(el('span', null, q.proteger_titulo), el('p', null, q.proteger)); s.append(c); }
+      if (q.cierre) s.append(sintesis(q.cierre_titulo, q.cierre));
+    }
+
+    if ((ed.fuentes || []).length) {
+      const s = seccion('Fuentes');
+      const ul = el('ul', 'ic-card ic-fuentes');
+      ed.fuentes.forEach((f) => {
+        const li = el('li');
+        if (/^https:\/\//.test(f.url || '')) { const l = el('a', null, f.texto); l.href = f.url; l.target = '_blank'; l.rel = 'noopener noreferrer'; li.append(l); }
+        else li.textContent = f.texto;
+        ul.append(li);
+      });
+      s.append(ul);
+    }
+
+    $('ic-archivo-n').textContent = String(++n).padStart(2, '0') + '.';
+  }
 })();

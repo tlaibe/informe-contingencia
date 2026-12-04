@@ -78,3 +78,12 @@ Cada corrección de fondo que hacen Tomás o Andrés a un borrador se anota aqu�
 - Una edición: `https://tlaibe.github.io/informe-contingencia/?ed=AAAA-MM-DD`
 - Carrusel de una edición: `https://tlaibe.github.io/informe-contingencia/ediciones/AAAA-MM-DD/carrusel/`
 - Vista previa de las láminas sin exportar: `plantillas/carrusel.html?ed=AAAA-MM-DD`
+
+## Ediciones especiales
+
+Para temas urgentes que no esperan al lunes (por ejemplo, la edición sobre despidos del 3 de diciembre de 2026).
+
+- Carpeta `ediciones/AAAA-MM-DD-especial/` con un `edicion.json` que lleva `"tipo": "especial"` y los bloques `portada`, `global`, `historias`, `servicio`, `sindical` (opcional), `que_hacer` y `fuentes`. Usa `ediciones/2026-12-03-especial/edicion.json` como modelo.
+- En `ediciones/index.json` se agrega con `"tipo": "especial"` y `"tema"`. No reemplaza a la edición semanal vigente: aparece en el selector y en el archivo, y mientras sea la más reciente publicada la portada muestra un aviso que enlaza a ella.
+- Carrusel: `node scripts/generar-carrusel.js AAAA-MM-DD-especial` (usa `plantillas/especial.html`, 6 láminas).
+- Se publica igual que una semanal: solo con aprobación explícita, cambiando `estado` a `"publicada"` en ambos archivos.

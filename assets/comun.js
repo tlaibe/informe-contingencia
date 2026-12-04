@@ -30,7 +30,8 @@ window.IC = {
   },
   async indice(base) { return (await IC.json((base || '') + 'ediciones/index.json')).ediciones || []; },
   async edicion(id, base) { return IC.json((base || '') + 'ediciones/' + id + '/edicion.json'); },
-  // La edición vigente es la publicada más reciente.
-  vigente(lista) { return lista.filter((e) => e.estado === 'publicada').sort((a, b) => b.id.localeCompare(a.id))[0]; },
+  // La edición vigente es la semanal publicada más reciente; las ediciones especiales ("tipo": "especial") no la reemplazan.
+  vigente(lista) { return lista.filter((e) => e.estado === 'publicada' && e.tipo !== 'especial').sort((a, b) => b.id.localeCompare(a.id))[0]; },
+  etiqueta(e) { return e.tipo === 'especial' ? 'Edición especial · ' + (e.tema || '') + ' · ' + e.rango : 'Edición N° ' + e.numero + ' · ' + e.rango; },
   param(name) { return new URLSearchParams(location.search).get(name); }
 };

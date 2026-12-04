@@ -1,6 +1,14 @@
 {
  "ediciones": [
   {
+   "id": "2026-12-03-especial",
+   "tipo": "especial",
+   "numero": "Especial",
+   "tema": "Despidos en el Estado",
+   "rango": "3 de diciembre de 2026",
+   "estado": "borrador"
+  },
+  {
    "id": "2026-11-30",
    "numero": 4,
    "rango": "30 de noviembre al 4 de diciembre de 2026",

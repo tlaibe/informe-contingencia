@@ -24,42 +24,46 @@
     <div class="ic-kicker" id="ic-kicker">Cargando…</div>
     <h1 class="ic-title">Radar Informativo</h1>
     <div class="ic-rule"></div>
+    <p class="ic-tema" id="ic-tema" hidden></p>
     <p class="ic-bajada" id="ic-bajada"></p>
     <a class="ic-descarga" id="ic-descarga" href="#" hidden>Descargar carrusel (imágenes)</a>
   </header>
 
   <div class="ic-borrador" id="ic-borrador" hidden>Borrador en revisión: esta edición aún no está publicada.</div>
   <div class="ic-anterior" id="ic-anterior" hidden>Estás viendo una edición anterior. <a href="./">Ir a la edición vigente</a></div>
+  <a class="ic-aviso-especial" id="ic-aviso-especial" href="#" hidden><span class="ic-aviso-tag">Edición especial</span><span id="ic-aviso-tema"></span><span aria-hidden="true">→</span></a>
 
   <main id="ic-main">
-    <section class="ic-panel" id="economia">
+    <section class="ic-panel ic-semanal" id="economia">
       <div class="ic-sec"><span class="ic-sec-n">01.</span><h2>Datos en fácil</h2></div>
       <p class="ic-intro">Cuatro datos clave para entender la semana.</p>
       <div class="ic-grid" id="ic-indicadores"></div>
       <div class="ic-sintesis"><span>En síntesis</span><p id="ic-econ-sintesis"></p></div>
     </section>
 
-    <section class="ic-panel" id="resumen">
+    <section class="ic-panel ic-semanal" id="resumen">
       <div class="ic-sec"><span class="ic-sec-n">02.</span><h2>Resumen político</h2></div>
       <p class="ic-intro">Nuestra lectura de la semana.</p>
       <div class="ic-pol" id="ic-pol"></div>
       <div class="ic-sintesis"><span id="ic-cierre-titulo"></span><p id="ic-cierre"></p></div>
     </section>
 
-    <section class="ic-panel" id="agenda">
+    <section class="ic-panel ic-semanal" id="agenda">
       <div class="ic-sec"><span class="ic-sec-n">03.</span><h2>Seguimiento legislativo</h2></div>
       <p class="ic-intro">En qué va cada tema, qué viene y qué conviene hacer.</p>
       <div class="ic-list" id="ic-frentes"></div>
     </section>
 
-    <section class="ic-panel" id="noticias">
+    <section class="ic-panel ic-semanal" id="noticias">
       <div class="ic-sec"><span class="ic-sec-n">04.</span><h2>Noticias de la semana</h2></div>
       <p class="ic-intro">Noticias seleccionadas, ordenadas por tema. Cada titular abre la nota original.</p>
       <div class="ic-news" id="ic-noticias"></div>
     </section>
 
+    <div id="ic-especial" hidden></div>
+
     <section class="ic-panel" id="archivo">
-      <div class="ic-sec"><span class="ic-sec-n">05.</span><h2>Ediciones anteriores</h2></div>
+      <div class="ic-sec"><span class="ic-sec-n" id="ic-archivo-n">05.</span><h2>Ediciones anteriores</h2></div>
       <ul class="ic-archivo" id="ic-archivo"></ul>
     </section>
   </main>
