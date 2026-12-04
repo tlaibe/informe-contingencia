@@ -157,7 +157,7 @@
       t.append(css(el('h3', null, b.titulo), 'margin:0;font-size:31px;font-weight:800'), css(rich('p', null, b.texto), `margin:0;font-size:23px;line-height:1.45;font-weight:500;color:${BODY}`));
       bloques.append(t);
     });
-    s.append(encabezado(4), titulo('Impacto por servicio', v.titulo, 64), grid, bloques, cajaAzul(v.cierre_titulo, v.cierre, 24));
+    s.append(encabezado(4), titulo(v.kicker || 'Impacto por servicio', v.titulo, 64), grid, bloques, cajaAzul(v.cierre_titulo, v.cierre, 24));
     return s;
   }
 

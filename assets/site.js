@@ -178,7 +178,7 @@
 
     const v = ed.servicio;
     if (v) {
-      const s = seccion('Impacto por servicio', v.titulo + (v.nombre ? ' · ' + v.nombre : ''));
+      const s = seccion(v.titulo, v.kicker || 'Impacto por servicio');
       const grid = el('div', 'ic-grid');
       (v.cifras || []).forEach((c) => grid.append(tarjetaCifra(c.cifra, c.etiqueta, null, null, c.fuente)));
       const bloques = el('div', 'ic-pol');

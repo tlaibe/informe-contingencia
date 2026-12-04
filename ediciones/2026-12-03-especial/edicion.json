@@ -74,7 +74,7 @@
   },
   "servicio": {
     "nombre": "Dirección del Trabajo",
-    "titulo": "Jibarización de la DT",
+    "titulo": "Jibarización de la Dirección del Trabajo",
     "cifras": [
       {
         "cifra": "100",
@@ -98,12 +98,13 @@
         "texto": "La DT es la que fiscaliza que se respeten los derechos laborales. Los 100 casos equivalen a **8% de su personal a contrata** (1.264 personas). No se ha informado cuántos son fiscalizadores, y la ANEF advierte que podrían superar los 300."
       },
       {
-        "titulo": "Más trabajo, menos manos",
-        "texto": "En 2025 hubo **498 mil despidos** por necesidades de la empresa, la cifra más alta desde la pandemia (DT). Ahora el desempleo llega a 10% (INE) y la dotación máxima de la DT baja de 2.389 a 2.339 personas."
+        "titulo": "Contexto laboral",
+        "texto": "En 2025 hubo **498 mil despidos** por necesidades de la empresa, la cifra más alta desde la pandemia. En ese contexto y con el desempleo en 10%, la labor de la DT es más importante."
       }
     ],
     "cierre_titulo": "Lo clave",
-    "cierre": "Menos personal en la DT es menos fiscalización justo cuando más se necesita. Las asociaciones piden saber con qué criterio se eligió a los despedidos; el director David Oddó no las recibió el 30 nov (ANEF)."
+    "cierre": "Menos personal en la DT es menos fiscalización justo cuando más se necesita. Las asociaciones piden saber con qué criterio se eligió a los despedidos; el director David Oddó no las recibió el 30 nov (ANEF).",
+    "kicker": "Impacto en fiscalización laboral"
   },
   "que_hacer": {
     "pasos": [
