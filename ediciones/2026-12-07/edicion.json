@@ -115,12 +115,12 @@
   "titulo": "Los datos de la semana",
   "indicadores": [
    {
-    "pregunta": "¿Los sueldos le ganan a los precios?",
-    "valor": "+2,9%",
-    "semaforo": "amarillo",
-    "estado": "Sí, pero menos",
-    "texto": "Es lo que subieron los sueldos descontada la inflación, en un año. En 2026 acumulan 1,9%.",
-    "fuente": "INE, remuneraciones octubre (4 dic)"
+    "pregunta": "¿Cuánto suben los precios?",
+    "valor": "4,8%",
+    "semaforo": "rojo",
+    "estado": "Sobre el reajuste",
+    "texto": "Es la inflación en 12 meses a noviembre: más que el 4,6% del reajuste. En el año acumula 5,0%.",
+    "fuente": "INE, IPC noviembre (7 dic)"
    },
    {
     "pregunta": "¿Cuánto invierte el Estado?",
