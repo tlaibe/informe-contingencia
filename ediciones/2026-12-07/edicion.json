@@ -38,32 +38,32 @@
    "pasos": "Pliego|Negociación|Acuerdo|Congreso|Ley",
    "paso_actual": 4,
    "en_que_va": "Lo nuevo de la semana: la Comisión de Hacienda de la Cámara aprobó por unanimidad la idea de legislar el proyecto (boletín 18.940) y, por 13 votos a 0, despachó en bloque cerca de 20 artículos con el reajuste de 4,6% y lo pactado con la Mesa del Sector Público: bonos, aguinaldos y normas de protección para asociaciones de funcionarios y sus dirigentes (Cámara de Diputados, vía Veredictum, 3 dic; Radio Paulina, 5 dic). El teletrabajo, que el proyecto original recortaba y prohibía los lunes y viernes, se mantiene con las reglas vigentes: el Gobierno aceptó encargar un estudio sobre cambios futuros y los diputados retiraron sus indicaciones (Veredictum, Radio Paulina). La votación artículo por artículo no terminó.",
-   "que_viene": "El lunes 7 de diciembre a las 08:00 el INE publica el IPC de noviembre; los economistas esperan un alza mensual de entre 0,2% y 0,5% (Pauta, 5 dic). Según el acuerdo, si la inflación en 12 meses a noviembre supera 4,6%, la diferencia se incorpora en la tramitación. La Comisión de Hacienda retoma la votación el lunes 14 de diciembre (08:30 a 12:30) en Santiago, con la idea de que la Sala lo vea ese mismo día a las 17:00 (Veredictum). Después va al Senado.",
-   "que_hacer": "Seguir el IPC del lunes 7 y exigir que, si supera 4,6% en 12 meses, la diferencia se agregue al reajuste. Antes del 14 dic, conversar con los diputados de Hacienda sobre las normas que no fueron parte del acuerdo.",
+   "que_viene": "El lunes 7 de diciembre el INE informó que el IPC de noviembre subió 0,6%: la inflación llega a 4,8% en 12 meses y a 5,0% en lo que va del año. Según el acuerdo, si la inflación en 12 meses a noviembre supera 4,6%, la diferencia se incorpora en la tramitación. La Comisión de Hacienda retoma la votación el lunes 14 de diciembre (08:30 a 12:30) en Santiago, con la idea de que la Sala lo vea ese mismo día a las 17:00 (Veredictum). Después va al Senado.",
+   "que_hacer": "Exigir que la diferencia entre la inflación de 4,8% en 12 meses y el 4,6% del proyecto se agregue al reajuste, como dice el acuerdo. Antes del 14 dic, conversar con los diputados de Hacienda sobre las normas que no fueron parte del acuerdo.",
    "detalle": "Indicaciones que anunció el Ejecutivo: asignación de zona para el archipiélago Juan Fernández, en los mismos términos que Isla de Pascua; reemplazo del tope al copago de la ley de sala cuna; ajustes técnicos a la reconexión de servicios aprobada en la ley de reconstrucción, y precisiones a la notificación electrónica de multas de tránsito (Veredictum, 3 dic). Propuestas de diputados pendientes: ayuda económica para personas cesantes por más de seis meses, incluir a la red pública en la ley de sala cuna y su fondo, votación separada de la capitalización de TVN y del cambio en la notificación de multas, y prohibir arriendos en UF, entre otras (Veredictum). Contexto: el IPC a 12 meses de octubre fue 4,5% (INE). El Banco Central decide su tasa de interés el martes 15 de diciembre y publica el Informe de Política Monetaria el miércoles 16 (calendario del Banco Central).",
    "carrusel": {
     "titulo": "Reajuste del Sector Público",
     "etiqueta": "Comisión de Hacienda",
     "color": "naranjo",
-    "texto": "Hacienda aprobó por **13 votos a 0** la idea de legislar y unos 20 artículos del acuerdo. El **teletrabajo sigue como hoy**. El IPC de noviembre dirá si el **4,6%** se ajusta al alza.",
-    "proximo": "IPC, lun 7 dic · Hacienda y Sala, lun 14 dic"
+    "texto": "Hacienda aprobó por **13 votos a 0** la idea de legislar y unos 20 artículos del acuerdo. El **teletrabajo sigue como hoy**. El IPC llegó a **4,8%** en 12 meses: según el acuerdo, la diferencia con el 4,6% se suma.",
+    "proximo": "Hacienda y Sala de la Cámara, lun 14 dic"
    }
   },
   {
-   "id": "contratas",
-   "frente": "Renovación de contratas 2027",
-   "pasos": "Circular de Hacienda|Notificaciones|Reconsideración|Revisión con asociaciones|Vencimiento 31 dic",
+   "id": "mk4",
+   "frente": "Reforma al mercado de capitales (MK4)",
+   "pasos": "Comisión de Hacienda de la Cámara|Sala de la Cámara|Senado|Ley",
    "paso_actual": 3,
-   "en_que_va": "Lo nuevo de la semana: la ANEF entregó un balance de 1.550 despidos verificados en más de 40 servicios de la administración central (1.633 casos en bruto). Educación (249), Trabajo y Previsión Social (225), Seguridad Pública e Interior (192), Desarrollo Social (179) y Agricultura (175) concentran más del 65%. Donde hay datos por persona, 57,1% de los despedidos son socios de asociaciones de funcionarios (Radio Nuevo Mundo, entrevista a Gloria Jara, ANEF, 4 dic). El Servicio Civil, por el Oficio 690, pidió a 244 servicios un informe global de renovaciones y una nómina de los no renovados, con plazo el 2 y el 11 de diciembre (La Tercera, 1 dic). Según el Servicio Civil, las no renovaciones de años anteriores fueron 805 en 2022, 1.142 en 2023, 982 en 2024 y 1.145 en 2025 (La Tercera). Se instaló la Comisión de Reconsideración de No Renovación de Contratas (ANEF, 2 dic). Hubo protestas en Santiago (Educación, 3 dic) y Valparaíso (4 dic), donde la ANEF regional cuenta cerca de 79 despidos en 15 servicios (Radio U. de Chile).",
-   "que_viene": "Del 10 al 14 de diciembre las organizaciones de la Mesa del Sector Público presentan los casos a la comisión. Desde el 15 de diciembre empieza el análisis y la citación a instituciones y asociaciones. Hasta el 10 de enero de 2027 se pueden reportar incumplimientos de los oficios circulares de Hacienda (ANEF, 2 dic). La cifra oficial se espera para mediados de diciembre (La Tercera).",
-   "que_hacer": "Reunir esta semana los antecedentes de cada caso (acto administrativo, calificaciones, años de servicio, situación de salud o de jubilación) y entregarlos a la organización nacional antes del 14 dic, para que lleguen a la comisión. Si el servicio no fundamentó, reportarlo como incumplimiento.",
-   "detalle": "Las cifras no son comparables entre sí: la de la ANEF es un balance de las asociaciones; el registro despidoskast.cl, de Danilo Herrera (Monitoreo Legislativo), usa otra metodología, y las cifras históricas del Servicio Civil son oficiales. Según fuentes de Gobierno citadas por La Tercera, los criterios incluyeron malas evaluaciones de desempeño y la salida de operadores políticos, y la mayoría de los cupos no se volverán a llenar; algunos ministerios revirtieron no renovaciones. La comisión la integran la Subsecretaría de Hacienda, el Servicio Civil, la Subdirección de Racionalización y Función Pública de Dipres, la coordinación de la Mesa del Sector Público y la CUT (La Tercera). La ANEF pidió mesas de reconsideración sectoriales y regionales (Radio U. de Chile).",
+   "en_que_va": "Lo nuevo de la semana: el Consejo Fiscal Autónomo (CFA), organismo que vigila las cuentas fiscales, advirtió el 7 de diciembre que las nuevas indicaciones del Gobierno al proyecto (Informe Financiero N° 286) agravan el deterioro fiscal. Las necesidades de financiamiento entre 2027 y 2034 suben de 0,08% a 0,14% del PIB promedio al año sin contar la mayor recaudación por crecimiento, y de 0,03% a 0,08% si se cuenta. Sin fuentes adicionales de financiamiento, la deuda bruta podría alcanzar o superar su nivel prudente. El Gobierno no acogió tres recomendaciones que el CFA hizo el 30 de noviembre, sobre programación financiera, cuantificación de la exposición y resguardos legales (El Mostrador, Veredictum, 7 dic).",
+   "que_viene": "Sigue el segundo trámite en el Senado. No se informaron fechas de votación.",
+   "que_hacer": "Seguir cómo se financiará la reforma: un mayor costo fiscal sin financiamiento reduce el margen para otros gastos del Estado.",
+   "detalle": "El proyecto crea el Fondo Nacional para la Vivienda (Fonavi), administrado por BancoEstado, que comprará créditos hipotecarios para primera vivienda, con aportes fiscales de hasta US$2.000 millones (0,16% del PIB entre 2027 y 2029). El CFA advierte que el Fonavi podría generar subsidios implícitos que deberían registrarse como gasto, y reiteró riesgos por las garantías del Estado. Se acogieron sus recomendaciones de seguimiento y reporte del Fonavi, y en parte las de limitar la exposición por garantías y fortalecer la gobernanza (El Mostrador, Veredictum). La Cámara aprobó el proyecto el 27 de octubre.",
    "carrusel": {
-    "titulo": "Despido a funcionarios públicos",
-    "etiqueta": "Plazo para casos",
+    "titulo": "Reforma al mercado de capitales (MK4)",
+    "etiqueta": "Alerta del CFA",
     "color": "naranjo",
-    "texto": "La ANEF suma **1.550** despidos en más de 40 servicios (4 dic); no hay cifra oficial. Las organizaciones de la Mesa del Sector Público presentan casos a la comisión de reconsideración del **10 al 14 dic**.",
-    "proximo": "casos, 10–14 dic · análisis desde 15 dic"
+    "texto": "El Consejo Fiscal Autónomo advirtió que las indicaciones del Gobierno **agravan el deterioro fiscal**: el costo anual sube de **0,08% a 0,14% del PIB** (2027–2034) y la deuda podría superar su nivel prudente.",
+    "proximo": "Senado · sin fecha de votación informada"
    }
   },
   {
@@ -99,6 +99,16 @@
     "texto": "El Gobierno anunció que **reemplazará el tope de 20%** al copago que había puesto en el reajuste. Diputados piden incluir a la **red pública**. Aún no se informa su publicación en el Diario Oficial.",
     "proximo": "nueva norma de copago, Hacienda lun 14 dic"
    }
+  },
+  {
+   "id": "contratas",
+   "frente": "Renovación de contratas 2027",
+   "pasos": "Circular de Hacienda|Notificaciones|Reconsideración|Revisión con asociaciones|Vencimiento 31 dic",
+   "paso_actual": 3,
+   "en_que_va": "Lo nuevo de la semana: la ANEF entregó un balance de 1.550 despidos verificados en más de 40 servicios de la administración central (1.633 casos en bruto). Educación (249), Trabajo y Previsión Social (225), Seguridad Pública e Interior (192), Desarrollo Social (179) y Agricultura (175) concentran más del 65%. Donde hay datos por persona, 57,1% de los despedidos son socios de asociaciones de funcionarios (Radio Nuevo Mundo, entrevista a Gloria Jara, ANEF, 4 dic). El Servicio Civil, por el Oficio 690, pidió a 244 servicios un informe global de renovaciones y una nómina de los no renovados, con plazo el 2 y el 11 de diciembre (La Tercera, 1 dic). Según el Servicio Civil, las no renovaciones de años anteriores fueron 805 en 2022, 1.142 en 2023, 982 en 2024 y 1.145 en 2025 (La Tercera). Se instaló la Comisión de Reconsideración de No Renovación de Contratas (ANEF, 2 dic). Hubo protestas en Santiago (Educación, 3 dic) y Valparaíso (4 dic), donde la ANEF regional cuenta cerca de 79 despidos en 15 servicios (Radio U. de Chile).",
+   "que_viene": "Del 10 al 14 de diciembre las organizaciones de la Mesa del Sector Público presentan los casos a la comisión. Desde el 15 de diciembre empieza el análisis y la citación a instituciones y asociaciones. Hasta el 10 de enero de 2027 se pueden reportar incumplimientos de los oficios circulares de Hacienda (ANEF, 2 dic). La cifra oficial se espera para mediados de diciembre (La Tercera).",
+   "que_hacer": "Reunir esta semana los antecedentes de cada caso (acto administrativo, calificaciones, años de servicio, situación de salud o de jubilación) y entregarlos a la organización nacional antes del 14 dic, para que lleguen a la comisión. Si el servicio no fundamentó, reportarlo como incumplimiento.",
+   "detalle": "Las cifras no son comparables entre sí: la de la ANEF es un balance de las asociaciones; el registro despidoskast.cl, de Danilo Herrera (Monitoreo Legislativo), usa otra metodología, y las cifras históricas del Servicio Civil son oficiales. Según fuentes de Gobierno citadas por La Tercera, los criterios incluyeron malas evaluaciones de desempeño y la salida de operadores políticos, y la mayoría de los cupos no se volverán a llenar; algunos ministerios revirtieron no renovaciones. La comisión la integran la Subsecretaría de Hacienda, el Servicio Civil, la Subdirección de Racionalización y Función Pública de Dipres, la coordinación de la Mesa del Sector Público y la CUT (La Tercera). La ANEF pidió mesas de reconsideración sectoriales y regionales (Radio U. de Chile)."
   }
  ],
  "economia": {
@@ -137,10 +147,32 @@
     "fuente": "Criteria, 3–4 dic (6 dic)"
    }
   ],
-  "sintesis": "Los sueldos aún le ganan a la inflación, pero por menos. El Estado invierte 20,8% menos y 3 de cada 4 ven más difícil encontrar trabajo. Para fin de año, 65% espera tener menos plata.",
+  "sintesis": "Los precios subieron 4,8% en 12 meses a noviembre, más que el 4,6% del reajuste. El Estado invierte 20,8% menos y 3 de cada 4 ven más difícil encontrar trabajo. Para fin de año, 65% espera tener menos plata.",
   "fuentes": "INE, Dipres y Criteria"
  },
  "noticias": [
+  {
+   "fecha": "2026-12-07",
+   "tema": "Inflación",
+   "medio": "INE",
+   "titulo": "Índice de Precios al Consumidor (IPC) de noviembre presentó una variación mensual de 0,6%",
+   "resumen": "La inflación llega a 4,8% en 12 meses y a 5,0% en el año, por sobre el 4,6% del reajuste; suben transporte y vivienda.",
+   "url": "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/07/%C3%ADndice-de-precios-al-consumidor-(ipc)-de-noviembre-present%C3%B3-una-variaci%C3%B3n-mensual-de-0-6",
+   "titulo_carrusel": "IPC de noviembre sube 0,6% y la inflación llega a 4,8% en 12 meses",
+   "carrusel": true,
+   "orden_carrusel": 1
+  },
+  {
+   "fecha": "2026-12-07",
+   "tema": "MK4",
+   "medio": "El Mostrador",
+   "titulo": "CFA advierte: indicaciones del Gobierno a reforma al mercado de capitales agravan deterioro fiscal",
+   "resumen": "El costo anual sube de 0,08% a 0,14% del PIB entre 2027 y 2034, y la deuda podría superar su nivel prudente.",
+   "url": "https://www.elmostrador.cl/mercados/2026/12/07/cfa-advierte-indicaciones-del-gobierno-a-reforma-al-mercado-de-capitales-agravan-deterioro-fiscal/",
+   "titulo_carrusel": "CFA advierte que las indicaciones del Gobierno a la reforma MK4 agravan el deterioro fiscal",
+   "carrusel": true,
+   "orden_carrusel": 5
+  },
   {
    "fecha": "2026-12-05",
    "tema": "Reajuste",
@@ -149,7 +181,7 @@
    "resumen": "La comisión aprobó 13 a 0 cerca de 20 artículos del acuerdo; la votación sigue el lunes 14 de diciembre.",
    "url": "https://radiopaulina.cl/2026/12/05/reajuste-al-sector-publico-hacienda-aprueba-idea-de-legislar-y-el-teletrabajo-se-mantiene-sin-cambios",
    "carrusel": true,
-   "orden_carrusel": 1
+   "orden_carrusel": 2
   },
   {
    "fecha": "2026-12-04",
@@ -158,9 +190,9 @@
    "titulo": "ANEF cifra en 1.550 los despidos en el sector público: miles de familias golpeadas y servicios esenciales en riesgo",
    "resumen": "Balance de la ANEF en más de 40 servicios; Educación, Trabajo y Seguridad concentran más casos.",
    "url": "https://radionuevomundo.cl/2026/12/anef-cifra-en-1-550-los-despidos-en-el-sector-publico-miles-de-familias-golpeadas-y-servicios-esenciales-en-riesgo/",
+   "titulo_carrusel": "ANEF cifra en 1.550 los despidos en el sector público, en más de 40 servicios",
    "carrusel": true,
-   "orden_carrusel": 2,
-   "titulo_carrusel": "ANEF cifra en 1.550 los despidos en el sector público, en más de 40 servicios"
+   "orden_carrusel": 3
   },
   {
    "fecha": "2026-12-02",
@@ -169,9 +201,9 @@
    "titulo": "ANEF y MSP envían últimos antecedentes sobre la implementación del Protocolo de Acuerdo con el Gobierno",
    "resumen": "Las organizaciones presentan casos a la comisión de reconsideración del 10 al 14 de diciembre; el análisis parte el 15.",
    "url": "https://anef.cl/anef-envia-ultimos-antecedentes-mesa-del-sector-publico-cut-chile-reajuste-y-reconsideracion-de-contratas/",
+   "titulo_carrusel": "Comisión de reconsideración de contratas: los casos se presentan del 10 al 14 de diciembre",
    "carrusel": true,
-   "orden_carrusel": 3,
-   "titulo_carrusel": "Comisión de reconsideración de contratas: los casos se presentan del 10 al 14 de diciembre"
+   "orden_carrusel": 4
   },
   {
    "fecha": "2026-12-04",
@@ -180,9 +212,9 @@
    "titulo": "\"El trabajo ministerial se hace en equipo\": Gobierno explica salida de Iván Poduje tras diferencias con Dipres",
    "resumen": "La subsecretaria Natalia Aguilar asume como ministra subrogante de Vivienda.",
    "url": "https://www.24horas.cl/actualidad/politica/el-trabajo-ministerial-se-hace-en-equipo-gobierno-explica-salida-ivan-poduje",
+   "titulo_carrusel": "Kast saca a Iván Poduje del Ministerio de Vivienda tras sus diferencias con la Dipres",
    "carrusel": true,
-   "orden_carrusel": 4,
-   "titulo_carrusel": "Kast saca a Iván Poduje del Ministerio de Vivienda tras sus diferencias con la Dipres"
+   "orden_carrusel": 6
   },
   {
    "fecha": "2026-12-04",
@@ -191,8 +223,6 @@
    "titulo": "Crecen denuncias por despidos en sector público: organizaciones sindicales se movilizan en Valparaíso",
    "resumen": "ANEF regional cuenta cerca de 79 despidos en 15 servicios; 60 en la Dirección del Trabajo, según ANTRAMEF.",
    "url": "https://radio.uchile.cl/2026/12/04/crecen-denuncias-por-despidos-en-sector-publico-organizaciones-sindicales-se-movilizan-en-valparaiso/",
-   "carrusel": true,
-   "orden_carrusel": 5,
    "titulo_carrusel": "Despidos en el sector público: organizaciones sindicales se movilizan en Valparaíso"
   },
   {
@@ -202,8 +232,6 @@
    "titulo": "Informe de Ejecución del Gobierno Central, octubre 2026",
    "resumen": "La inversión cae 20,8% real en el año, el gasto total sube 1,4% y el gasto en personal, 4,5%.",
    "url": "https://www.dipres.gob.cl/597/articles-437470_doc_pdf_reporte.pdf",
-   "carrusel": true,
-   "orden_carrusel": 6,
    "titulo_carrusel": "Dipres: la inversión pública cae 20,8% real entre enero y octubre"
   },
   {
@@ -229,14 +257,6 @@
    "titulo": "Índices Nominales de Remuneraciones y de Costos Laborales registraron aumentos interanuales de 7,6% y 8,4% en octubre de 2026",
    "resumen": "En términos reales, los sueldos subieron 2,9% en doce meses; la brecha de género por hora es de 5,7%.",
    "url": "https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/remuneraciones-y-costos-laborales"
-  },
-  {
-   "fecha": "2026-12-05",
-   "tema": "Inflación",
-   "medio": "Pauta",
-   "titulo": "IPC de noviembre: economistas proyectan un alza de hasta 0,5% ante presiones del dólar y los combustibles",
-   "resumen": "El INE lo publica el lunes 7 a las 08:00; es el dato que define si el reajuste de 4,6% se ajusta.",
-   "url": "https://www.pauta.cl/actualidad/2026/12/05/ipc-de-noviembre-economistas-proyectan-un-alza-de-hasta-05-ante-presiones-del-dolar-y-los-combustibles.html"
   },
   {
    "fecha": "2026-12-03",
