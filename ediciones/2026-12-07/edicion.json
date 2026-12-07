@@ -54,10 +54,10 @@
    "frente": "Reforma al mercado de capitales (MK4)",
    "pasos": "Comisión de Hacienda de la Cámara|Sala de la Cámara|Senado|Ley",
    "paso_actual": 3,
-   "en_que_va": "Lo nuevo de la semana: el Consejo Fiscal Autónomo (CFA), organismo que vigila las cuentas fiscales, advirtió el 7 de diciembre que las nuevas indicaciones del Gobierno al proyecto (Informe Financiero N° 286) agravan el deterioro fiscal. Las necesidades de financiamiento entre 2027 y 2034 suben de 0,08% a 0,14% del PIB promedio al año sin contar la mayor recaudación por crecimiento, y de 0,03% a 0,08% si se cuenta. Sin fuentes adicionales de financiamiento, la deuda bruta podría alcanzar o superar su nivel prudente. El Gobierno no acogió tres recomendaciones que el CFA hizo el 30 de noviembre, sobre programación financiera, cuantificación de la exposición y resguardos legales (El Mostrador, Veredictum, 7 dic).",
+   "en_que_va": "Lo nuevo de la semana: el Consejo Fiscal Autónomo (CFA), organismo que vigila las cuentas fiscales, advirtió el 7 de diciembre que las nuevas indicaciones del Gobierno al proyecto (Informe Financiero N° 286) agravan el deterioro fiscal. Las necesidades de financiamiento entre 2027 y 2034 suben de 0,08% a 0,14% del PIB promedio al año sin contar la mayor recaudación por crecimiento, y de 0,03% a 0,08% si se cuenta. Sin fuentes adicionales de financiamiento, la deuda bruta podría alcanzar o superar su nivel prudente. El Gobierno no acogió tres recomendaciones que el CFA hizo el 30 de noviembre, sobre programación financiera, cuantificación de la exposición y resguardos legales (CFA, 7 dic).",
    "que_viene": "Sigue el segundo trámite en el Senado. No se informaron fechas de votación.",
    "que_hacer": "Seguir cómo se financiará la reforma: un mayor costo fiscal sin financiamiento reduce el margen para otros gastos del Estado.",
-   "detalle": "El proyecto crea el Fondo Nacional para la Vivienda (Fonavi), administrado por BancoEstado, que comprará créditos hipotecarios para primera vivienda, con aportes fiscales de hasta US$2.000 millones (0,16% del PIB entre 2027 y 2029). El CFA advierte que el Fonavi podría generar subsidios implícitos que deberían registrarse como gasto, y reiteró riesgos por las garantías del Estado. Se acogieron sus recomendaciones de seguimiento y reporte del Fonavi, y en parte las de limitar la exposición por garantías y fortalecer la gobernanza (El Mostrador, Veredictum). La Cámara aprobó el proyecto el 27 de octubre.",
+   "detalle": "El proyecto crea el Fondo Nacional para la Vivienda (Fonavi), administrado por BancoEstado, que comprará créditos hipotecarios para primera vivienda, con aportes fiscales de hasta US$2.000 millones (0,16% del PIB entre 2027 y 2029). El CFA advierte que el Fonavi podría generar subsidios implícitos que deberían registrarse como gasto, y reiteró riesgos por las garantías del Estado. Se acogieron sus recomendaciones de seguimiento y reporte del Fonavi, y en parte las de poner un techo a la exposición por garantías y fortalecer la gobernanza del fondo; no se acogió el enfoque precautorio sobre el financiamiento (CFA, 7 dic). La Cámara aprobó el proyecto el 27 de octubre.",
    "carrusel": {
     "titulo": "Reforma al mercado de capitales (MK4)",
     "etiqueta": "Alerta del CFA",
@@ -165,10 +165,10 @@
   {
    "fecha": "2026-12-07",
    "tema": "MK4",
-   "medio": "El Mostrador",
-   "titulo": "CFA advierte: indicaciones del Gobierno a reforma al mercado de capitales agravan deterioro fiscal",
+   "medio": "CFA",
+   "titulo": "CFA advierte que las nuevas indicaciones del Ejecutivo al proyecto de reforma al mercado de capitales incrementan de forma relevante el impacto fiscal estimado en un contexto de estrés fiscal",
    "resumen": "El costo anual sube de 0,08% a 0,14% del PIB entre 2027 y 2034, y la deuda podría superar su nivel prudente.",
-   "url": "https://www.elmostrador.cl/mercados/2026/12/07/cfa-advierte-indicaciones-del-gobierno-a-reforma-al-mercado-de-capitales-agravan-deterioro-fiscal/",
+   "url": "https://cfachile.cl/noticias/cfa-advierte-que-las-nuevas-indicaciones-del-ejecutivo-al-proyecto-de-reforma",
    "titulo_carrusel": "CFA advierte que las indicaciones del Gobierno a la reforma MK4 agravan el deterioro fiscal",
    "carrusel": true,
    "orden_carrusel": 5
