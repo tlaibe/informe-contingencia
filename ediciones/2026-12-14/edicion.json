@@ -1,0 +1,259 @@
+{
+ "id": "2026-12-14",
+ "numero": 6,
+ "estado": "borrador",
+ "rango": "14 al 18 de diciembre de 2026",
+ "portada": {
+  "kicker": "Edición N° 6 · 14 al 18 de diciembre 2026",
+  "bajada": "Lo que todo dirigente necesita saber para empezar la semana."
+ },
+ "resumen": {
+  "items": [
+   {
+    "cifra": "1.608",
+    "etiqueta": "no renovaciones según ANEF",
+    "titulo": "Nuevo catastro de despidos",
+    "texto": "La ANEF cuenta 1.608 en 26 servicios (1.211 en noviembre) y estima más de 2.000. No se compara con el balance anterior: cambió la cobertura. Sigue sin cifra oficial (ANEF, 9 dic)."
+   },
+   {
+    "cifra": "14 dic",
+    "etiqueta": "votación del reajuste",
+    "titulo": "Reajuste se vota este lunes",
+    "texto": "El bono de término de $180.000 se paga cuando salga la ley. Hacienda termina de votar el lunes 14 y la Sala lo vería a las 17:00 (Cámara). El Gobierno sumó indicaciones de UDI, DC y FA (RDN, 9 dic)."
+   },
+   {
+    "cifra": "19%",
+    "etiqueta": "aprueba al Presidente",
+    "titulo": "Nueva baja y cambio en Vivienda",
+    "texto": "Según Criteria (13 dic), 19% aprueba y 72% desaprueba al Presidente. El 9 dic asumió Guillermo Rolando como ministro de Vivienda en reemplazo de Iván Poduje (Minvu)."
+   }
+  ],
+  "cierre_titulo": "Lo clave de la semana",
+  "cierre": "El lunes 14 se vota el reajuste y vence la entrega de casos a la comisión de reconsideración. El martes 15 el Banco Central decide su tasa y el miércoles 16 presenta su informe."
+ },
+ "frentes": [
+  {
+   "id": "reajuste",
+   "frente": "Reajuste del sector público",
+   "pasos": "Pliego|Negociación|Acuerdo|Congreso|Ley",
+   "paso_actual": 4,
+   "en_que_va": "Lo nuevo de la semana: para sumar votos antes de la votación final, el ministro de Hacienda, Jorge Quiroz, acogió indicaciones de diputados de la UDI, la DC y el Frente Amplio. Entre ellas: renovar hasta febrero de 2035 las autorizaciones de profesores de Religión sin título profesional, igualar las asignaciones de funcionarios de Juan Fernández con las de Rapa Nui y que, durante 2027, los secretarios generales de ambas cámaras asuman funciones sobre los recursos del personal de apoyo parlamentario. La ANEF pidió extender el teletrabajo en la administración pública (RDN, 9 dic). La votación artículo por artículo sigue pendiente.",
+   "que_viene": "La Comisión de Hacienda de la Cámara retoma la votación el lunes 14 de diciembre, de 08:30 a 12:30, para que la Sala lo vote ese mismo día a las 17:00 (Cámara de Diputados, 3 dic). Si la comisión se atrasa, la Sala lo vería otro día; en el Senado hay un cronograma tentativo para esa misma semana (Diario Financiero, 11 dic). El Gobierno busca despacharlo antes de Navidad (RDN, 9 dic).",
+   "que_hacer": "Seguir la votación del lunes y verificar que el texto final incorpore la diferencia de inflación comprometida en el acuerdo. Preparar a los socios: el bono de término se paga solo una vez publicada la ley.",
+   "detalle": "Según el proyecto, el bono de término de negociación es de $180.000 para quienes tengan una remuneración líquida de noviembre de hasta $1.007.361, y de $90.000 para quienes superen ese monto sin pasar de $3.673.343 brutos; se paga a más tardar en diciembre. El aguinaldo de Navidad es de $74.481 o $39.399, según tramo (Redimin, 7 dic). El reajuste de 4,6% se paga en dos tramos de 2,3%, desde diciembre de 2026 y desde septiembre de 2027 (RDN, 9 dic).",
+   "carrusel": {
+    "titulo": "Reajuste del Sector Público",
+    "etiqueta": "Votación final en la Cámara",
+    "color": "naranjo",
+    "texto": "El Gobierno sumó indicaciones de **UDI, DC y FA** para asegurar votos. El **lunes 14** Hacienda termina de votar en la mañana y la Sala lo vería a las **17:00**. La meta es despacharlo **antes de Navidad**.",
+    "proximo": "Hacienda y Sala de la Cámara, lun 14 dic"
+   }
+  },
+  {
+   "id": "contratas",
+   "frente": "Renovación de contratas 2027",
+   "pasos": "Circular de Hacienda|Notificaciones|Reconsideración|Revisión con asociaciones|Vencimiento 31 dic",
+   "paso_actual": 3,
+   "en_que_va": "Lo nuevo de la semana: la ANEF publicó un nuevo catastro con sus asociaciones: 1.608 no renovaciones en 26 servicios del gobierno central, sin contar la Subsecretaría de Redes Asistenciales; 1.211 se concretaron en noviembre y 397 antes en el año. Estima que los afectados superan los 2.000. Los servicios con más casos son Educación (195), Prevención del Delito (128), Migraciones (109), Transportes (106) e Injuv (105); en el Injuv equivalen al 68,6% de la dotación a contrata (ANEF, 9 dic). La cifra no es comparable con el balance de 1.550 publicado la semana pasada, que usaba otra cobertura. El Gobierno aún no publica una cifra oficial. El presidente de la ANEF, José Pérez, dijo que el gremio está en estado de alerta y disponible para avanzar hacia una huelga general si no se revierten las decisiones, sin fijar fecha (El Desconcierto, 10 dic).",
+   "que_viene": "El lunes 14 de diciembre vence el plazo para presentar casos a la Comisión de Reconsideración. El 14 y el 15 de diciembre hay mesas de trabajo con el Servicio Civil, la Dipres y la Subsecretaría de Hacienda para revisar los casos no observados o descartados (ANEF, 11 dic). Los incumplimientos de los oficios circulares se pueden reportar hasta el 10 de enero de 2027.",
+   "que_hacer": "Entregar hoy mismo a la organización nacional los casos que falten. Después del 15 dic, pedir a la ANEF o a su federación el resultado de cada caso y reportar los incumplimientos antes del 10 de enero.",
+   "detalle": "Las cifras de los distintos catastros no se suman: el registro despidoskast.cl contaba al 10 de diciembre al menos 1.503 personas notificadas en 49 servicios (El Clarín, 13 dic). En Educación, la asociación ANDIME cuenta 145 afectados en el Mineduc, frente a los 195 de la ANEF; no se sabe si miden el mismo universo (El Desconcierto, 10 dic).",
+   "carrusel": {
+    "titulo": "Despidos en el Estado",
+    "etiqueta": "Reconsideración",
+    "color": "naranjo",
+    "texto": "La ANEF registra **1.608** no renovaciones en 26 servicios y estima más de **2.000**. El **lunes 14** vence la entrega de casos; el 14 y 15 hay mesas con Servicio Civil, Dipres y Hacienda.",
+    "proximo": "reportar incumplimientos hasta el 10 ene"
+   }
+  },
+  {
+   "id": "mk4",
+   "frente": "Reforma al mercado de capitales (MK4)",
+   "pasos": "Comisión de Hacienda de la Cámara|Sala de la Cámara|Senado|Ley",
+   "paso_actual": 3,
+   "en_que_va": "Lo nuevo de la semana: se fijó la votación en particular. La Comisión de Hacienda del Senado, que ya aprobó el proyecto en general y dos normas (el Fondo Nacional para la Vivienda, Fonavi, y el ahorro voluntario para vivienda), votará las indicaciones del Gobierno, incluidas las que amplían las facultades de la Comisión para el Mercado Financiero (BioBioChile, 10 dic).",
+   "que_viene": "La comisión vota desde el lunes 14 de diciembre a las 10:00 hasta despachar el proyecto (BioBioChile, 10 dic). La idea es que la Sala del Senado lo vea esa misma semana (Diario Financiero, 11 dic).",
+   "que_hacer": "Seguir cómo se financiará la reforma: un mayor costo fiscal sin financiamiento reduce el margen para otros gastos del Estado.",
+   "detalle": "El 7 de diciembre el Consejo Fiscal Autónomo advirtió que las indicaciones del Gobierno elevan el costo fiscal de la reforma y que, sin financiamiento adicional, la deuda podría alcanzar o superar su nivel prudente (CFA). La Cámara aprobó el proyecto el 27 de octubre.",
+   "carrusel": {
+    "titulo": "Reforma al mercado de capitales (MK4)",
+    "etiqueta": "Votación en el Senado",
+    "color": "naranjo",
+    "texto": "Hacienda del Senado vota desde el **lunes 14** las indicaciones del Gobierno, incluido el **Fonavi**, hasta despacharla. La idea es llevarla a la **Sala esa semana**, pese a la alerta fiscal del CFA.",
+    "proximo": "Hacienda del Senado, lun 14 dic, 10:00"
+   }
+  },
+  {
+   "id": "art-102-dirigentes",
+   "frente": "Reporte de sueldos y horas de dirigentes sindicales en empresas del Estado",
+   "pasos": "Indicación al proyecto de reajuste|Cámara|Senado|Ley",
+   "paso_actual": 2,
+   "en_que_va": "Sin novedades públicas esta semana. La norma (nuevo artículo 102 del proyecto de reajuste) obliga a las empresas en que el Estado tenga representación o aporte de capital mayoritario a informar cada trimestre de 2027 a la Comisión de Trabajo de la Cámara las remuneraciones de sus dirigentes sindicales y las horas que dedican a funciones sindicales.",
+   "que_viene": "Se define en la votación del lunes 14 de diciembre en la Comisión de Hacienda y en la Sala de la Cámara.",
+   "que_hacer": "Pedir a los diputados la votación separada de la norma el mismo lunes, antes de que el proyecto pase al Senado.",
+   "detalle": "La norma pone bajo escrutinio del Congreso solo a los dirigentes sindicales, no a gerentes ni directores, y no formó parte del acuerdo con la Mesa del Sector Público (CUT, Comunicado N° 7, 28 nov).",
+   "carrusel": {
+    "titulo": "Persecución a dirigentes sindicales",
+    "etiqueta": "Art. 102",
+    "color": "naranjo",
+    "texto": "Sin cambios públicos esta semana. La norma que obliga a informar al Congreso los sueldos y **horas sindicales** de dirigentes de empresas del Estado se define el **lunes 14**.",
+    "proximo": "Hacienda y Sala de la Cámara, lun 14 dic"
+   }
+  },
+  {
+   "id": "sala-cuna",
+   "frente": "Sala Cuna Universal",
+   "pasos": "Senado|Comisión de Trabajo|Comisión de Hacienda|Sala de la Cámara|Tercer trámite en el Senado|Promulgación y Diario Oficial|Ley",
+   "paso_actual": 6,
+   "en_que_va": "Sin novedades públicas esta semana: no se ha informado la publicación de la ley en el Diario Oficial. El cambio al tope de copago se conocerá en la votación del reajuste.",
+   "que_viene": "Votación del reajuste el lunes 14 de diciembre, donde va la nueva norma de copago.",
+   "que_hacer": "Revisar la nueva redacción del copago apenas se vote y empujar que se incluya a trabajadoras y trabajadores del sector público.",
+   "detalle": "La ley se despachó el 25 de noviembre. Elimina el requisito de 20 trabajadoras y crea un fondo con una cotización del empleador de 0,30%."
+  }
+ ],
+ "economia": {
+  "titulo": "Los datos de la semana",
+  "indicadores": [
+   {
+    "pregunta": "¿Crece la economía?",
+    "valor": "-0,4%",
+    "semaforo": "rojo",
+    "estado": "Caería este año",
+    "texto": "Es lo que esperan los expertos para 2026; en noviembre esperaban 0%. Para 2027 prevén +2,9%.",
+    "fuente": "Banco Central, Expectativas (10 dic)"
+   },
+   {
+    "pregunta": "¿Bajarán los precios?",
+    "valor": "3,3%",
+    "semaforo": "amarillo",
+    "estado": "Bajaría en 2027",
+    "texto": "Inflación esperada en 12 meses. Para diciembre esperan 0%: 2026 cerraría en 5,0%.",
+    "fuente": "Banco Central, Expectativas (10 dic)"
+   },
+   {
+    "pregunta": "¿Qué hará el Banco Central?",
+    "valor": "4,5%",
+    "semaforo": "amarillo",
+    "estado": "Tasa sin cambio",
+    "texto": "Los expertos esperan que mantenga su tasa de interés el martes 15. Una tasa alta encarece los créditos.",
+    "fuente": "Banco Central, Expectativas (10 dic)"
+   },
+   {
+    "pregunta": "¿Dónde pegan más los despidos?",
+    "valor": "68,6%",
+    "semaforo": "rojo",
+    "estado": "Injuv",
+    "texto": "Es la parte de las contratas del Injuv que no fue renovada. Le siguen Mujer (27,8%) y Bienes Nacionales (25%).",
+    "fuente": "ANEF, catastro (9 dic)"
+   }
+  ],
+  "sintesis": "Los expertos esperan que la economía caiga 0,4% este año y que la inflación baje a 3,3% en un año. El Banco Central mantendría su tasa el martes 15. En el Injuv, 68,6% de las contratas no fue renovada.",
+  "fuentes": "Banco Central (Encuesta de Expectativas Económicas) y ANEF"
+ },
+ "noticias": [
+  {
+   "fecha": "2026-12-11",
+   "tema": "Contratas",
+   "medio": "ANEF",
+   "titulo": "ANEF publica catastro de no renovaciones de contrata en la administración central: se cifran en más de 2 mil los despidos arbitrarios",
+   "resumen": "1.608 casos en 26 servicios, 1.211 en noviembre; mesas de revisión con Servicio Civil, Dipres y Hacienda el 14 y 15 de diciembre.",
+   "url": "https://anef.cl/anef-publica-catastro-de-no-renovaciones-de-contrata-en-la-administracion-central-se-cifran-en-mas-de-2-mil-los-despidos-arbitrarios/",
+   "titulo_carrusel": "ANEF registra 1.608 no renovaciones de contrata en 26 servicios y estima más de 2.000",
+   "carrusel": true,
+   "orden_carrusel": 1
+  },
+  {
+   "fecha": "2026-12-09",
+   "tema": "Reajuste",
+   "medio": "RDN",
+   "titulo": "Hacienda incorpora propuestas de la UDI, DC y FA en reajuste del sector público",
+   "resumen": "Quiroz acoge indicaciones para sumar apoyos; la votación en comisión es el lunes 14 y la meta es despachar antes de Navidad.",
+   "url": "https://rdn.cl/2026/12/09/hacienda-incorpora-propuestas-de-la-udi-dc-y-fa-en-reajuste-del-sector-publico/",
+   "carrusel": true,
+   "orden_carrusel": 2
+  },
+  {
+   "fecha": "2026-12-13",
+   "tema": "Encuestas",
+   "medio": "La Tercera",
+   "titulo": "Criteria: aprobación del Presidente Kast anota un 19% y desaprobación alcanza 72%",
+   "resumen": "La aprobación baja 3 puntos; 65% está en desacuerdo con la salida de Iván Poduje de Vivienda.",
+   "url": "https://www.latercera.com/politica/noticia/criteria-aprobacion-del-presidente-kast-anota-un-19-y-desaprobacion-alcanza-72/",
+   "carrusel": true,
+   "orden_carrusel": 3
+  },
+  {
+   "fecha": "2026-12-09",
+   "tema": "Gobierno",
+   "medio": "Minvu",
+   "titulo": "Presidente José Antonio Kast nombra ministro de Vivienda y Urbanismo a Guillermo Rolando",
+   "resumen": "Ex subsecretario de Vivienda (2018–2022) reemplaza a Iván Poduje.",
+   "url": "https://www.minvu.gob.cl/noticia/presidente-jose-antonio-kast-nombra-ministro-de-vivienda-y-urbanismo-a-guillermo-rolando/",
+   "titulo_carrusel": "Guillermo Rolando asume como ministro de Vivienda en reemplazo de Iván Poduje",
+   "carrusel": true,
+   "orden_carrusel": 4
+  },
+  {
+   "fecha": "2026-12-11",
+   "tema": "Economía",
+   "medio": "Pauta",
+   "titulo": "Economía en retroceso y precios al alza: expertos empeoran proyecciones de cara al cierre de 2026",
+   "resumen": "La Encuesta de Expectativas del Banco Central prevé una caída del PIB de 0,4% en 2026; en noviembre esperaba 0%.",
+   "url": "https://www.pauta.cl/actualidad/2026/12/11/economia-en-retroceso-y-precios-al-alza-expertos-empeoran-proyecciones-de-cara-al-cierre-de-2026.html",
+   "titulo_carrusel": "Expertos del Banco Central esperan que la economía caiga 0,4% en 2026",
+   "carrusel": true,
+   "orden_carrusel": 5
+  },
+  {
+   "fecha": "2026-12-10",
+   "tema": "Educación",
+   "medio": "VLN Radio",
+   "titulo": "Colegio de Profesores denuncia recorte de horas docentes y advierte hacinamiento en aulas por fusión de cursos",
+   "resumen": "Mario Aguilar cuestiona el cierre de cursos paralelos y lo atribuye a una política de reducción del Estado.",
+   "url": "https://vlnradio.cl/noticias/nacional/2026/12/10/colegio-de-profesores-denuncia-recorte-de-horas-docentes-y-advierte-hacinamiento-en-aulas-por-fusion-de-cursos",
+   "titulo_carrusel": "Colegio de Profesores denuncia recorte de horas docentes y fusión de cursos",
+   "carrusel": true,
+   "orden_carrusel": 6
+  },
+  {
+   "fecha": "2026-12-10",
+   "tema": "Contratas",
+   "medio": "El Desconcierto",
+   "titulo": "ANEF denuncia más de 2 mil despidos en el Estado bajo gobierno de Kast y advierte posible huelga general",
+   "resumen": "La ANEF se declara en estado de alerta; no hay fecha para una eventual huelga.",
+   "url": "https://eldesconcierto.cl/actualidad/anef-denuncia-mas-2-mil-despidos-el-estado-gobierno-kast-y-advierte-posible-huelga-general-n5464792"
+  },
+  {
+   "fecha": "2026-12-12",
+   "tema": "Educación",
+   "medio": "Diario Concepción",
+   "titulo": "Profesores alertan de supresión de más de 3 mil horas docentes en el SLEP Andalién Costa",
+   "resumen": "Se suprimirían 3.185 horas en 93 establecimientos; el plan anual del servicio se presenta el 15 de diciembre.",
+   "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/12/slep-andalien-costa-supresion-horas-docentes-2027.html"
+  },
+  {
+   "fecha": "2026-12-10",
+   "tema": "MK4",
+   "medio": "BioBioChile",
+   "titulo": "Reforma al mercado de capitales (MK4) enfrenta votación clave en medio de alertas por impacto fiscal",
+   "resumen": "La Comisión de Hacienda del Senado vota las indicaciones desde el lunes 14 de diciembre.",
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/10/reforma-al-mercado-de-capitales-mk4-enfrenta-votacion-clave-en-medio-de-alertas-por-impacto-fiscal.shtml"
+  },
+  {
+   "fecha": "2026-12-11",
+   "tema": "Congreso",
+   "medio": "Diario Financiero",
+   "titulo": "La minuta del Congreso: reajuste fiscal y MK4 podrían ser despachados a ley esta semana",
+   "resumen": "La agenda de la semana: reajuste en Cámara y Senado, MK4 en el Senado e Informe de Política Monetaria el miércoles 16.",
+   "url": "https://www.df.cl/senal-df/la-minuta/reajuste-fiscal-y-mk4-podrian-ser-despachados-a-ley-esta-semana"
+  },
+  {
+   "fecha": "2026-12-13",
+   "tema": "Contratas",
+   "medio": "CIPER",
+   "titulo": "Noviembre en el Estado: volteretas políticas, contratas precarias y el riesgo silencioso de abrir espacios a la corrupción",
+   "resumen": "Columna de Rebeca Carreño: la precariedad de las contratas debilita los contrapesos internos del Estado.",
+   "url": "https://www.ciperchile.cl/2026/12/13/noviembre-en-el-estado-volteretas-politicas-contratas-precarias-y-el-riesgo-silencioso-de-abrir-espacios-a-la-corrupcion/"
+  }
+ ]
+}
