@@ -66,20 +66,20 @@
    }
   },
   {
-   "id": "mk4",
-   "frente": "Reforma al mercado de capitales (MK4)",
-   "pasos": "Comisión de Hacienda de la Cámara|Sala de la Cámara|Senado|Ley",
-   "paso_actual": 3,
-   "en_que_va": "Lo nuevo de la semana: se fijó la votación en particular. La Comisión de Hacienda del Senado, que ya aprobó en general el proyecto y dos normas (el Fondo Nacional para la Vivienda, Fonavi, y el ahorro voluntario para vivienda), votará las indicaciones del Gobierno, incluidas las que amplían las facultades de la Comisión para el Mercado Financiero (BioBioChile, 10 dic).",
-   "que_viene": "La comisión vota desde el lunes 14 de diciembre a las 10:00 hasta despachar el proyecto (BioBioChile, 10 dic). La idea es que la Sala del Senado lo vea esa misma semana (Diario Financiero, 11 dic).",
-   "que_hacer": "Seguir cómo se financiará la reforma: un mayor costo fiscal sin financiamiento reduce el margen para otros gastos del Estado.",
-   "detalle": "La comisión ya había aprobado el proyecto en general el 1 de diciembre (Pauta).",
+   "id": "inteligencia-economica",
+   "frente": "Sistema de Inteligencia y Análisis Económico",
+   "pasos": "Cámara y Senado|Comisión Mixta|Salas de ambas cámaras|Ley",
+   "paso_actual": 2,
+   "en_que_va": "Lo nuevo de la semana: la Comisión Mixta, presidida por el senador Karim Bianchi, comenzó la votación en particular de unas veinte propuestas. Aprobó por mayoría que el sistema lo integren la Unidad de Análisis Financiero (UAF) y las unidades de inteligencia del SII y de Aduanas, coordinadas por un comité de sus jefes superiores que preside el director de la UAF. Por unanimidad, acotó la prohibición de militancia y actividad política solo al personal de las unidades especializadas del sistema: la redacción original habría inhabilitado a más de 5.000 funcionarios del SII y Aduanas (Diario Estrategia, 12 dic).",
+   "que_viene": "La comisión sigue votando las propuestas pendientes, entre ellas el alzamiento del secreto bancario y la facultad de la UAF para congelar cuentas antes de la intervención judicial. No se informaron fechas de sesión (Diario Estrategia, 12 dic).",
+   "que_hacer": "Asociaciones del SII, Aduanas y la UAF: revisar la redacción final de la restricción política y de las nuevas responsabilidades por filtraciones antes de que el proyecto vuelva a las Salas.",
+   "detalle": "El proyecto busca cruzar información sobre movimientos de dinero, actividad tributaria e importaciones para desarticular la estructura financiera del crimen organizado y el lavado de activos. En la comisión también se discute dar más autonomía técnica a la UAF y agravar las responsabilidades penales por filtraciones. El senador Daniel Núñez advirtió que la propuesta excluye delitos de la ley de delitos económicos, como la colusión y el fraude al fisco individual (Diario Estrategia, 12 dic).",
    "carrusel": {
-    "titulo": "Reforma al mercado de capitales (MK4)",
-    "etiqueta": "Votación en el Senado",
+    "titulo": "Sistema de Inteligencia Económica",
+    "etiqueta": "Comisión Mixta",
     "color": "naranjo",
-    "texto": "Hacienda del Senado vota desde el **lunes 14** las indicaciones del Gobierno, incluido el **Fonavi** y más facultades para la CMF, hasta despacharla. La idea es llevarla a la **Sala del Senado** esa misma semana.",
-    "proximo": "Hacienda del Senado, lun 14 dic, 10:00"
+    "texto": "La comisión mixta aprobó que la UAF, el SII y Aduanas formen el sistema y acotó la **prohibición de militancia** a sus unidades especializadas: la redacción original inhabilitaba a **más de 5.000 funcionarios**.",
+    "proximo": "sigue la votación en la mixta · sin fecha informada"
    }
   },
   {
@@ -97,6 +97,16 @@
     "texto": "El SLEP Andalién Costa suprimiría **3.185 horas docentes** en **93 escuelas** de Lota, Coronel, San Pedro y Santa Juana. El Colegio de Profesores denuncia también **fusión de cursos**.",
     "proximo": "Plan Anual Local, mar 15 dic"
    }
+  },
+  {
+   "id": "mk4",
+   "frente": "Reforma al mercado de capitales (MK4)",
+   "pasos": "Comisión de Hacienda de la Cámara|Sala de la Cámara|Senado|Ley",
+   "paso_actual": 3,
+   "en_que_va": "Lo nuevo de la semana: se fijó la votación en particular. La Comisión de Hacienda del Senado, que ya aprobó en general el proyecto y dos normas (el Fondo Nacional para la Vivienda, Fonavi, y el ahorro voluntario para vivienda), votará las indicaciones del Gobierno, incluidas las que amplían las facultades de la Comisión para el Mercado Financiero (BioBioChile, 10 dic).",
+   "que_viene": "La comisión vota desde el lunes 14 de diciembre a las 10:00 hasta despachar el proyecto (BioBioChile, 10 dic). La idea es que la Sala del Senado lo vea esa misma semana (Diario Financiero, 11 dic).",
+   "que_hacer": "Seguir cómo se financiará la reforma: un mayor costo fiscal sin financiamiento reduce el margen para otros gastos del Estado.",
+   "detalle": "La comisión ya había aprobado el proyecto en general el 1 de diciembre (Pauta)."
   },
   {
    "id": "art-102-dirigentes",
@@ -252,6 +262,14 @@
    "titulo": "Noviembre en el Estado: volteretas políticas, contratas precarias y el riesgo silencioso de abrir espacios a la corrupción",
    "resumen": "Columna de Rebeca Carreño: la precariedad de las contratas debilita los contrapesos internos del Estado.",
    "url": "https://www.ciperchile.cl/2026/12/13/noviembre-en-el-estado-volteretas-politicas-contratas-precarias-y-el-riesgo-silencioso-de-abrir-espacios-a-la-corrupcion/"
+  },
+  {
+   "fecha": "2026-12-12",
+   "tema": "Inteligencia económica",
+   "medio": "Diario Estrategia",
+   "titulo": "Comisión Mixta para Sistema de Inteligencia Económica avanza con la votación en particular",
+   "resumen": "La restricción política se limita a las unidades especializadas; la redacción original afectaba a más de 5.000 funcionarios del SII y Aduanas.",
+   "url": "https://www.diarioestrategia.cl/texto-diario/mostrar/6129524/comision-mixta-sistema-inteligencia-economica-avanza-votacion-particular"
   }
  ]
 }
