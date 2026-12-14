@@ -37,32 +37,32 @@
    "frente": "Reajuste del sector público",
    "pasos": "Pliego|Negociación|Acuerdo|Congreso|Ley",
    "paso_actual": 4,
-   "en_que_va": "Lo nuevo de la semana: para sumar votos antes de la votación final, el ministro de Hacienda, Jorge Quiroz, acogió indicaciones de diputados de la UDI, la DC y el Frente Amplio. Entre ellas: renovar hasta febrero de 2035 las autorizaciones de profesores de Religión sin título profesional y que, durante 2027, los secretarios generales de ambas cámaras asuman funciones sobre los recursos del personal de apoyo parlamentario. La ANEF pidió extender el teletrabajo en la administración pública (RDN, 9 dic).",
+   "en_que_va": "Lo nuevo de la semana: el lunes 14 de diciembre la Comisión de Hacienda de la Cámara declaró inadmisible el artículo 102, que obligaba a las empresas del Estado a informar a la Cámara las remuneraciones y las horas sindicales de sus dirigentes, por no formar parte de las ideas matrices del proyecto. La norma la había incorporado el Ejecutivo patrocinando una indicación de la bancada UDI, y la Mesa del Sector Público se opuso por afectar la libertad sindical y los datos personales (ANEF, 14 dic). En la misma sesión, la comisión aprobó por 12 votos a 1 una indicación del Ejecutivo que mantiene el tope de 20% al copago de sala cuna y permite aportes voluntarios adicionales de los empleadores, y rechazó el aporte de $3 mil millones a TVN (Diario Financiero, 14 dic). Antes, Hacienda había acogido indicaciones de la UDI, la DC y el Frente Amplio, como renovar hasta febrero de 2035 las autorizaciones de profesores de Religión sin título (RDN, 9 dic).",
    "que_viene": "Si la Cámara lo despacha a tiempo, el Senado tiene un cronograma tentativo para votarlo en Sala esta misma semana; si la comisión se atrasa, la votación en la Cámara cambia de día (Diario Financiero, 11 dic). El Gobierno busca que sea ley antes de Navidad (RDN, 9 dic).",
    "que_hacer": "Contactar desde ya a los senadores de la Comisión de Hacienda: el paso por el Senado puede ser de días. Verificar que el texto final incorpore la diferencia de inflación comprometida en el acuerdo.",
    "carrusel": {
     "titulo": "Reajuste del Sector Público",
-    "etiqueta": "Rumbo al Senado",
+    "etiqueta": "Comisión de Hacienda",
     "color": "naranjo",
-    "texto": "Hacienda sumó indicaciones de **UDI, DC y FA** para asegurar votos, entre ellas profesores de Religión sin título hasta **2035**. Si la Cámara lo despacha, el **Senado** lo votaría esta semana. Meta: **antes de Navidad**.",
-    "proximo": "Sala del Senado, semana del 14 dic"
+    "texto": "Hacienda declaró **inadmisible el art. 102**, que obligaba a informar sueldos y horas sindicales de dirigentes, por no ser parte de las ideas matrices. Mantuvo el **tope de 20%** al copago de sala cuna. Meta: bono **antes de Navidad**.",
+    "proximo": "Sala de la Cámara y luego Senado, esta semana"
    }
   },
   {
-   "id": "contratas",
-   "frente": "Renovación de contratas 2027",
-   "pasos": "Circular de Hacienda|Notificaciones|Reconsideración|Revisión con asociaciones|Vencimiento 31 dic",
-   "paso_actual": 3,
-   "en_que_va": "Lo nuevo de la semana: la ANEF publicó un nuevo catastro con sus asociaciones: 1.608 no renovaciones en 26 servicios del gobierno central, sin contar la Subsecretaría de Redes Asistenciales; 1.211 se concretaron en noviembre y 397 antes en el año. Estima que los afectados superan los 2.000. Los servicios con más casos son Educación (195), Prevención del Delito (128), Migraciones (109), Transportes (106) e Injuv (105); en el Injuv equivalen al 68,6% de la dotación a contrata (ANEF, 9 dic). La cifra no es comparable con el balance de 1.550 publicado la semana pasada, que usaba otra cobertura. Venció el 11 de diciembre el plazo para que los servicios enviaran al Servicio Civil la nómina de no renovados, pero el Gobierno aún no publica un balance consolidado (El Clarín, 13 dic). El presidente de la ANEF, José Pérez, dijo que el gremio está en estado de alerta y disponible para avanzar hacia una huelga general si no se revierten las decisiones, sin fijar fecha (El Desconcierto, 10 dic).",
-   "que_viene": "El lunes 14 y el martes 15 de diciembre hay mesas de trabajo con el Servicio Civil, la Dipres y la Subsecretaría de Hacienda para revisar los casos no observados o descartados por las autoridades (ANEF, 11 dic).",
-   "que_hacer": "Confirmar con la organización nacional que cada caso del servicio quedó en la lista para las mesas del 14 y 15 dic, y pedir luego el resultado caso a caso.",
-   "detalle": "Las cifras de los distintos catastros no se suman: el registro despidoskast.cl contaba al 10 de diciembre al menos 1.503 personas notificadas en 49 servicios (El Clarín, 13 dic). En Educación, la asociación ANDIME cuenta 145 afectados en el Mineduc, frente a los 195 de la ANEF; no se sabe si miden el mismo universo (El Desconcierto, 10 dic).",
+   "id": "pmg",
+   "frente": "Programa de Mejoramiento de la Gestión (PMG)",
+   "pasos": "Propuesta de la Dipres|Diálogo con gremios|Programa Marco 2027|Aplicación 2027",
+   "paso_actual": 2,
+   "en_que_va": "Lo nuevo de la semana: la Dipres expuso a la Comisión de Modernización de la ANEF una propuesta de nuevo diseño del PMG, que busca reducir la carga administrativa y orientar los incentivos a resultados verificables, con metas diferenciadas según las funciones de cada institución. La ANEF advirtió que algunos cambios podrían generar mayores costos de implementación en ciertos servicios y pidió que no se traduzcan en nuevas exigencias administrativas (ANEF, 11 dic). En paralelo, el 4 de diciembre la Dipres informó que el comité técnico acordó retirar desde 2027 las medidas de equidad de género de los criterios del bono de gestión; la ministra de la Mujer, Judith Marín, aseguró luego que las metas siguen en elaboración y que se mantendrán los incentivos, y fuentes de La Moneda reconocieron que la Dipres se adelantó (BioBioChile, 9 dic).",
+   "que_viene": "La propuesta se discute en una mesa técnica con Hacienda, Dipres y Segpres, sin fechas informadas (ANEF, 11 dic). Diputadas de la bancada feminista pidieron mantener el PMG de Género y publicar el Programa Marco 2027 con sus antecedentes técnicos (G5 Noticias, 14 dic).",
+   "que_hacer": "Pedir a la ANEF o a la federación el detalle de la propuesta y revisar con cada servicio cómo cambian sus metas para 2027: de su cumplimiento depende el bono de gestión.",
+   "detalle": "Según la Dipres, en 2025 los servicios implementaron 659 de las 664 medidas de género comprometidas (BioBioChile, 9 dic). Firmaron la carta de la bancada feminista las diputadas Carolina Tello, Priscilla Castillo, Lorena Fries, Constanza Schönhaut, Ana María Gazmuri, Tatiana Urrutia, Sofía González, Carolina Cucumides, Andrea Parra e Irací Hassler (G5 Noticias, 14 dic).",
    "carrusel": {
-    "titulo": "Despidos en el Estado",
-    "etiqueta": "Mesas de revisión",
+    "titulo": "Cambios al PMG",
+    "etiqueta": "Propuesta Dipres",
     "color": "naranjo",
-    "texto": "La ANEF registra **1.608** no renovaciones en 26 servicios y estima más de **2.000**. Pasó el plazo del 11 dic y **no hay cifra oficial**. La ANEF advierte una posible **huelga general**, sin fecha.",
-    "proximo": "mesas con Hacienda, lun 14 y mar 15 dic"
+    "texto": "La Dipres propuso a la ANEF un **nuevo diseño del PMG**, del que depende el **bono de gestión**. Anunció que las **metas de género** saldrían en 2027; la ministra de la Mujer dice que siguen. La ANEF advierte **más costos**.",
+    "proximo": "mesa técnica Hacienda, Dipres y Segpres · sin fecha"
    }
   },
   {
@@ -99,6 +99,16 @@
    }
   },
   {
+   "id": "contratas",
+   "frente": "Renovación de contratas 2027",
+   "pasos": "Circular de Hacienda|Notificaciones|Reconsideración|Revisión con asociaciones|Vencimiento 31 dic",
+   "paso_actual": 3,
+   "en_que_va": "Lo nuevo de la semana: la ANEF publicó un nuevo catastro con sus asociaciones: 1.608 no renovaciones en 26 servicios del gobierno central, sin contar la Subsecretaría de Redes Asistenciales; 1.211 se concretaron en noviembre y 397 antes en el año. Estima que los afectados superan los 2.000. Los servicios con más casos son Educación (195), Prevención del Delito (128), Migraciones (109), Transportes (106) e Injuv (105); en el Injuv equivalen al 68,6% de la dotación a contrata (ANEF, 9 dic). La cifra no es comparable con el balance de 1.550 publicado la semana pasada, que usaba otra cobertura. Venció el 11 de diciembre el plazo para que los servicios enviaran al Servicio Civil la nómina de no renovados, pero el Gobierno aún no publica un balance consolidado (El Clarín, 13 dic). El presidente de la ANEF, José Pérez, dijo que el gremio está en estado de alerta y disponible para avanzar hacia una huelga general si no se revierten las decisiones, sin fijar fecha (El Desconcierto, 10 dic).",
+   "que_viene": "El lunes 14 y el martes 15 de diciembre hay mesas de trabajo con el Servicio Civil, la Dipres y la Subsecretaría de Hacienda para revisar los casos no observados o descartados por las autoridades (ANEF, 11 dic).",
+   "que_hacer": "Confirmar con la organización nacional que cada caso del servicio quedó en la lista para las mesas del 14 y 15 dic, y pedir luego el resultado caso a caso.",
+   "detalle": "Las cifras de los distintos catastros no se suman: el registro despidoskast.cl contaba al 10 de diciembre al menos 1.503 personas notificadas en 49 servicios (El Clarín, 13 dic). En Educación, la asociación ANDIME cuenta 145 afectados en el Mineduc, frente a los 195 de la ANEF; no se sabe si miden el mismo universo (El Desconcierto, 10 dic)."
+  },
+  {
    "id": "mk4",
    "frente": "Reforma al mercado de capitales (MK4)",
    "pasos": "Comisión de Hacienda de la Cámara|Sala de la Cámara|Senado|Ley",
@@ -113,18 +123,18 @@
    "frente": "Reporte de sueldos y horas de dirigentes sindicales en empresas del Estado",
    "pasos": "Indicación al proyecto de reajuste|Cámara|Senado|Ley",
    "paso_actual": 2,
-   "en_que_va": "Sin novedades públicas esta semana.",
-   "que_viene": "Se define en la votación del reajuste en la Cámara y luego en el Senado.",
-   "que_hacer": "Si pasa la Cámara, plantear a los senadores de Hacienda la votación separada de la norma."
+   "en_que_va": "Cerrado esta semana: el lunes 14 de diciembre la Comisión de Hacienda de la Cámara declaró inadmisible el artículo 102 por no formar parte de las ideas matrices del proyecto de reajuste, tras gestiones de la Mesa del Sector Público (ANEF, 14 dic).",
+   "que_viene": "La norma queda fuera del proyecto. Se sale del seguimiento salvo que vuelva a presentarse en el Senado.",
+   "que_hacer": "Estar atentos a que no se reponga como indicación en el Senado."
   },
   {
    "id": "sala-cuna",
    "frente": "Sala Cuna Universal",
    "pasos": "Senado|Comisión de Trabajo|Comisión de Hacienda|Sala de la Cámara|Tercer trámite en el Senado|Promulgación y Diario Oficial|Ley",
    "paso_actual": 6,
-   "en_que_va": "Sin novedades públicas esta semana: no se ha informado la publicación de la ley en el Diario Oficial.",
-   "que_viene": "La nueva norma de copago se define junto con el reajuste.",
-   "que_hacer": "Revisar la redacción del copago apenas se vote."
+   "en_que_va": "Lo nuevo de la semana: la Comisión de Hacienda aprobó por 12 votos a 1 una indicación del Ejecutivo que reemplaza el artículo 83 del reajuste: mantiene el tope de 20% al copago de las familias y permite que los empleadores hagan aportes voluntarios adicionales (Diario Financiero, 14 dic). Aún no se informa la publicación de la ley en el Diario Oficial.",
+   "que_viene": "La norma sigue con el reajuste a la Sala de la Cámara y al Senado.",
+   "que_hacer": "Revisar si el tope de 20% deja fuera a salas cuna usadas por trabajadoras del sector público y plantearlo en el Senado."
   }
  ],
  "economia": {
@@ -270,6 +280,38 @@
    "titulo": "Comisión Mixta para Sistema de Inteligencia Económica avanza con la votación en particular",
    "resumen": "La restricción política se limita a las unidades especializadas; la redacción original afectaba a más de 5.000 funcionarios del SII y Aduanas.",
    "url": "https://www.diarioestrategia.cl/texto-diario/mostrar/6129524/comision-mixta-sistema-inteligencia-economica-avanza-votacion-particular"
+  },
+  {
+   "fecha": "2026-12-14",
+   "tema": "Reajuste",
+   "medio": "ANEF",
+   "titulo": "Reajuste del Sector Público: Comisión de Hacienda declara inadmisible el artículo 102 tras gestiones de la Mesa del Sector Público",
+   "resumen": "La norma sobre sueldos y horas sindicales de dirigentes de empresas del Estado no era parte de las ideas matrices.",
+   "url": "https://anef.cl/reajuste-del-sector-publico-comision-de-hacienda-declara-inadmisible-el-articulo-102-tras-gestiones-de-la-mesa-del-sector-publico/"
+  },
+  {
+   "fecha": "2026-12-14",
+   "tema": "Reajuste",
+   "medio": "Diario Financiero",
+   "titulo": "Avanza el reajuste del sector público: comisión de Hacienda de la Cámara despachó el proyecto a la Sala",
+   "resumen": "Se mantiene el tope de 20% al copago de sala cuna (12 a 1) y se rechaza el aporte a TVN.",
+   "url": "https://www.df.cl/economia-y-politica/laboral-personas/reajuste-del-sector-publico-comision-de-hacienda-de-la-camara-viso-norma"
+  },
+  {
+   "fecha": "2026-12-11",
+   "tema": "PMG",
+   "medio": "ANEF",
+   "titulo": "DIPRES expone propuesta de diseño del PMG a Comisión de Modernización de la ANEF",
+   "resumen": "La propuesta busca reducir carga administrativa y fijar metas diferenciadas; la ANEF advierte mayores costos.",
+   "url": "https://anef.cl/dipres-expone-propuesta-de-diseno-del-pmg-a-comision-de-modernizacion-de-la-anef/"
+  },
+  {
+   "fecha": "2026-12-09",
+   "tema": "PMG",
+   "medio": "BioBioChile",
+   "titulo": "Giro en el Gobierno por PMG de Género: Dipres anunció su fin y ahora Marín asegura su continuidad",
+   "resumen": "La Dipres había anunciado que las metas de género saldrían del bono de gestión en 2027.",
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/09/giro-en-el-gobierno-por-pmg-de-genero-dipres-anuncio-su-fin-y-ahora-marin-asegura-su-continuidad.shtml"
   }
  ]
 }
