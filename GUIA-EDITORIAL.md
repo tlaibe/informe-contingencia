@@ -65,6 +65,7 @@ Como plantilla se usa la edición anterior: se copia su `edicion.json` y se actu
 Cada corrección de fondo que hacen Tomás o Andrés a un borrador se anota aquí como regla, para que no se repita. Antes de preparar una edición, leer esta lista.
 
 - **1 dic 2026:** los borradores repetían información de la semana anterior. Regla: comparar siempre con la edición anterior y publicar solo lo nuevo o lo que cambió (ver "Criterios de escritura").
+- **13 dic 2026:** el borrador de la Edición N° 6 volvía a anunciar fechas y montos ya publicados (horario de la votación del 14 dic, bono de $180.000, plazo del 10 de enero, asignación de Juan Fernández) y mantenía en el carrusel un frente sin novedades. Regla: revisar campo por campo, incluidos `que_viene`, `detalle`, `proximo` y los textos del carrusel, contra las ediciones anteriores. Una fecha, un plazo o un monto ya anunciados no se repiten salvo que hayan cambiado, y un frente sin novedades sale del carrusel.
 
 ## Estadísticas de visitas
 
