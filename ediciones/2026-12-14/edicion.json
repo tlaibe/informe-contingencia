@@ -83,20 +83,29 @@
    }
   },
   {
+   "id": "retiro-cesantes",
+   "frente": "Retiro de fondos previsionales para cesantes (PDG)",
+   "pasos": "Ingreso del proyecto|Comisión|Sala de la Cámara|Senado|Ley",
+   "paso_actual": 1,
+   "en_que_va": "Lo nuevo de la semana: la bancada de diputados del Partido de la Gente (PDG) lanzó un proyecto para que las personas desempleadas que agotaron el seguro de cesantía retiren de sus fondos previsionales el equivalente a un sueldo mínimo al mes, durante tres meses consecutivos. Propuso además un \"Seguro de Cesantía 2.0\": seis bonos mensuales de $250 mil ($1,5 millones por persona) para 250 mil trabajadores, financiados con unos US$380 millones del fondo común del seguro de cesantía. El diputado Roberto Arroyo sostuvo que ninguna de las dos propuestas compromete recursos fiscales, a diferencia del IFE aprobado por la Cámara. El ministro de Hacienda, Jorge Quiroz, advirtió que nuevos retiros generarían presiones inflacionarias, y el ministro del Trabajo, Tomás Rau, cuestionó los resultados de los retiros durante la pandemia (Nuevo Poder, 15 dic).",
+   "que_viene": "No se informó número de boletín, comisión ni fecha de votación (Nuevo Poder, 15 dic).",
+   "que_hacer": "Evaluar con la organización la postura ante un nuevo retiro: alivia la cesantía hoy, pero reduce las pensiones futuras.",
+   "carrusel": {
+    "titulo": "Retiro de fondos para cesantes",
+    "etiqueta": "Proyecto PDG",
+    "color": "azul",
+    "texto": "El PDG propone que quienes agotaron el seguro de cesantía retiren **un sueldo mínimo al mes por tres meses** de sus fondos previsionales. Hacienda advierte **presiones inflacionarias**.",
+    "proximo": "sin boletín ni fecha informados"
+   }
+  },
+  {
    "id": "slep-horas",
    "frente": "Recorte de horas docentes en los Servicios Locales de Educación (SLEP)",
    "pasos": "Ajuste de dotaciones 2027|Plan Anual Local|Inicio del año escolar",
    "paso_actual": 1,
    "en_que_va": "Lo nuevo de la semana: el gremio docente alertó que el SLEP Andalién Costa (Lota, Coronel, San Pedro de la Paz y Santa Juana) suprimirá 3.185 horas docentes en 93 establecimientos; su director ejecutivo habla de más de 12.500 horas excedentes que no se pueden financiar (Diario Concepción, 12 dic). El Colegio de Profesores denunció además fusiones de cursos (VLN Radio, 10 dic).",
    "que_viene": "El SLEP Andalién Costa presenta su Plan Anual Local el 15 de diciembre (Diario Concepción, 12 dic).",
-   "que_hacer": "Pedir a cada SLEP el detalle de las horas suprimidas por establecimiento antes de que se aprueben los planes anuales.",
-   "carrusel": {
-    "titulo": "Horas docentes en los SLEP",
-    "etiqueta": "Plan anual",
-    "color": "naranjo",
-    "texto": "El SLEP Andalién Costa suprimiría **3.185 horas docentes** en **93 escuelas** de Lota, Coronel, San Pedro y Santa Juana. El Colegio de Profesores denuncia también **fusión de cursos**.",
-    "proximo": "Plan Anual Local, mar 15 dic"
-   }
+   "que_hacer": "Pedir a cada SLEP el detalle de las horas suprimidas por establecimiento antes de que se aprueben los planes anuales."
   },
   {
    "id": "contratas",
@@ -231,14 +240,6 @@
    "orden_carrusel": 5
   },
   {
-   "fecha": "2026-12-10",
-   "tema": "Contratas",
-   "medio": "El Desconcierto",
-   "titulo": "ANEF denuncia más de 2 mil despidos en el Estado bajo gobierno de Kast y advierte posible huelga general",
-   "resumen": "La ANEF se declara en estado de alerta; no hay fecha para una eventual huelga.",
-   "url": "https://eldesconcierto.cl/actualidad/anef-denuncia-mas-2-mil-despidos-el-estado-gobierno-kast-y-advierte-posible-huelga-general-n5464792"
-  },
-  {
    "fecha": "2026-12-12",
    "tema": "Educación",
    "medio": "Diario Concepción",
@@ -336,6 +337,14 @@
    "titulo": "Hacienda incluye en reajuste del sector público indicación para ampliar los sectores que puedan acogerse a la invariabilidad tributaria",
    "resumen": "Se suman proyectos silvoagropecuarios, acuícolas, inmobiliarios, de hotelería o turismo.",
    "url": "https://www.latercera.com/pulso/noticia/hacienda-incluye-en-reajuste-del-sector-publico-indicacion-para-ampliar-los-sectores-que-puedan-acogerse-a-la-invariabilidad-tributaria/"
+  },
+  {
+   "fecha": "2026-12-15",
+   "tema": "Pensiones",
+   "medio": "Nuevo Poder",
+   "titulo": "PDG lanza proyecto para que cesantes retiren tres sueldos mínimos de fondos previsionales",
+   "resumen": "Para quienes agotaron el seguro de cesantía; Hacienda advierte presiones inflacionarias.",
+   "url": "https://www.nuevopoder.cl/pdg-lanza-proyecto-para-que-cesantes-retiren-tres-sueldos-minimos-de-fondos-previsionales/"
   }
  ]
 }
