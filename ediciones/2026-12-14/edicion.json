@@ -16,10 +16,10 @@
     "texto": "La ANEF cuenta 1.608 en 26 servicios (1.211 en noviembre) y estima más de 2.000; usa otra cobertura que el balance anterior. Pasó el plazo del 11 dic y aún no hay cifra oficial (ANEF; El Clarín)."
    },
    {
-    "cifra": "3",
-    "etiqueta": "partidos sumados",
-    "titulo": "Reajuste suma apoyos",
-    "texto": "Hacienda acogió indicaciones de UDI, DC y FA, como mantener a profesores de Religión sin título hasta 2035. El Senado podría verlo esta misma semana; la meta es antes de Navidad (RDN; DF)."
+    "cifra": "85–40",
+    "etiqueta": "votos por el IFE",
+    "titulo": "Reajuste entra en semana clave",
+    "texto": "La Cámara aprobó el reajuste y un IFE para cesantes de la bancada PC y FA, en línea con lo que pide la CUT. El Gobierno hizo reserva de constitucionalidad. El Senado lo votaría el mié 16 (El Mostrador; Senado)."
    },
    {
     "cifra": "19%",
@@ -37,15 +37,15 @@
    "frente": "Reajuste del sector público",
    "pasos": "Pliego|Negociación|Acuerdo|Congreso|Ley",
    "paso_actual": 4,
-   "en_que_va": "Lo nuevo de la semana: el lunes 14 de diciembre la Comisión de Hacienda de la Cámara declaró inadmisible el artículo 102, que obligaba a las empresas del Estado a informar a la Cámara las remuneraciones y las horas sindicales de sus dirigentes, por no formar parte de las ideas matrices del proyecto. La norma la había incorporado el Ejecutivo patrocinando una indicación de la bancada UDI, y la Mesa del Sector Público se opuso por afectar la libertad sindical y los datos personales (ANEF, 14 dic). En la misma sesión, la comisión aprobó por 12 votos a 1 una indicación del Ejecutivo que mantiene el tope de 20% al copago de sala cuna y permite aportes voluntarios adicionales de los empleadores, y rechazó el aporte de $3 mil millones a TVN (Diario Financiero, 14 dic). Antes, Hacienda había acogido indicaciones de la UDI, la DC y el Frente Amplio, como renovar hasta febrero de 2035 las autorizaciones de profesores de Religión sin título (RDN, 9 dic).",
-   "que_viene": "Si la Cámara lo despacha a tiempo, el Senado tiene un cronograma tentativo para votarlo en Sala esta misma semana; si la comisión se atrasa, la votación en la Cámara cambia de día (Diario Financiero, 11 dic). El Gobierno busca que sea ley antes de Navidad (RDN, 9 dic).",
-   "que_hacer": "Contactar desde ya a los senadores de la Comisión de Hacienda: el paso por el Senado puede ser de días. Verificar que el texto final incorpore la diferencia de inflación comprometida en el acuerdo.",
+   "en_que_va": "Lo nuevo de la semana: el lunes 14 de diciembre la Comisión de Hacienda de la Cámara declaró inadmisible el artículo 102, que obligaba a las empresas del Estado a informar las remuneraciones y horas sindicales de sus dirigentes, por no formar parte de las ideas matrices del proyecto (ANEF, 14 dic). La comisión mantuvo el tope de 20% al copago de sala cuna (12 votos a 1) y rechazó el aporte de $3 mil millones a TVN (Diario Financiero, 14 dic). Ese mismo día la Sala aprobó el proyecto en general por unanimidad y, contra la opinión del Gobierno, aprobó dos indicaciones de diputados del PC y el FA que crean IFE para personas cesantes: tres pagos de medio sueldo mínimo (unos $277 mil) para quienes llevan seis meses o más sin trabajo (85 votos a 40, con 13 abstenciones) y un apoyo de $200 mil a $250 mil mensuales por hasta seis meses en 2027 para cesantes de larga duración (81 a 52). El ministro Quiroz hizo reserva de constitucionalidad, buscará revertirlas en el Senado y advirtió que un requerimiento al Tribunal Constitucional podría atrasar el reajuste hasta enero o febrero (El Mostrador, 14 dic). En el Senado, el Ejecutivo ingresó indicaciones para llevar el reajuste a 4,8%, con un tramo de septiembre de 2027 de 2,54%, y para ampliar los sectores que pueden acogerse a la invariabilidad tributaria: proyectos silvoagropecuarios, acuícolas, inmobiliarios, de hotelería o turismo (La Tercera, 15 dic).",
+   "que_viene": "La Sala del Senado tiene el reajuste en tabla para el miércoles 16 de diciembre (Senado). Si hay cambios, vuelve a la Cámara en tercer trámite.",
+   "que_hacer": "Seguir la votación del miércoles: si el Gobierno lleva los IFE al Tribunal Constitucional, el pago del reajuste y los bonos podría atrasarse.",
    "carrusel": {
     "titulo": "Reajuste del Sector Público",
-    "etiqueta": "Comisión de Hacienda",
+    "etiqueta": "Senado",
     "color": "naranjo",
-    "texto": "Hacienda declaró **inadmisible el art. 102**, que obligaba a informar sueldos y horas sindicales de dirigentes, por no ser parte de las ideas matrices. Mantuvo el **tope de 20%** al copago de sala cuna. Meta: bono **antes de Navidad**.",
-    "proximo": "Sala de la Cámara y luego Senado, esta semana"
+    "texto": "Hacienda declaró **inadmisible el art. 102**. El Ejecutivo subió el reajuste a **4,8%**: el tramo de septiembre de 2027 pasa a **2,54%**. También ingresó una indicación que amplía los sectores con **invariabilidad tributaria**.",
+    "proximo": "Sala del Senado, mié 16 dic"
    }
   },
   {
@@ -70,7 +70,7 @@
    "frente": "Sistema de Inteligencia y Análisis Económico",
    "pasos": "Cámara y Senado|Comisión Mixta|Salas de ambas cámaras|Ley",
    "paso_actual": 2,
-   "en_que_va": "Lo nuevo de la semana: la Comisión Mixta, presidida por el senador Karim Bianchi, comenzó la votación en particular de unas veinte propuestas. Aprobó por mayoría que el sistema lo integren la Unidad de Análisis Financiero (UAF) y las unidades de inteligencia del SII y de Aduanas, coordinadas por un comité de sus jefes superiores que preside el director de la UAF. Por unanimidad, acotó la prohibición de militancia y actividad política solo al personal de las unidades especializadas del sistema: la redacción original habría inhabilitado a más de 5.000 funcionarios del SII y Aduanas (Diario Estrategia, 12 dic).",
+   "en_que_va": "Lo nuevo de la semana: la Comisión Mixta, presidida por el senador Karim Bianchi, comenzó la votación en particular de unas veinte propuestas. Aprobó por mayoría que el sistema lo integren la Unidad de Análisis Financiero (UAF) y las unidades de inteligencia del SII y de Aduanas, coordinadas por un comité de sus jefes superiores que preside el director de la UAF. Por unanimidad, acotó la prohibición de militancia y actividad política solo al personal de las unidades especializadas del sistema: la redacción original habría inhabilitado a más de 5.000 funcionarios del SII y Aduanas (Diario Estrategia, 12 dic). El principal nudo del proyecto ha sido el alzamiento del secreto bancario: la oposición sostiene que el control judicial no es un obstáculo, ya que entre 2017 y agosto de 2025 la UAF presentó 64 solicitudes judiciales y se autorizaron 63; el oficialismo y la UAF responden que fundamentar cada expediente toma entre 6 y 8 meses (Diario Estrategia, 12 dic).",
    "que_viene": "La comisión sigue votando las propuestas pendientes, entre ellas el alzamiento del secreto bancario y la facultad de la UAF para congelar cuentas antes de la intervención judicial. No se informaron fechas de sesión (Diario Estrategia, 12 dic).",
    "que_hacer": "Asociaciones del SII, Aduanas y la UAF: revisar la redacción final de la restricción política y de las nuevas responsabilidades por filtraciones antes de que el proyecto vuelva a las Salas.",
    "detalle": "El proyecto busca cruzar información sobre movimientos de dinero, actividad tributaria e importaciones para desarticular la estructura financiera del crimen organizado y el lavado de activos. En la comisión también se discute dar más autonomía técnica a la UAF y agravar las responsabilidades penales por filtraciones. El senador Daniel Núñez advirtió que la propuesta excluye delitos de la ley de delitos económicos, como la colusión y el fraude al fisco individual (Diario Estrategia, 12 dic).",
@@ -78,7 +78,7 @@
     "titulo": "Sistema de Inteligencia Económica",
     "etiqueta": "Comisión Mixta",
     "color": "naranjo",
-    "texto": "La comisión mixta aprobó que la UAF, el SII y Aduanas formen el sistema y acotó la **prohibición de militancia** a sus unidades especializadas: la redacción original inhabilitaba a **más de 5.000 funcionarios**.",
+    "texto": "La mixta aprobó que la UAF, el SII y Aduanas formen el sistema y acotó la **prohibición de militancia**, que afectaba a **más de 5.000 funcionarios**. El principal nudo es el **alzamiento del secreto bancario**.",
     "proximo": "sigue la votación en la mixta · sin fecha informada"
    }
   },
@@ -165,16 +165,16 @@
     "fuente": "Banco Central, Expectativas (10 dic)"
    },
    {
-    "pregunta": "¿Dónde pegan más los despidos?",
-    "valor": "68,6%",
-    "semaforo": "rojo",
-    "estado": "Injuv",
-    "texto": "Es la parte de las contratas del Injuv que no fue renovada. Le siguen Mujer (27,8%) y Bienes Nacionales (25%).",
-    "fuente": "ANEF, catastro (9 dic)"
+    "pregunta": "¿Qué pide la CUT para los cesantes?",
+    "valor": "$430.000",
+    "semaforo": "amarillo",
+    "estado": "IFE propuesto",
+    "texto": "Es el IFE extraordinario que la CUT propone pagar a las personas desempleadas antes de Navidad.",
+    "fuente": "BioBioChile, propuesta CUT (14 dic)"
    }
   ],
-  "sintesis": "Los expertos esperan que la economía caiga 0,4% este año y que la inflación baje a 3,3% en un año. El Banco Central mantendría su tasa el martes 15. En el Injuv, 68,6% de las contratas no fue renovada.",
-  "fuentes": "Banco Central (Encuesta de Expectativas Económicas) y ANEF"
+  "sintesis": "Los expertos esperan que la economía caiga 0,4% este año y que la inflación baje a 3,3% en un año. El Banco Central mantendría su tasa el martes 15. La CUT pide un IFE de $430.000 para los cesantes.",
+  "fuentes": "Banco Central (Encuesta de Expectativas Económicas) y CUT (vía BioBioChile)"
  },
  "noticias": [
   {
@@ -250,22 +250,6 @@
    "titulo_carrusel": "Profesores alertan supresión de 3.185 horas docentes en el SLEP Andalién Costa"
   },
   {
-   "fecha": "2026-12-10",
-   "tema": "MK4",
-   "medio": "BioBioChile",
-   "titulo": "Reforma al mercado de capitales (MK4) enfrenta votación clave en medio de alertas por impacto fiscal",
-   "resumen": "La Comisión de Hacienda del Senado vota las indicaciones desde el lunes 14 de diciembre.",
-   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/10/reforma-al-mercado-de-capitales-mk4-enfrenta-votacion-clave-en-medio-de-alertas-por-impacto-fiscal.shtml"
-  },
-  {
-   "fecha": "2026-12-11",
-   "tema": "Congreso",
-   "medio": "Diario Financiero",
-   "titulo": "La minuta del Congreso: reajuste fiscal y MK4 podrían ser despachados a ley esta semana",
-   "resumen": "La agenda de la semana: reajuste en Cámara y Senado, MK4 en el Senado e Informe de Política Monetaria el miércoles 16.",
-   "url": "https://www.df.cl/senal-df/la-minuta/reajuste-fiscal-y-mk4-podrian-ser-despachados-a-ley-esta-semana"
-  },
-  {
    "fecha": "2026-12-12",
    "tema": "Inteligencia económica",
    "medio": "Diario Estrategia",
@@ -280,14 +264,6 @@
    "titulo": "Reajuste del Sector Público: Comisión de Hacienda declara inadmisible el artículo 102 tras gestiones de la Mesa del Sector Público",
    "resumen": "La norma sobre sueldos y horas sindicales de dirigentes de empresas del Estado no era parte de las ideas matrices.",
    "url": "https://anef.cl/reajuste-del-sector-publico-comision-de-hacienda-declara-inadmisible-el-articulo-102-tras-gestiones-de-la-mesa-del-sector-publico/"
-  },
-  {
-   "fecha": "2026-12-14",
-   "tema": "Reajuste",
-   "medio": "Diario Financiero",
-   "titulo": "Avanza el reajuste del sector público: comisión de Hacienda de la Cámara despachó el proyecto a la Sala",
-   "resumen": "Se mantiene el tope de 20% al copago de sala cuna (12 a 1) y se rechaza el aporte a TVN.",
-   "url": "https://www.df.cl/economia-y-politica/laboral-personas/reajuste-del-sector-publico-comision-de-hacienda-de-la-camara-viso-norma"
   },
   {
    "fecha": "2026-12-11",
@@ -336,6 +312,30 @@
    "titulo": "La carta privada de Mario Marcel y Adriana Delpiano al ministro Quiroz para salvar el PMG de género",
    "resumen": "Las medidas de género bajarían de ocho a dos o tres y varias subsecretarías y servicios quedarían fuera.",
    "url": "https://www.df.cl/df-mas/coffee-break/la-carta-privada-de-mario-marcel-y-adriana-delpiano-al-ministro-quiroz-para"
+  },
+  {
+   "fecha": "2026-12-14",
+   "tema": "Reajuste",
+   "medio": "El Mostrador",
+   "titulo": "Cámara aprueba dos IFE para cesantes y ministro Quiroz amenaza con llevarlos al TC",
+   "resumen": "Las indicaciones del PC y el FA se aprobaron 85 a 40 y 81 a 52; el Gobierno hizo reserva de constitucionalidad.",
+   "url": "https://www.elmostrador.cl/noticias/pais/2026/12/14/camara-aprueba-dos-ife-para-cesantes-y-ministro-quiroz-amenaza-con-llevarlos-al-tc/"
+  },
+  {
+   "fecha": "2026-12-14",
+   "tema": "Empleo",
+   "medio": "BioBioChile",
+   "titulo": "Bono de $430.000 a desempleados: la propuesta de la CUT ante millón de personas sin trabajo en Chile",
+   "resumen": "La CUT pide pagarlo antes de Navidad, con un desempleo de 10%.",
+   "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/14/bono-de-430-000-a-desempleados-la-propuesta-de-la-cut-ante-millon-de-personas-sin-trabajo-en-chile.shtml"
+  },
+  {
+   "fecha": "2026-12-15",
+   "tema": "Reajuste",
+   "medio": "La Tercera",
+   "titulo": "Hacienda incluye en reajuste del sector público indicación para ampliar los sectores que puedan acogerse a la invariabilidad tributaria",
+   "resumen": "Se suman proyectos silvoagropecuarios, acuícolas, inmobiliarios, de hotelería o turismo.",
+   "url": "https://www.latercera.com/pulso/noticia/hacienda-incluye-en-reajuste-del-sector-publico-indicacion-para-ampliar-los-sectores-que-puedan-acogerse-a-la-invariabilidad-tributaria/"
   }
  ]
 }
