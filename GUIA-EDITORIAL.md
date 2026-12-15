@@ -76,7 +76,7 @@ Cada corrección de fondo que hacen Tomás o Andrés a un borrador se anota aqu�
 ## Links útiles
 
 - Sitio: https://tlaibe.github.io/informe-contingencia/
-- Suscripción: `suscribete/` en el sitio (redirige al formulario de Tally https://tally.so/r/RWzeRj). Para medir canales también acepta `?ref=`.
+- Suscripción: `suscribete/` en el sitio (redirige al formulario de Tally https://tally.so/r/RWzeRj).
 - Una edición: `https://tlaibe.github.io/informe-contingencia/?ed=AAAA-MM-DD`
 - Carrusel de una edición: `https://tlaibe.github.io/informe-contingencia/ediciones/AAAA-MM-DD/carrusel/`
 - Vista previa de las láminas sin exportar: `plantillas/carrusel.html?ed=AAAA-MM-DD`
