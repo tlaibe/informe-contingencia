@@ -22,7 +22,12 @@ a { color: var(--orange-text); }
 .ic-title { font-size: clamp(2.2rem, 6vw, 3.6rem); font-weight: 800; line-height: 1.05; letter-spacing: -.02em; margin-top: 8px; position: relative; }
 .ic-rule { width: 4rem; height: 4px; background: var(--orange); border-radius: 2px; margin: 18px 0; }
 .ic-bajada { font-size: clamp(1.05rem, 2.4vw, 1.3rem); color: rgba(255,255,255,.88); max-width: 40rem; position: relative; }
-.ic-descarga { display: inline-block; margin-top: 20px; background: var(--orange); color: #fff; text-decoration: none; font-weight: 700; font-size: .9rem; border-radius: 999px; padding: 10px 18px; position: relative; }
+.ic-acciones { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; position: relative; }
+.ic-suscribe { display: inline-block; background: #fff; color: var(--navy); text-decoration: none; font-weight: 700; font-size: .9rem; border-radius: 999px; padding: 10px 18px; }
+.ic-suscribe:hover { background: #FFF4EE; }
+.ic-suscribe-foot { margin-top: 10px; background: var(--orange); color: #fff; }
+.ic-suscribe-foot:hover { background: var(--orange-text); }
+.ic-descarga { display: inline-block; background: var(--orange); color: #fff; text-decoration: none; font-weight: 700; font-size: .9rem; border-radius: 999px; padding: 10px 18px; position: relative; }
 .ic-descarga[hidden] { display: none; }
 .ic-borrador, .ic-anterior { margin-top: 16px; border-radius: var(--radius); padding: 12px 18px; font-weight: 600; font-size: .9rem; }
 .ic-borrador { background: #FFF4E5; color: var(--warn); border: 1px solid #F5C98A; }
