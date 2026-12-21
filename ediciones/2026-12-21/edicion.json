@@ -29,7 +29,7 @@
    }
   ],
   "cierre_titulo": "Lo clave de la semana",
-  "cierre": "El lunes 21 la Cámara vota el reajuste en tercer trámite y el martes 22 parte la revisión de casos de no renovación. El 31 dic vencen las contratas y la postulación a la Deuda Histórica."
+  "cierre": "El 18 dic hubo cambio de gabinete: Diego Schalper asumió en Trabajo tras la renuncia de Tomás Rau y abrió el debate sobre las 40 horas. Esta semana se votan el reajuste y el MK4."
  },
  "frentes": [
   {
@@ -37,33 +37,51 @@
    "frente": "Reajuste del sector público",
    "pasos": "Pliego|Negociación|Acuerdo|Congreso|Ley",
    "paso_actual": 4,
-   "en_que_va": "Lo nuevo de la semana: el martes 15 de diciembre la Comisión de Hacienda del Senado aprobó, por 3 votos a 2 y tras repetir la votación, la indicación del Ejecutivo que elimina los dos IFE para cesantes que había aprobado la Cámara. Votaron a favor los senadores Javier Macaya, Álvaro Carter y María José Gatica, y en contra Daniella Cicardini y Paulina Vodanovic (El Desconcierto, 16 dic). El miércoles 16 la Sala del Senado aprobó en general el proyecto por 44 votos a 1, con un reajuste de 2,3% desde el 1 de diciembre de 2026 y otro 2,3% desde el 1 de septiembre de 2027, y declaró inadmisible la reposición de los IFE por 15 votos a favor y 20 en contra (Diario Estrategia, 17 dic; The Clinic, 16 dic). La senadora Claudia Pascual anunció reserva de constitucionalidad sobre varias normas misceláneas del proyecto (Diario Estrategia, 17 dic). El Frente Amplio anunció que insistirá en reponer los IFE en la Cámara y pidió al Presidente patrocinarlos (Pauta, 17 dic).",
-   "que_viene": "La Cámara vota las modificaciones del Senado en tercer trámite el lunes 21 de diciembre. Si rechaza alguna, las diferencias pasan a una comisión mixta (The Clinic, 16 dic; Pauta, 17 dic).",
+   "en_que_va": "Lo nuevo de la semana: el martes 15 de diciembre la Comisión de Hacienda del Senado aprobó, por 3 votos a 2 y tras repetir la votación, la indicación del Ejecutivo que elimina los dos IFE para cesantes que había aprobado la Cámara. Votaron a favor los senadores Javier Macaya, Álvaro Carter y María José Gatica, y en contra Daniella Cicardini y Paulina Vodanovic (El Desconcierto, 16 dic). El miércoles 16 la Sala del Senado aprobó en general el proyecto por 44 votos a 1, con un reajuste de 2,3% desde el 1 de diciembre de 2026 y otro 2,3% desde el 1 de septiembre de 2027, y declaró inadmisible la reposición de los IFE por 15 votos a favor y 20 en contra (Diario Estrategia, 17 dic; The Clinic, 16 dic). La senadora Claudia Pascual anunció reserva de constitucionalidad sobre varias normas misceláneas del proyecto (Diario Estrategia, 17 dic). El Frente Amplio anunció que insistirá en reponer los IFE en la Cámara y pidió al Presidente patrocinarlos (Pauta, 17 dic). El cientista político Danilo Herrera criticó que el Gobierno esté introduciendo cambios tributarios relevantes dentro de la ley de reajuste, sin un debate propio. Según él, además de ampliar la invariabilidad tributaria por hasta 20 años a proyectos agrícolas, acuícolas, inmobiliarios, hoteleros y turísticos, el proyecto abriría el impuesto único de 5% al arriendo de viviendas de hasta 90 m² a inversionistas que no viven en Chile, extendería la exención de contribuciones de mayores de 65 años a la casa principal de un predio agrícola y eliminaría la obligación de declarar qué porcentaje del patrimonio se dona a los herederos (El Ciudadano, 18 dic).",
+   "que_viene": "La Cámara vota las modificaciones del Senado en tercer trámite el lunes 21 de diciembre a las 17:00. Si las aprueba, el proyecto queda despachado; si las rechaza para reponer los IFE, las diferencias pasan a una comisión mixta (Diario Financiero, 18 y 21 dic).",
    "que_hacer": "Seguir la votación del lunes: si el proyecto va a comisión mixta, el despacho de la ley y el pago del reajuste de diciembre se atrasan.",
    "detalle": "Los IFE eliminados eran dos: tres aportes mensuales de medio ingreso mínimo para desempleados sin relación laboral en los seis meses previos, y un aporte de $200.000 mensuales por hasta seis meses para cesantes de larga duración, que subía a $250.000 para mujeres, hombres menores de 25 o mayores de 55 y personas con discapacidad (El Desconcierto, 16 dic). Ninguno está vigente ni tiene postulación abierta.",
    "carrusel": {
     "titulo": "Reajuste del Sector Público",
     "etiqueta": "Tercer trámite",
     "color": "naranjo",
-    "texto": "El Senado aprobó el reajuste por **44 votos a 1**: **2,3%** desde diciembre y **2,3%** desde septiembre de 2027. Rechazó reponer los **IFE para cesantes** (15 a 20). El FA insistirá en la Cámara.",
-    "proximo": "Cámara, tercer trámite · lun 21 dic"
+    "texto": "El Senado aprobó el reajuste por **44 votos a 1** y sacó los **IFE para cesantes**. El analista Danilo Herrera advierte que trae **cambios tributarios** sin debate propio: invariabilidad, arriendos y donaciones.",
+    "proximo": "Cámara, tercer trámite · lun 21 dic, 17:00"
    }
   },
   {
-   "id": "contratas",
-   "frente": "Renovación de contratas 2027",
-   "pasos": "Circular de Hacienda|Notificaciones|Reconsideración|Revisión con asociaciones|Vencimiento 31 dic",
-   "paso_actual": 4,
-   "en_que_va": "Lo nuevo de la semana: hay una primera cifra oficial. Según antecedentes del Servicio Civil entregados a la ANEF y a la Mesa del Sector Público, hay 3.079 no renovaciones en 202 servicios. En los 183 servicios con información completa (2.848 personas), el 69% de los afectados evaluados estaba en lista 1, la de máxima calificación. 1.658 personas pidieron revisión: en 921 casos se mantuvo la no renovación y 314 siguen pendientes (El Clarín, 16 dic). En años anteriores las no renovaciones fueron 805 (2022), 1.142 (2023), 982 (2024) y 1.145 (2025), según la misma nota. El jueves 17 sesionó por tercera vez la comisión de revisión, con la Subsecretaría de Hacienda, el Servicio Civil, la Dipres y la Mesa del Sector Público. Se acordó un cronograma y pedir a los servicios que terminen sus revisiones internas antes de enviar los antecedentes (Ovejero Noticias, 20 dic). La ANEF pidió que las próximas reuniones cuenten con autoridades de Hacienda y Trabajo con facultad para resolver (El Clarín, 16 dic).",
-   "que_viene": "Desde el martes 22 de diciembre la comisión revisa los casos presentados por las organizaciones, agrupados por ministerio (Ovejero Noticias, 20 dic). Las contratas no renovadas terminan el 31 de diciembre.",
-   "que_hacer": "Confirmar que los casos del servicio estén en la lista de su ministerio para la revisión del 22 dic, con calificaciones y antecedentes completos.",
-   "detalle": "La cifra del Servicio Civil cubre 202 servicios y no es comparable con los catastros de la ANEF (1.608 en 26 servicios) ni con el registro despidoskast.cl, que usan otra cobertura. La nota de El Clarín no aclara si el 69% en lista 1 se calcula sobre las 2.848 personas o sobre un subconjunto.",
+   "id": "mk4",
+   "frente": "Reforma al mercado de capitales (MK4)",
+   "pasos": "Comisión de Hacienda de la Cámara|Sala de la Cámara|Senado|Ley",
+   "paso_actual": 3,
+   "en_que_va": [
+    "Lo nuevo de la semana: la reforma entra en su fase final. El lunes 14 de diciembre la Comisión de Hacienda del Senado la despachó a la Sala; el último punto resuelto baja de dos tercios a cuatro séptimos de las acciones el quórum para ciertas decisiones en las sociedades anónimas (The Clinic, 15 dic). La CMF y el Banco Central advirtieron sobre algunas indicaciones parlamentarias, como fijar en la ley la autenticación de compras por internet o un \"derecho al olvido\" de deudas (Emol, 16 dic). El Observatorio de Políticas Económicas (OPES) advierte que, con las indicaciones del Gobierno del 30 de noviembre, el proyecto se convirtió en una \"reforma tributaria 2.0\", con un costo fiscal de más de $500 mil millones al año: los beneficios tributarios suman $359.289 millones en 2027 y el costo total superaría los $518 mil millones ese año. Según OPES, con ese monto se podrían financiar hasta 230 mil empleos con el Subsidio Unificado al Empleo (Radar Diario, 14 dic). El Consejo Fiscal Autónomo (CFA) ya había alertado el 7 de diciembre que esas indicaciones aumentan \"de manera relevante\" el deterioro fiscal: las necesidades de financiamiento entre 2027 y 2034 suben de 0,08% a 0,14% del PIB al año en promedio, con un costo permanente (Radar Diario, 14 dic)."
+   ],
+   "que_viene": "El Senado lo vota en sesión especial el lunes 21 de diciembre y la Cámara tiene previsto verlo en tercer trámite el martes 22, como primer punto de la tabla (Diario Financiero, 18 dic).",
+   "que_hacer": "Seguir la votación: un costo fiscal permanente sin financiamiento reduce el margen para el reajuste, las dotaciones y los programas del Estado en los próximos presupuestos.",
+   "detalle": "Las dos exenciones más caras, según OPES, son la del impuesto adicional a intereses pagados al exterior ($173.759 millones) y la del IVA a comisiones de fondos ($98.861 millones). Los beneficios tributarios crecerían hasta $397.286 millones en 2030 (Radar Diario, 14 dic).",
    "carrusel": {
-    "titulo": "No renovación de contratas",
-    "etiqueta": "Revisión de casos",
+    "titulo": "Reforma al mercado de capitales (MK4)",
+    "etiqueta": "Fase final",
     "color": "naranjo",
-    "texto": "El Servicio Civil cuenta **3.079 no renovaciones** en 202 servicios; el **69%** de los evaluados tenía máxima calificación. Quedan **314 revisiones pendientes**. La comisión verá los casos por ministerio.",
-    "proximo": "revisión de casos desde mar 22 dic"
+    "texto": "OPES advierte que es una **segunda reforma tributaria**: costaría **más de $500 mil millones al año**. El **CFA** alertó que aumenta el **deterioro fiscal**. Senado y Cámara la votan esta semana.",
+    "proximo": "Senado lun 21 dic · Cámara mar 22 dic"
+   }
+  },
+  {
+   "id": "jornada-40-horas",
+   "frente": "Ley de 40 horas",
+   "pasos": "Ley 21.561 (2023)|44 horas (2024)|42 horas (2026)|40 horas (2028)",
+   "paso_actual": 3,
+   "en_que_va": "Lo nuevo de la semana: el nuevo ministro del Trabajo, Diego Schalper, dijo que \"las 40 horas las tenemos que revisar, pero siempre pensando en el objetivo que hay detrás\" (El Mercurio) y que no está \"cerrado a priori a nada\" (Mesa Central, Canal 13). No descartó postergar la etapa final de la ley, prevista para 2028. También planteó revisar los términos de la Ley Karin y evitó fijar una meta de desempleo (BioBioChile, 20 dic). En paralelo, las comisiones de Trabajo y de Economía de la Cámara despacharon a la Sala el proyecto de adaptabilidad de la jornada (boletín 18478): mantiene las 40 horas, pero permite calcular el promedio en 16 semanas en vez de 4 (hasta 52 en turismo y agroindustria de temporada) y sube de 5 a 10 los días de descanso compensatorio que se pueden pactar (Cámara, 18 dic).",
+   "que_viene": "No hay un proyecto del Gobierno para cambiar la ley de 40 horas ni fecha anunciada. El proyecto de adaptabilidad espera votación en la Sala de la Cámara, sin fecha informada (Cámara, 18 dic).",
+   "que_hacer": "Para los gremios regidos por el Código del Trabajo: preparar una postura sobre una eventual postergación del paso a 40 horas y sobre el cálculo de la jornada en 16 semanas.",
+   "carrusel": {
+    "titulo": "Ley de 40 horas",
+    "etiqueta": "Nuevo ministro",
+    "color": "azul",
+    "texto": "El ministro del Trabajo, **Diego Schalper**, dijo que \"las 40 horas las tenemos que **revisar**\" y no descartó **postergar** la etapa final de 2028. También abrió la revisión de la **Ley Karin**.",
+    "proximo": "sin proyecto ni fecha anunciados"
    }
   },
   {
@@ -83,6 +101,16 @@
    }
   },
   {
+   "id": "contratas",
+   "frente": "Renovación de contratas 2027",
+   "pasos": "Circular de Hacienda|Notificaciones|Reconsideración|Revisión con asociaciones|Vencimiento 31 dic",
+   "paso_actual": 4,
+   "en_que_va": "Lo nuevo de la semana: hay una primera cifra oficial. Según antecedentes del Servicio Civil entregados a la ANEF y a la Mesa del Sector Público, hay 3.079 no renovaciones en 202 servicios. En los 183 servicios con información completa (2.848 personas), el 69% de los afectados evaluados estaba en lista 1, la de máxima calificación. 1.658 personas pidieron revisión: en 921 casos se mantuvo la no renovación y 314 siguen pendientes (El Clarín, 16 dic). En años anteriores las no renovaciones fueron 805 (2022), 1.142 (2023), 982 (2024) y 1.145 (2025), según la misma nota. El jueves 17 sesionó por tercera vez la comisión de revisión, con la Subsecretaría de Hacienda, el Servicio Civil, la Dipres y la Mesa del Sector Público. Se acordó un cronograma y pedir a los servicios que terminen sus revisiones internas antes de enviar los antecedentes (Ovejero Noticias, 20 dic). La ANEF pidió que las próximas reuniones cuenten con autoridades de Hacienda y Trabajo con facultad para resolver (El Clarín, 16 dic).",
+   "que_viene": "Desde el martes 22 de diciembre la comisión revisa los casos presentados por las organizaciones, agrupados por ministerio (Ovejero Noticias, 20 dic). Las contratas no renovadas terminan el 31 de diciembre.",
+   "que_hacer": "Confirmar que los casos del servicio estén en la lista de su ministerio para la revisión del 22 dic, con calificaciones y antecedentes completos.",
+   "detalle": "La cifra del Servicio Civil cubre 202 servicios y no es comparable con los catastros de la ANEF (1.608 en 26 servicios) ni con el registro despidoskast.cl, que usan otra cobertura. La nota de El Clarín no aclara si el 69% en lista 1 se calcula sobre las 2.848 personas o sobre un subconjunto."
+  },
+  {
    "id": "slep-horas",
    "frente": "Recorte de horas docentes en los Servicios Locales de Educación (SLEP)",
    "pasos": "Ajuste de dotaciones 2027|Plan Anual Local|Inicio del año escolar",
@@ -90,15 +118,6 @@
    "en_que_va": "Lo nuevo de la semana: el Colegio de Profesores planteó al subsecretario de Educación la fusión de cursos, los ajustes de dotación y los despidos en los SLEP. Según el gremio, el acuerdo presupuestario en el Congreso establece que los ajustes de personal se hagan de forma gradual mediante el bono de retiro y no con despidos, pero algunos SLEP estarían avanzando a desvinculaciones. No se informó un acuerdo nuevo (G5 Noticias, 16 dic).",
    "que_viene": "El gremio espera respuestas del Ministerio de Educación, sin fecha informada (G5 Noticias, 16 dic).",
    "que_hacer": "Pedir a cada SLEP que explique si sus ajustes usan el bono de retiro, como plantea el acuerdo presupuestario, o despidos."
-  },
-  {
-   "id": "mk4",
-   "frente": "Reforma al mercado de capitales (MK4)",
-   "pasos": "Comisión de Hacienda de la Cámara|Sala de la Cámara|Senado|Ley",
-   "paso_actual": 3,
-   "en_que_va": "Lo nuevo de la semana: el lunes 14 de diciembre la Comisión de Hacienda del Senado despachó el proyecto. El último punto resuelto baja de dos tercios a cuatro séptimos de las acciones el quórum para ciertas decisiones en las sociedades anónimas; el Gobierno se comprometió a presentar en la Sala indicaciones sobre quórums y normas transitorias (The Clinic, 15 dic). El centro de estudios Rumbo Colectivo estimó que, con las nuevas indicaciones, la reforma requeriría unos $1,12 billones en 2027 (The Clinic, 15 dic). La CMF y el Banco Central advirtieron sobre algunas indicaciones parlamentarias, como fijar en la ley la autenticación de compras por internet o un \"derecho al olvido\" de deudas (Emol, 16 dic).",
-   "que_viene": "Si el Senado lo aprueba con cambios, vuelve a la Cámara en tercer trámite (Emol, 16 dic).",
-   "que_hacer": "Seguir cómo se financia la reforma: un mayor costo fiscal sin financiamiento reduce el margen para otros gastos del Estado."
   },
   {
    "id": "pmg",
@@ -123,7 +142,7 @@
    "frente": "Retiro de fondos previsionales para cesantes (PDG)",
    "pasos": "Ingreso del proyecto|Comisión|Sala de la Cámara|Senado|Ley",
    "paso_actual": 1,
-   "en_que_va": "Lo nuevo de la semana: el ministro de Hacienda, Jorge Quiroz, descartó el proyecto del PDG. En paralelo, el diputado Diego Schalper propuso triplicar el subsidio a la contratación, de 100 mil a 300 mil cupos, ligado a contratos indefinidos (El Desconcierto, 16 dic).",
+   "en_que_va": "Lo nuevo de la semana: el ministro de Hacienda, Jorge Quiroz, descartó el proyecto del PDG. En paralelo, el entonces diputado Diego Schalper, hoy ministro del Trabajo, propuso triplicar el subsidio a la contratación, de 100 mil a 300 mil cupos, ligado a contratos indefinidos (El Desconcierto, 16 dic).",
    "que_viene": "Sigue sin boletín ni fecha de votación informados.",
    "que_hacer": "Evaluar con la organización la postura ante un nuevo retiro: alivia la cesantía hoy, pero reduce las pensiones futuras."
   },
@@ -308,12 +327,36 @@
    "url": "https://www.cnnchile.com/pais/cadem-aprobacion-de-kast-cae-7-puntos-y-llega-a-22-su-nivel-mas-bajo-desde-que-asumio/"
   },
   {
-   "fecha": "2026-12-19",
-   "tema": "Salud",
-   "medio": "G5 Noticias",
-   "titulo": "Confusam Región de Valparaíso eligió a su nueva directiva para el período 2026-2028",
-   "resumen": "Renovación de la dirigencia regional de la salud primaria municipal.",
-   "url": "https://g5noticias.cl/2026/12/19/confusam-region-de-valparaiso-eligio-a-su-nueva-directiva-para-el-periodo-2026-2028"
+   "fecha": "2026-12-18",
+   "tema": "Gobierno",
+   "medio": "Cooperativa",
+   "titulo": "Diego Schalper y Guillermo Ramírez, nuevos ministros de Trabajo y Energía",
+   "resumen": "Schalper reemplaza a Tomás Rau en Trabajo y Ximena Rincón pasa a Economía; es el cuarto ajuste del gabinete.",
+   "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/diego-schalper-y-guillermo-ramirez-nuevos-ministros-de-trabajo-y-energia/2026-12-18/081954.html"
+  },
+  {
+   "fecha": "2026-12-20",
+   "tema": "Trabajo",
+   "medio": "BioBioChile",
+   "titulo": "Schalper abre la puerta a cambios en Ley de 40 Horas: \"Yo no estoy cerrado a priori a nada\"",
+   "resumen": "No descarta postergar la etapa final de 2028 y plantea revisar la Ley Karin.",
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/20/schalper-abre-la-puerta-a-cambios-en-ley-de-40-horas-yo-no-estoy-cerrado-a-priori-a-nada.shtml"
+  },
+  {
+   "fecha": "2026-12-18",
+   "tema": "Reajuste",
+   "medio": "El Ciudadano",
+   "titulo": "Cientista político Danilo Herrera advierte que Gobierno está introduciendo significativas modificaciones tributarias en ley de reajuste al sector público",
+   "resumen": "Apunta a invariabilidad tributaria, impuesto a arriendos, contribuciones agrícolas y donaciones.",
+   "url": "https://www.elciudadano.com/chile/cientista-politico-danilo-herrera-advierte-que-gobierno-esta-introduciendo-significativas-modificaciones-tributarias-en-ley-de-reajuste-al-sector-publico/12/18/"
+  },
+  {
+   "fecha": "2026-12-14",
+   "tema": "Mercado de capitales",
+   "medio": "Radar Diario",
+   "titulo": "Con lo que cuesta la reforma al mercado de capitales se podrían financiar hasta 230 mil empleos, advierte el OPES",
+   "resumen": "OPES estima un costo fiscal de más de $500 mil millones al año; el CFA ya había alertado del deterioro fiscal.",
+   "url": "https://radardiario.cl/reforma-mercado-de-capitales-costo-230-mil-empleos-opes/"
   }
  ]
 }
