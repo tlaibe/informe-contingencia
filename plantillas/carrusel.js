@@ -80,7 +80,8 @@
       // Si la cifra trae una unidad ("6 días"), el número va grande y la unidad más chica en la misma línea.
       const [num, ...uni] = String(r.cifra).split(' ');
       // Cifras largas ("+1.085") se achican para no invadir el texto de la derecha.
-      const tam = num.length >= 6 ? 60 : num.length === 5 ? 68 : 76;
+      // Cifras de uno o dos caracteres ("5") se agrandan para que no se vean perdidas en el recuadro.
+      const tam = num.length >= 6 ? 60 : num.length === 5 ? 68 : num.length <= 2 ? 124 : 76;
       const cifra = css(el('span', null, num), `font-size:${tam}px;font-weight:800;color:${ORANGE};line-height:1;white-space:nowrap`);
       if (uni.length) cifra.append(css(el('span', null, ' ' + uni.join(' ')), 'font-size:30px;font-weight:800'));
       izq.append(cifra, css(el('span', null, r.etiqueta), `font-size:18px;font-weight:600;color:${GRAY}`));
