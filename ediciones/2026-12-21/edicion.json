@@ -22,10 +22,10 @@
     "texto": "Es el registro del Servicio Civil entregado a la ANEF, en 202 servicios. De 1.658 que pidieron revisión, en 921 se mantuvo la salida y 314 siguen pendientes (El Clarín, 16 dic)."
    },
    {
-    "cifra": "22%",
-    "etiqueta": "aprueba al Presidente",
-    "titulo": "Cadem marca su punto más bajo",
-    "texto": "Según Cadem (13 dic), 22% aprueba al Presidente Kast, 7 puntos menos, y 73% lo desaprueba. Un 77% pide al Gobierno enfocarse en economía y empleo (Cadem, vía CNN Chile)."
+    "cifra": "5",
+    "etiqueta": "derrames en 25 días",
+    "titulo": "Crisis ambiental en el Mapocho",
+    "texto": "Desde el 25 nov la mina Los Bronces (Anglo American) contamina el Mapocho. Seis plantas de agua potable están detenidas y la mina quedó paralizada 10 días (El Mostrador; El Desconcierto)."
    }
   ],
   "cierre_titulo": "Lo clave de la semana",
@@ -287,14 +287,6 @@
    "url": "https://www.pauta.cl/actualidad/2026/12/17/vamos-a-insistir-fa-buscara-reincorporar-ife-para-cesantes-al-reajuste-del-sector-publico.html"
   },
   {
-   "fecha": "2026-12-17",
-   "tema": "Reajuste",
-   "medio": "Diario Estrategia",
-   "titulo": "A tercer trámite reajuste para el sector público",
-   "resumen": "Detalla los tramos de 2,3% y la reserva de constitucionalidad anunciada por la senadora Claudia Pascual.",
-   "url": "https://www.diarioestrategia.cl/texto-diario/mostrar/6136991/tercer-tramite-reajuste-sector-publico"
-  },
-  {
    "fecha": "2026-12-16",
    "tema": "Empleo",
    "medio": "El Desconcierto",
@@ -357,6 +349,14 @@
    "titulo": "Con lo que cuesta la reforma al mercado de capitales se podrían financiar hasta 230 mil empleos, advierte el OPES",
    "resumen": "OPES estima un costo fiscal de más de $500 mil millones al año; el CFA ya había alertado del deterioro fiscal.",
    "url": "https://radardiario.cl/reforma-mercado-de-capitales-costo-230-mil-empleos-opes/"
+  },
+  {
+   "fecha": "2026-12-21",
+   "tema": "Medio ambiente",
+   "medio": "ADN Radio",
+   "titulo": "Cinco derrames en 25 días: la cronología completa de la crisis ambiental de Anglo American en el Mapocho",
+   "resumen": "La SMA formuló cargos, uno de ellos gravísimo, y el Segundo Tribunal Ambiental autorizó paralizar Los Bronces por 10 días.",
+   "url": "https://www.adnradio.cl/2026/12/21/cinco-derrames-en-25-dias-la-cronologia-completa-de-la-crisis-ambiental-de-anglo-american-en-el-mapocho/"
   }
  ]
 }
