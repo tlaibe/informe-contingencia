@@ -72,6 +72,8 @@ Cada corrección de fondo que hacen Tomás o Andrés a un borrador se anota aqu�
 - **1 dic 2026:** los borradores repetían información de la semana anterior. Regla: comparar siempre con la edición anterior y publicar solo lo nuevo o lo que cambió (ver "Criterios de escritura").
 - **13 dic 2026:** el borrador de la Edición N° 6 volvía a anunciar fechas y montos ya publicados (horario de la votación del 14 dic, bono de $180.000, plazo del 10 de enero, asignación de Juan Fernández) y mantenía en el carrusel un frente sin novedades. Regla: revisar campo por campo, incluidos `que_viene`, `detalle`, `proximo` y los textos del carrusel, contra las ediciones anteriores. Una fecha, un plazo o un monto ya anunciados no se repiten salvo que hayan cambiado, y un frente sin novedades sale del carrusel.
 
+- **21 dic 2026:** el borrador de la Edición N° 7 repetía noticias del mismo tema (dos sobre no renovación de contratas, dos sobre el Banco Central) e incluía una nota sin relación con el contenido ni información útil (Kast y "no tuvimos paros"). Regla: en `noticias`, **una sola nota por tema**; si hay varias, se elige la más completa o la fuente primaria y el resto del detalle va en el frente o en el resumen. Cada nota debe relacionarse con el contenido del boletín y aportar información útil para un dirigente; las declaraciones sin consecuencias concretas no entran.
+
 ## Estadísticas de visitas
 
 - El sitio y las páginas del carrusel cuentan visitas con GoatCounter (sin cookies): https://radar-ii.goatcounter.com

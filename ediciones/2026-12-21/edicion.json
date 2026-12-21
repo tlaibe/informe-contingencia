@@ -208,6 +208,28 @@
    "orden_carrusel": 1
   },
   {
+   "fecha": "2026-12-18",
+   "tema": "Gobierno",
+   "medio": "Cooperativa",
+   "titulo": "Diego Schalper y Guillermo Ramírez, nuevos ministros de Trabajo y Energía",
+   "resumen": "Schalper reemplaza a Tomás Rau en Trabajo y Ximena Rincón pasa a Economía; es el cuarto ajuste del gabinete.",
+   "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/diego-schalper-y-guillermo-ramirez-nuevos-ministros-de-trabajo-y-energia/2026-12-18/081954.html",
+   "carrusel": true,
+   "orden_carrusel": 2,
+   "titulo_carrusel": "Cambio de gabinete: Diego Schalper asume en Trabajo tras la renuncia de Tomás Rau"
+  },
+  {
+   "fecha": "2026-12-21",
+   "tema": "Medio ambiente",
+   "medio": "ADN Radio",
+   "titulo": "Cinco derrames en 25 días: la cronología completa de la crisis ambiental de Anglo American en el Mapocho",
+   "resumen": "La SMA formuló cargos, uno de ellos gravísimo, y el Segundo Tribunal Ambiental autorizó paralizar Los Bronces por 10 días.",
+   "url": "https://www.adnradio.cl/2026/12/21/cinco-derrames-en-25-dias-la-cronologia-completa-de-la-crisis-ambiental-de-anglo-american-en-el-mapocho/",
+   "carrusel": true,
+   "orden_carrusel": 3,
+   "titulo_carrusel": "Cinco derrames en 25 días: la crisis ambiental de Anglo American en el Mapocho"
+  },
+  {
    "fecha": "2026-12-16",
    "tema": "Contratas",
    "medio": "El Clarín",
@@ -216,115 +238,29 @@
    "url": "https://www.elclarin.cl/2026/12/16/gobierno-registra-mas-de-tres-mil-no-renovaciones-de-contratas-el-69-de-los-afectados-evaluados-tenia-maxima-calificacion/",
    "titulo_carrusel": "Servicio Civil registra 3.079 no renovaciones de contrata; 69% de los evaluados tenía lista 1",
    "carrusel": true,
-   "orden_carrusel": 2
-  },
-  {
-   "fecha": "2026-12-15",
-   "tema": "Economía",
-   "medio": "Cooperativa",
-   "titulo": "Banco Central decidió subir la tasa de interés ante \"la mayor inflación proyectada\"",
-   "resumen": "La tasa pasa de 4,5% a 4,75%; el vicepresidente Alberto Naudon votó por un alza mayor.",
-   "url": "https://www.cooperativa.cl/noticias/economia/banco-central/tasa-de-interes/banco-central-decidio-subir-la-tasa-de-interes-ante-la-mayor-inflacion/2026-12-15/181202.html",
-   "titulo_carrusel": "Banco Central sube su tasa de interés de 4,5% a 4,75% por la mayor inflación",
-   "carrusel": true,
-   "orden_carrusel": 3
+   "orden_carrusel": 4
   },
   {
    "fecha": "2026-12-16",
    "tema": "Economía",
    "medio": "Banco Central",
    "titulo": "Banco Central publica el Informe de Política Monetaria (IPoM) de diciembre de 2026",
-   "resumen": "Proyecta una caída de 0,5% del PIB en 2026 y posterga a mediados de 2028 el regreso de la inflación a 3%.",
+   "resumen": "Sube la tasa de 4,5% a 4,75%, proyecta una caída de 0,5% del PIB en 2026 y posterga a mediados de 2028 el regreso de la inflación a 3%.",
    "url": "https://www.bcentral.cl/web/banco-central/contenido/-/detalle/prensa/nota-de-prensa/banco-central-publica-el-informe-de-politica-monetaria-ipom-de-diciembre-de-2026",
-   "titulo_carrusel": "Banco Central proyecta que la economía caerá 0,5% en 2026",
-   "carrusel": true,
-   "orden_carrusel": 4
-  },
-  {
-   "fecha": "2026-12-20",
-   "tema": "Contratas",
-   "medio": "Ovejero Noticias",
-   "titulo": "ANEF participa en tercera reunión de comisión que revisará las no renovaciones de contratas en el sector público",
-   "resumen": "Desde el 22 de diciembre se revisan los casos presentados por los gremios, agrupados por ministerio.",
-   "url": "https://www.ovejeronoticias.cl/2026/12/anef-participa-en-tercera-reunion-de-comision-que-revisara-las-no-renovaciones-de-contratas-en-el-sector-publico/",
-   "titulo_carrusel": "Comisión revisará desde el 22 dic los casos de no renovación, agrupados por ministerio",
+   "titulo_carrusel": "Banco Central sube su tasa a 4,75% y proyecta que la economía caerá 0,5% en 2026",
    "carrusel": true,
    "orden_carrusel": 5
   },
   {
-   "fecha": "2026-12-16",
-   "tema": "Gremios",
-   "medio": "BioBioChile",
-   "titulo": "Kast agradece a funcionarios de la salud y educación porque \"no tuvimos paros\" en 2026, pero sí hubo",
-   "resumen": "Confusam paró 48 horas en septiembre y el Colegio de Profesores el 24 de noviembre.",
-   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/16/kast-agradece-a-funcionarios-de-la-salud-y-educacion-porque-no-tuvimos-paros-en-2026-pero-si-hubo.shtml",
-   "titulo_carrusel": "Kast agradece que en 2026 \"no tuvimos paros\", pero Confusam y los profesores sí pararon",
-   "carrusel": true,
-   "orden_carrusel": 6
-  },
-  {
-   "fecha": "2026-12-16",
-   "tema": "Reajuste",
-   "medio": "El Desconcierto",
-   "titulo": "Comisión de Hacienda del Senado dio una mano al Gobierno y rechazó IFE para cesantes: así votaron sus miembros",
-   "resumen": "La indicación del Ejecutivo que elimina los IFE se aprobó 3 a 2 tras repetir la votación.",
-   "url": "https://eldesconcierto.cl/actualidad/comision-hacienda-del-senado-dio-una-mano-al-gobierno-y-rechazo-ife-cesantes-asi-votaron-sus-miembros-n5464954"
-  },
-  {
-   "fecha": "2026-12-16",
-   "tema": "Reajuste",
-   "medio": "The Clinic",
-   "titulo": "Con rechazo al IFE para cesantes: Senado despacha a tercer trámite proyecto de reajuste al sector público",
-   "resumen": "La reposición de los IFE fue declarada inadmisible por 15 votos a favor y 20 en contra; la Cámara vota el lunes 21.",
-   "url": "https://www.theclinic.cl/2026/12/16/con-rechazo-al-ife-para-cesantes-senado-despacha-a-tercer-tramite-proyecto-de-reajuste-al-sector-publico"
-  },
-  {
-   "fecha": "2026-12-17",
-   "tema": "Reajuste",
-   "medio": "Pauta",
-   "titulo": "\"Vamos a insistir\": FA buscará reincorporar IFE para cesantes al reajuste del sector público",
-   "resumen": "La bancada pidió al Presidente patrocinar los IFE antes de la votación del lunes 21 en la Cámara.",
-   "url": "https://www.pauta.cl/actualidad/2026/12/17/vamos-a-insistir-fa-buscara-reincorporar-ife-para-cesantes-al-reajuste-del-sector-publico.html"
-  },
-  {
-   "fecha": "2026-12-16",
-   "tema": "Empleo",
-   "medio": "El Desconcierto",
-   "titulo": "\"Certezas y no populismo\": Kast fortalece Chile Despega en medio del rechazo en comisión al IFE para cesantes",
-   "resumen": "Adelanta 27 proyectos habitacionales y licitará cien obras urbanas en enero, tres meses antes de lo previsto.",
-   "url": "https://eldesconcierto.cl/actualidad/certezas-y-no-populismo-kast-fortalece-chile-despega-medio-del-rechazo-comision-al-ife-cesantes-n5464990"
-  },
-  {
-   "fecha": "2026-12-15",
+   "fecha": "2026-12-14",
    "tema": "Mercado de capitales",
-   "medio": "The Clinic",
-   "titulo": "Reforma al mercado de capitales avanza en el Senado tras aprobación en Comisión de Hacienda",
-   "resumen": "Rumbo Colectivo estima que la reforma requeriría unos $1,12 billones en 2027.",
-   "url": "https://www.theclinic.cl/2026/12/15/reforma-al-mercado-de-capitales-avanza-en-el-senado-tras-aprobacion-en-comision-de-hacienda/"
-  },
-  {
-   "fecha": "2026-12-16",
-   "tema": "Educación",
-   "medio": "G5 Noticias",
-   "titulo": "Ocho temas trató el directorio nacional del Colegio de Profesores con el subsecretario de Educación, entre ellos la reducción docente y la fusión de cursos",
-   "resumen": "El gremio pidió aplicar el bono de retiro en vez de despidos y acelerar la Deuda Histórica, cuya postulación cierra el 31 dic.",
-   "url": "https://g5noticias.cl/2026/12/16/ocho-temas-trato-el-directorio-nacional-del-colegio-de-profesores-con-el-subsecretario-de-educacion-entre-ellos-la-reducacion-docente-y-la-fusion-de-cursos/"
-  },
-  {
-   "fecha": "2026-12-13",
-   "tema": "Encuestas",
-   "medio": "CNN Chile",
-   "titulo": "Cadem: Aprobación de Kast cae 7 puntos y llega a 22%, su nivel más bajo desde que asumió",
-   "resumen": "La desaprobación sube a 73%; 77% pide enfocarse en economía y empleo.",
-   "url": "https://www.cnnchile.com/pais/cadem-aprobacion-de-kast-cae-7-puntos-y-llega-a-22-su-nivel-mas-bajo-desde-que-asumio/"
-  },
-  {
-   "fecha": "2026-12-18",
-   "tema": "Gobierno",
-   "medio": "Cooperativa",
-   "titulo": "Diego Schalper y Guillermo Ramírez, nuevos ministros de Trabajo y Energía",
-   "resumen": "Schalper reemplaza a Tomás Rau en Trabajo y Ximena Rincón pasa a Economía; es el cuarto ajuste del gabinete.",
-   "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/diego-schalper-y-guillermo-ramirez-nuevos-ministros-de-trabajo-y-energia/2026-12-18/081954.html"
+   "medio": "Radar Diario",
+   "titulo": "Con lo que cuesta la reforma al mercado de capitales se podrían financiar hasta 230 mil empleos, advierte el OPES",
+   "resumen": "OPES estima un costo fiscal de más de $500 mil millones al año; el CFA ya había alertado del deterioro fiscal.",
+   "url": "https://radardiario.cl/reforma-mercado-de-capitales-costo-230-mil-empleos-opes/",
+   "carrusel": true,
+   "orden_carrusel": 6,
+   "titulo_carrusel": "OPES: con lo que cuesta la reforma al mercado de capitales se financiarían 230 mil empleos"
   },
   {
    "fecha": "2026-12-20",
@@ -335,28 +271,28 @@
    "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/20/schalper-abre-la-puerta-a-cambios-en-ley-de-40-horas-yo-no-estoy-cerrado-a-priori-a-nada.shtml"
   },
   {
-   "fecha": "2026-12-18",
-   "tema": "Reajuste",
-   "medio": "El Ciudadano",
-   "titulo": "Cientista político Danilo Herrera advierte que Gobierno está introduciendo significativas modificaciones tributarias en ley de reajuste al sector público",
-   "resumen": "Apunta a invariabilidad tributaria, impuesto a arriendos, contribuciones agrícolas y donaciones.",
-   "url": "https://www.elciudadano.com/chile/cientista-politico-danilo-herrera-advierte-que-gobierno-esta-introduciendo-significativas-modificaciones-tributarias-en-ley-de-reajuste-al-sector-publico/12/18/"
+   "fecha": "2026-12-16",
+   "tema": "Educación",
+   "medio": "G5 Noticias",
+   "titulo": "Ocho temas trató el directorio nacional del Colegio de Profesores con el subsecretario de Educación, entre ellos la reducción docente y la fusión de cursos",
+   "resumen": "El gremio pidió aplicar el bono de retiro en vez de despidos y acelerar la Deuda Histórica, cuya postulación cierra el 31 dic.",
+   "url": "https://g5noticias.cl/2026/12/16/ocho-temas-trato-el-directorio-nacional-del-colegio-de-profesores-con-el-subsecretario-de-educacion-entre-ellos-la-reducacion-docente-y-la-fusion-de-cursos/"
   },
   {
-   "fecha": "2026-12-14",
-   "tema": "Mercado de capitales",
-   "medio": "Radar Diario",
-   "titulo": "Con lo que cuesta la reforma al mercado de capitales se podrían financiar hasta 230 mil empleos, advierte el OPES",
-   "resumen": "OPES estima un costo fiscal de más de $500 mil millones al año; el CFA ya había alertado del deterioro fiscal.",
-   "url": "https://radardiario.cl/reforma-mercado-de-capitales-costo-230-mil-empleos-opes/"
+   "fecha": "2026-12-16",
+   "tema": "Empleo",
+   "medio": "El Desconcierto",
+   "titulo": "\"Certezas y no populismo\": Kast fortalece Chile Despega en medio del rechazo en comisión al IFE para cesantes",
+   "resumen": "Adelanta 27 proyectos habitacionales y licitará cien obras urbanas en enero, tres meses antes de lo previsto.",
+   "url": "https://eldesconcierto.cl/actualidad/certezas-y-no-populismo-kast-fortalece-chile-despega-medio-del-rechazo-comision-al-ife-cesantes-n5464990"
   },
   {
-   "fecha": "2026-12-21",
-   "tema": "Medio ambiente",
-   "medio": "ADN Radio",
-   "titulo": "Cinco derrames en 25 días: la cronología completa de la crisis ambiental de Anglo American en el Mapocho",
-   "resumen": "La SMA formuló cargos, uno de ellos gravísimo, y el Segundo Tribunal Ambiental autorizó paralizar Los Bronces por 10 días.",
-   "url": "https://www.adnradio.cl/2026/12/21/cinco-derrames-en-25-dias-la-cronologia-completa-de-la-crisis-ambiental-de-anglo-american-en-el-mapocho/"
+   "fecha": "2026-12-13",
+   "tema": "Encuestas",
+   "medio": "CNN Chile",
+   "titulo": "Cadem: Aprobación de Kast cae 7 puntos y llega a 22%, su nivel más bajo desde que asumió",
+   "resumen": "La desaprobación sube a 73%; 77% pide enfocarse en economía y empleo.",
+   "url": "https://www.cnnchile.com/pais/cadem-aprobacion-de-kast-cae-7-puntos-y-llega-a-22-su-nivel-mas-bajo-desde-que-asumio/"
   }
  ]
 }
