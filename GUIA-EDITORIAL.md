@@ -28,6 +28,11 @@ Esta guía la sigue la tarea automática de cada domingo, y sirve también para 
 ## Fuentes que se revisan cada semana
 
 - **Congreso:** senado.cl y camara.cl (tramitación, tabla de la semana, comisiones, plazos de indicaciones). Durante la discusión del Presupuesto, también la Comisión Especial Mixta y las subcomisiones.
+- **Seguimiento legislativo, revisión obligatoria cada semana** (pedido de Tomás, 21 dic 2026). Se revisan siempre estas tres portadas de noticias, buscando lo de los últimos 7 días:
+  - Senado: https://www.senado.cl/comunicaciones/noticias
+  - Cámara: https://www.camara.cl/prensa/prensa_cms.aspx (las notas quedan en `camara.cl/cms/AAAA/MM/DD/...`; los resúmenes semanales de Sala y comisiones salen los viernes)
+  - Diario Constitucional, sección Legislativo: https://www.diarioconstitucional.cl/legislativo (mociones nuevas, leyes publicadas e informes de la Corte Suprema)
+  Si una página no carga, se buscan sus notas por título o por dominio y se deja constancia en las dudas del aviso de revisión.
 - **Ejecutivo:** Hacienda y Dipres (Presupuesto, Informe de Finanzas Públicas, reajuste), Diario Oficial (leyes publicadas), SII (circulares).
 - **Datos:** INE (desempleo de la ENE, IPC; las fechas de publicación están en su calendario), Banco Central (Imacec, IPoM, reuniones de política monetaria, Encuesta de Expectativas Económicas).
 - **Encuestas:** Cadem (semanal) y Pulso Ciudadano, entre otras, siempre citando nombre y fecha.
