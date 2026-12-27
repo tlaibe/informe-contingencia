@@ -1,0 +1,320 @@
+{
+ "id": "2026-12-28",
+ "numero": 8,
+ "estado": "borrador",
+ "rango": "28 de diciembre de 2026 al 1 de enero de 2027",
+ "portada": {
+  "kicker": "Edición N° 8 · 28 de diciembre 2026 al 1 de enero 2027",
+  "bajada": "Lo que todo dirigente necesita saber para empezar la semana."
+ },
+ "resumen": {
+  "items": [
+   {
+    "cifra": "37–0",
+    "etiqueta": "votos en el Senado",
+    "titulo": "El reajuste ya es ley",
+    "texto": "El Senado aprobó el acuerdo de la comisión mixta por 37 votos a 0 y la Cámara por 133 a 1. No incluye IFE para cesantes, pero sí un bono por hijo. Es la Ley 21.866, publicada el 24 dic (The Clinic; Cooperativa)."
+   },
+   {
+    "cifra": "4%",
+    "etiqueta": "impuesto que se mantiene",
+    "titulo": "Senado frena la exención más cara",
+    "texto": "Rechazó eliminar el impuesto de 4% a los intereses de créditos con bancos extranjeros, que costaba $173.759 millones el primer año. La reforma al mercado de capitales ya es ley (The Clinic; Cámara, 22 dic)."
+   },
+   {
+    "cifra": "7",
+    "etiqueta": "resoluciones de la Cámara",
+    "titulo": "Los Bronces: el Congreso fiscaliza",
+    "texto": "La Cámara aprobó 7 resoluciones y creó una comisión investigadora por los derrames de Los Bronces. La SMA pidió extender por hasta 30 días la paralización de la mina (Cámara, 23 dic; The Clinic, 26 dic)."
+   }
+  ],
+  "cierre_titulo": "Lo clave de la semana",
+  "cierre": "El Congreso despachó el reajuste y la reforma al mercado de capitales. Esta semana vencen las contratas no renovadas y las mesas de revisión seguirán en enero."
+ },
+ "frentes": [
+  {
+   "id": "reajuste",
+   "frente": "Reajuste del sector público",
+   "pasos": "Pliego|Negociación|Acuerdo|Congreso|Ley",
+   "paso_actual": 5,
+   "en_que_va": "Lo nuevo de la semana: el reajuste ya es ley. El lunes 21 de diciembre la Cámara rechazó cinco cambios del Senado, entre ellos la eliminación de los IFE para cesantes, y el proyecto pasó a comisión mixta (Cámara, 24 dic). El Ejecutivo propuso reemplazar los IFE por un \"bono extraordinario de apoyo familiar\": $50.000 por cada niño o niña de hasta 16 años (18 con discapacidad mental) de hogares del 80% más vulnerable al 1 de diciembre de 2026, o $100.000 si en el hogar hay un adulto de 18 a 64 años que estuvo cesante entre junio y octubre de 2026 (Cámara, 24 dic). Llega a unos 2,9 millones de niños y adolescentes, frente a los 2,3 millones de la propuesta inicial (The Clinic, 22 dic). El martes 22 la Cámara aprobó el informe de la comisión mixta por 133 votos a 1 y el Senado por 37 votos a 0, con lo que el proyecto quedó despachado (BioBioChile y The Clinic, 22 dic). La Ley 21.866 se publicó en el Diario Oficial el jueves 24 de diciembre (Cooperativa, 25 dic). El ministro de Hacienda, Jorge Quiroz, dijo que el Gobierno no recurrirá al Tribunal Constitucional (The Clinic, 22 dic). La ley también prohíbe las casas de apuestas en línea no autorizadas desde su publicación, aporta hasta US$12 millones a TVN durante 2027 y permite aumentar, por resolución del Ministerio de Educación, la dotación de asistentes de la educación en los SLEP (Cámara, 24 dic; Cooperativa, 25 dic).",
+   "que_viene": "El bono por hijo se paga sin postular, por transferencia del IPS, en la primera quincena de enero, según la ministra de Desarrollo Social, María Jesús Wulf (Página 7, 22 dic).",
+   "que_hacer": "Revisar en la liquidación de diciembre que se aplique el reajuste desde el 1 de diciembre y avisar a los socios con hijos que el bono por hijo llega sin trámite en enero.",
+   "detalle": "El bono por hijo se acredita con el Registro Social de Hogares y otros registros. La cesantía del adulto se verifica con cotizaciones, boletas de honorarios y, en algunos casos, giros del Seguro de Cesantía. Los niños nacidos entre el 2 de diciembre de 2026 y el 15 de septiembre de 2027 también lo reciben, después de septiembre de 2027 (The Clinic, 22 dic). La prohibición de publicidad de apuestas en recintos deportivos y en la ropa de los deportistas rige tres meses después de la publicación (Cooperativa, 25 dic).",
+   "carrusel": {
+    "titulo": "Reajuste del Sector Público",
+    "etiqueta": "Ya es ley",
+    "color": "azul",
+    "texto": "Es la **Ley 21.866**, publicada el 24 dic. No trae IFE para cesantes: los reemplaza un **bono de $50.000 por hijo** ($100.000 si hubo cesantía en el hogar). Quiroz dijo que el Gobierno **no irá al TC**.",
+    "proximo": "pago del bono por hijo · 1ª quincena de enero"
+   }
+  },
+  {
+   "id": "contratas",
+   "frente": "Renovación de contratas 2027",
+   "pasos": "Circular de Hacienda|Notificaciones|Reconsideración|Revisión con asociaciones|Vencimiento 31 dic",
+   "paso_actual": 4,
+   "en_que_va": "Lo nuevo de la semana: el martes 22 de diciembre partió la segunda etapa de las mesas de reconsideración entre la ANEF y el Gobierno, con casos de educación presentados por Andime, Afaeb y la asociación de trabajadores del SLEP Magallanes. Se revisan las no renovaciones que, según las asociaciones, no tenían una fundamentación sólida. El equipo de Gobierno (Subsecretaría de Hacienda, Servicio Civil y Dipres) evalúa cada caso y emite una recomendación: la decisión de reincorporar o no queda en manos de cada jefe de servicio. Se fijó un cronograma, que no se hizo público, y la ANEF considera muy probable que las mesas sigan en enero de 2027 (ANEF, 23 dic). Después, la ANEF y asociaciones de funcionarios de Salud revisaron sus casos con el Gobierno bajo el mismo procedimiento (Ovejero Noticias, 26 dic). No se informaron cifras de casos revisados ni de reincorporaciones.",
+   "que_viene": "Las contratas no renovadas terminan el jueves 31 de diciembre. Las mesas de revisión continuarían en enero, sin fechas públicas (ANEF, 23 dic).",
+   "que_hacer": "Pedir por escrito a cada jefe de servicio su decisión sobre las recomendaciones de la mesa, y llevar registro de los casos que sigan pendientes después del 31 dic.",
+   "carrusel": {
+    "titulo": "Renovación de contratas 2027",
+    "etiqueta": "Vencimiento",
+    "color": "naranjo",
+    "texto": "Partió la **segunda etapa** de las mesas de revisión, con casos de **educación** y **salud**. El Gobierno solo **recomienda**: decide cada jefe de servicio. La ANEF prevé que las mesas sigan en **enero**.",
+    "proximo": "fin de las contratas no renovadas · jue 31 dic"
+   }
+  },
+  {
+   "id": "los-bronces",
+   "frente": "Crisis de Los Bronces en el río Mapocho",
+   "pasos": "Derrames|Medidas de la SMA|Fiscalización del Congreso|Sanciones y reparación",
+   "paso_actual": 3,
+   "en_que_va": "Lo nuevo de la semana: en una sesión especial con los ministros de Minería, Medio Ambiente, Salud, Agricultura y Segegob, la Cámara aprobó siete resoluciones sobre los derrames de Los Bronces (Anglo American Sur). Piden, entre otras cosas, mantener la paralización de la mina, garantizar agua potable y de riego a costa de la empresa, hacer efectivas las responsabilidades de la compañía y las responsabilidades políticas y administrativas de la ministra del Medio Ambiente, y apoyar a los agricultores afectados (Cámara, 23 dic). También aprobó crear una comisión investigadora, que se constituyó el miércoles 23 de diciembre y eligió como presidente al diputado Cristián Araya (Cámara, 24 dic). El sábado 26 la Superintendencia del Medio Ambiente (SMA) pidió al Segundo Tribunal Ambiental renovar por hasta 30 días corridos la paralización de la mina, que vence el lunes 28. El superintendente, Emanuel Ibarra, dijo que la empresa \"no ha dado las garantías suficientes\" (The Clinic, 26 dic).",
+   "que_viene": "La comisión investigadora sesiona el lunes 28 de diciembre a las 13:00 con los ministros del Interior, Medio Ambiente y Minería y el gobernador de la Región Metropolitana, y a las 16:00 con los ministros de Salud y Agricultura (Cámara, 24 dic). El Tribunal Ambiental debe resolver el pedido de la SMA.",
+   "que_hacer": "Gremios de salud, agricultura y medio ambiente (Seremi, SAG, SMA): reunir antecedentes sobre las cargas de trabajo y los riesgos de los funcionarios que atienden la emergencia, por si la comisión los invita a declarar.",
+   "carrusel": {
+    "titulo": "Crisis de Los Bronces en el Mapocho",
+    "etiqueta": "Fiscalización",
+    "color": "naranjo",
+    "texto": "La Cámara aprobó **7 resoluciones** y creó una **comisión investigadora**. La **SMA** pidió extender por **hasta 30 días** la paralización de la mina: dice que la empresa no ha dado garantías suficientes.",
+    "proximo": "comisión investigadora · lun 28 dic, 13:00"
+   }
+  },
+  {
+   "id": "jornada-40-horas",
+   "frente": "Ley de 40 horas",
+   "pasos": "Ley 21.561 (2023)|44 horas (2024)|42 horas (2026)|40 horas (2028)",
+   "paso_actual": 3,
+   "en_que_va": "Lo nuevo de la semana: el lunes 21 de diciembre, tras reunirse con la directiva de la CUT, el ministro del Trabajo, Diego Schalper, corrigió sus dichos de la semana anterior: \"Nosotros vamos a perseverar en el cronograma establecido por ley para que el año 2028 esté vigente la Ley de 40 horas\". Reconoció que usar la palabra \"revisar\" generó una interpretación equivocada. El presidente de la CUT, José Manuel Díaz, dijo: \"Nosotros somos totalmente contrarios a flexibilizar para crear empleo\" (Radio U. de Chile, 21 dic).",
+   "que_viene": "No se anunciaron nuevas reuniones ni proyectos del Gobierno sobre la jornada (Radio U. de Chile, 21 dic).",
+   "que_hacer": "Para los gremios regidos por el Código del Trabajo: pedir que el compromiso con el cronograma quede por escrito en la mesa con el ministro.",
+   "carrusel": {
+    "titulo": "Ley de 40 horas",
+    "etiqueta": "Sin cambios",
+    "color": "azul",
+    "texto": "Tras reunirse con la **CUT**, el ministro **Schalper** corrigió sus dichos: \"vamos a **perseverar en el cronograma** establecido por ley\" para llegar a **40 horas en 2028**. La CUT rechaza flexibilizar.",
+    "proximo": "sin nuevas reuniones anunciadas"
+   }
+  },
+  {
+   "id": "mk4",
+   "frente": "Reforma al mercado de capitales (MK4)",
+   "pasos": "Comisión de Hacienda de la Cámara|Sala de la Cámara|Senado|Ley",
+   "paso_actual": 4,
+   "en_que_va": "Lo nuevo de la semana: la reforma quedó despachada. El lunes 21 de diciembre el Senado la aprobó, pero rechazó la exención más cara: eliminar el impuesto adicional de 4% que pagan las empresas por los intereses de créditos con bancos extranjeros, que reducía la recaudación en $173.759 millones el primer año. Se rechazó con los votos de la oposición y de cinco senadores oficialistas; hubo 14 abstenciones y 4 votos a favor (The Clinic, 22 dic). El martes 22 la Cámara aprobó todos los cambios del Senado y despachó la ley (Cámara, 22 dic). Crea el Fondo Nacional para la Vivienda (Fonavi), con una capitalización de hasta US$2.000 millones y garantía estatal, y un Ahorro Voluntario para la Vivienda: el Estado bonifica con 3% el ahorro para el pie de 10% de un crédito, por una vez (Cámara, 22 dic; La Tercera, 22 dic). Se mantienen exenciones como la del IVA a las comisiones de los fondos (La Tercera, 22 dic).",
+   "que_viene": "Falta la promulgación y la publicación en el Diario Oficial. Los cambios tributarios rigen desde el primer día del tercer mes después de la publicación (La Tercera, 22 dic).",
+   "que_hacer": "Seguir el costo fiscal final de la ley: no se publicó una cifra actualizada tras el rechazo de la exención, y ese costo pesa en los próximos presupuestos del Estado."
+  },
+  {
+   "id": "deuda-historica",
+   "frente": "Postulación a la Deuda Histórica docente",
+   "pasos": "Ley 21.728|Postulación|Primera cuota|Segunda cuota",
+   "paso_actual": 2,
+   "en_que_va": "Sin novedades públicas esta semana. No se informó una ampliación del plazo de postulación.",
+   "que_viene": "Último plazo: la postulación cierra este jueves 31 de diciembre.",
+   "que_hacer": "Último aviso a los socios traspasados a los municipios en los 80 que aún no postulan."
+  },
+  {
+   "id": "slep-horas",
+   "frente": "Ajustes de dotación en los Servicios Locales de Educación (SLEP)",
+   "pasos": "Ajuste de dotaciones 2027|Plan Anual Local|Inicio del año escolar",
+   "paso_actual": 1,
+   "en_que_va": "Lo nuevo de la semana: docentes y asistentes de la educación protestaron frente al SLEP Santiago Centro por despidos. El presidente del Colegio de Profesores, Mario Aguilar, acusó que el SLEP despide \"más allá de lo que la propia ley impone\" y anunció que los equipos jurídicos del gremio estudian acciones judiciales (G5 Noticias, 23 dic). El SLEP Elqui prepara un plan de ajuste a seis años por exceso de docentes y asistentes, que comunicará formalmente en enero, sin cifra de afectados (El Día, 23 dic). La ley de reajuste permite aumentar, por resolución del Ministerio de Educación, la dotación de asistentes de la educación en los SLEP (Cámara, 24 dic).",
+   "que_viene": "El SLEP Elqui comunicará sus ajustes en enero (El Día, 23 dic). El Colegio de Profesores pidió una reunión con la dirección del SLEP Santiago Centro, sin fecha (G5 Noticias, 23 dic).",
+   "que_hacer": "Pedir a cada SLEP que informe si pedirá al Ministerio de Educación usar la nueva facultad para ampliar la dotación de asistentes antes de aplicar despidos."
+  },
+  {
+   "id": "sumarios",
+   "frente": "Plazos en los sumarios administrativos",
+   "pasos": "Ingreso de la moción|Comisión|Sala del Senado|Cámara|Ley",
+   "paso_actual": 1,
+   "en_que_va": "Nuevo frente: los senadores Renzo Trisotti, Miguel Ángel Becker, Rodolfo Carter, Sergio Gahona y Esteban Velásquez presentaron una moción que modifica el Estatuto Administrativo y el de los funcionarios municipales. Fija plazos para que el fiscal de un sumario designe al actuario e inicie la investigación, y crea un procedimiento para hacer efectiva su responsabilidad por demoras (Diario Constitucional, 20 dic).",
+   "que_viene": "Sin boletín ni fecha de discusión informados.",
+   "que_hacer": "Revisar la moción: plazos más cortos benefician a los funcionarios con sumarios eternos, pero conviene cuidar que no se recorte el derecho a defensa."
+  },
+  {
+   "id": "retiro-cesantes",
+   "frente": "Retiro de fondos previsionales para cesantes (PDG)",
+   "pasos": "Ingreso del proyecto|Comisión|Sala de la Cámara|Senado|Ley",
+   "paso_actual": 1,
+   "en_que_va": "Lo nuevo de la semana: el proyecto ya tiene boletín. El 21 de diciembre diputados encabezados por Roberto Arroyo ingresaron una reforma constitucional (boletín 19.011-07) que permitiría retiros mensuales de hasta tres sueldos mínimos a quienes hayan agotado el seguro de cesantía (Diario Constitucional, 26 dic).",
+   "que_viene": "Sin fecha de discusión en comisión.",
+   "que_hacer": "Evaluar con la organización la postura ante un nuevo retiro: alivia la cesantía hoy, pero reduce las pensiones futuras."
+  },
+  {
+   "id": "sala-cuna",
+   "frente": "Sala Cuna Universal",
+   "pasos": "Senado|Comisión de Trabajo|Comisión de Hacienda|Sala de la Cámara|Tercer trámite en el Senado|Tribunal Constitucional|Promulgación y Diario Oficial",
+   "paso_actual": 7,
+   "en_que_va": "Lo nuevo de la semana: el Tribunal Constitucional dio luz verde al proyecto, que queda listo para su promulgación (BioBioChile, 24 dic). El derecho se extiende por etapas: primero a trabajadoras del Código del Trabajo con hijos menores de dos años y a trabajadoras de casa particular; al resto de los trabajadores dependientes, incluido el sector público, a los cuatro años de publicada la ley (VLN Radio, 25 dic).",
+   "que_viene": "Falta la promulgación y la publicación en el Diario Oficial, sin fecha informada.",
+   "que_hacer": "Gremios del sector público: preparar la transición, porque el derecho general del sector llega recién a los cuatro años de publicada la ley."
+  },
+  {
+   "id": "pmg",
+   "frente": "Programa de Mejoramiento de la Gestión (PMG)",
+   "pasos": "Propuesta de la Dipres|Diálogo con gremios|Programa Marco 2027|Aplicación 2027",
+   "paso_actual": 2,
+   "en_que_va": "Sin novedades públicas por tercera semana.",
+   "que_viene": "No hay fechas informadas.",
+   "que_hacer": "Pedir a la ANEF o a la federación el estado de la propuesta antes de que parta 2027."
+  },
+  {
+   "id": "inteligencia-economica",
+   "frente": "Sistema de Inteligencia y Análisis Económico",
+   "pasos": "Cámara y Senado|Comisión Mixta|Salas de ambas cámaras|Ley",
+   "paso_actual": 2,
+   "en_que_va": "Sin novedades públicas por tercera semana en la Comisión Mixta.",
+   "que_viene": "No se informaron fechas de sesión.",
+   "que_hacer": "Asociaciones del SII, Aduanas y la UAF: seguir la tabla de la Comisión Mixta en enero."
+  }
+ ],
+ "economia": {
+  "titulo": "Los datos de la semana",
+  "indicadores": [
+   {
+    "pregunta": "¿Cuánto es el bono por hijo?",
+    "valor": "$50.000",
+    "semaforo": "verde",
+    "estado": "Pago en enero",
+    "texto": "Por niño de hasta 16 años; $100.000 si un adulto del hogar estuvo cesante. Sin postular.",
+    "fuente": "Cámara, Ley 21.866 (24 dic)"
+   },
+   {
+    "pregunta": "¿Cómo ve la gente al Gobierno?",
+    "valor": "21%",
+    "semaforo": "rojo",
+    "estado": "Aprobación más baja",
+    "texto": "Aprueba al Presidente Kast; 75% lo desaprueba, su nuevo máximo.",
+    "fuente": "Cadem, Plaza Pública (20 dic)"
+   },
+   {
+    "pregunta": "¿Seguirá parada Los Bronces?",
+    "valor": "30 días",
+    "semaforo": "amarillo",
+    "estado": "Pedido de la SMA",
+    "texto": "La SMA pidió extender la paralización: dice que la empresa no da garantías suficientes.",
+    "fuente": "SMA, vía The Clinic (26 dic)"
+   },
+   {
+    "pregunta": "¿Y quien ahorra para la casa?",
+    "valor": "3%",
+    "semaforo": "verde",
+    "estado": "Bono al ahorro",
+    "texto": "El Estado bonificará con 3% el ahorro para el pie de la vivienda, por una vez.",
+    "fuente": "Cámara, mercado de capitales (22 dic)"
+   }
+  ],
+  "sintesis": "El bono por hijo llega en enero y la reforma al mercado de capitales premia el ahorro para la vivienda. El miércoles 30 el INE publica el desempleo.",
+  "fuentes": "Cámara de Diputadas y Diputados (notas del 22 y 24 de diciembre), Cadem Plaza Pública (20 de diciembre, vía CNN Chile), Superintendencia del Medio Ambiente (26 de diciembre, vía The Clinic), Ministerio de Desarrollo Social (22 de diciembre, vía Página 7) y Duplos (27 de diciembre, fecha del próximo informe de empleo del INE)."
+ },
+ "noticias": [
+  {
+   "fecha": "2026-12-22",
+   "tema": "Reajuste",
+   "medio": "The Clinic",
+   "titulo": "Congreso despacha a ley reajuste del sector público tras acuerdo que incorpora aporte a TVN y bono de hasta $100 mil por hijo",
+   "resumen": "La comisión mixta reemplazó los IFE para cesantes por un bono por hijo; el Senado lo aprobó por 37 votos a 0.",
+   "url": "https://www.theclinic.cl/2026/12/22/congreso-despacha-a-ley-reajuste-del-sector-publico-tras-acuerdo-que-incorpora-aporte-a-tvn-y-bono-de-hasta-100-mil-por-hijo",
+   "titulo_carrusel": "Reajuste despachado a ley: sin IFE para cesantes y con bono de hasta $100 mil por hijo",
+   "carrusel": true,
+   "orden_carrusel": 1
+  },
+  {
+   "fecha": "2026-12-23",
+   "tema": "Contratas",
+   "medio": "ANEF",
+   "titulo": "ANEF y asociaciones se reúnen con gobierno para dar inicio a segunda etapa de mesas de reconsideración: se revisarán casos sin fundamentación sólida",
+   "resumen": "Parte la revisión de casos de educación; el Gobierno recomienda y cada jefe de servicio decide. Las mesas seguirían en enero.",
+   "url": "https://anef.cl/anef-y-asociaciones-se-reunen-con-gobierno-para-dar-inicio-a-segunda-etapa-de-mesas-de-reconsideracion-se-revisaran-casos-sin-fundamentacion-solida/",
+   "titulo_carrusel": "ANEF y Gobierno inician la segunda etapa de revisión de contratas no renovadas",
+   "carrusel": true,
+   "orden_carrusel": 2
+  },
+  {
+   "fecha": "2026-12-26",
+   "tema": "Medio ambiente",
+   "medio": "The Clinic",
+   "titulo": "SMA solicita autorización judicial para renovar la paralización del proyecto Los Bronces de Anglo American",
+   "resumen": "Pide hasta 30 días más porque la empresa \"no ha dado las garantías suficientes\"; la medida vigente vence el 28 dic.",
+   "url": "https://www.theclinic.cl/2026/12/26/sma-solicita-autorizacion-judicial-para-renovar-la-paralizacion-del-proyecto-los-bronces-de-anglo-american",
+   "titulo_carrusel": "SMA pide renovar por hasta 30 días la paralización de Los Bronces",
+   "carrusel": true,
+   "orden_carrusel": 3
+  },
+  {
+   "fecha": "2026-12-22",
+   "tema": "Mercado de capitales",
+   "medio": "La Tercera",
+   "titulo": "Gobierno aprueba en menos de cuatro meses reforma al mercado de capitales en el Congreso y empiezan a correr plazos para su implementación",
+   "resumen": "Crea el Fonavi, con hasta US$2.000 millones, y un bono de 3% al ahorro para el pie de la vivienda.",
+   "url": "https://www.latercera.com/pulso/noticia/gobierno-aprueba-en-menos-de-cuatro-meses-reforma-al-mercado-de-capitales-en-el-congreso-y-empiezan-a-correr-plazos-para-su-implementacion/",
+   "titulo_carrusel": "La reforma al mercado de capitales ya es ley y crea un fondo estatal para la vivienda",
+   "carrusel": true,
+   "orden_carrusel": 4
+  },
+  {
+   "fecha": "2026-12-24",
+   "tema": "Sala cuna",
+   "medio": "BioBioChile",
+   "titulo": "Sala Cuna Universal lista para ser ley: TC da luz verde y supera última etapa tras 8 años de trámite",
+   "resumen": "Queda lista para su promulgación; el sector público accede a los cuatro años de publicada la ley.",
+   "url": "https://biobiochile.cl/noticias/nacional/chile/2026/12/24/sala-cuna-universal-lista-para-ser-ley-tc-da-luz-verde-y-supera-ultima-etapa-tras-8-anos-de-tramite.shtml",
+   "titulo_carrusel": "Sala Cuna Universal supera el Tribunal Constitucional y queda lista para ser ley",
+   "carrusel": true,
+   "orden_carrusel": 5
+  },
+  {
+   "fecha": "2026-12-23",
+   "tema": "Educación",
+   "medio": "G5 Noticias",
+   "titulo": "Colegio de Profesores acusa arbitrariedad del SLEP Santiago Centro por despidos sobre el límite legal y anuncia acciones judiciales",
+   "resumen": "Docentes y asistentes protestaron frente al SLEP; el gremio estudia acciones legales.",
+   "url": "https://g5noticias.cl/2026/12/23/colegio-de-profesores-acusa-arbitrariedad-del-slep-santiago-centro-por-despidos-sobre-el-limite-legal-y-anuncia-acciones-judiciales/",
+   "titulo_carrusel": "Colegio de Profesores anuncia acciones judiciales por despidos en el SLEP Santiago Centro",
+   "carrusel": true,
+   "orden_carrusel": 6
+  },
+  {
+   "fecha": "2026-12-21",
+   "tema": "Trabajo",
+   "medio": "Radio U. de Chile",
+   "titulo": "Schalper compromete mantener cronograma de las 40 horas y CUT rechaza propuestas de flexibilización laboral",
+   "resumen": "El ministro corrigió sus dichos tras reunirse con la CUT: las 40 horas llegarán en 2028.",
+   "url": "https://radio.uchile.cl/2026/12/21/schalper-compromete-mantener-cronograma-de-las-40-horas-y-cut-rechaza-propuestas-de-flexibilizacion-laboral/"
+  },
+  {
+   "fecha": "2026-12-20",
+   "tema": "Encuestas",
+   "medio": "CNN Chile",
+   "titulo": "Cadem: Kast llega al 21% de aprobación y solo el 24% cree que el cambio de gabinete “marca un nuevo ciclo”",
+   "resumen": "La desaprobación sube a 75%, su máximo; 67% rechaza que parlamentarios en ejercicio asuman como ministros.",
+   "url": "https://www.cnnchile.com/pais/cadem-kast-llega-al-21-de-aprobacion-y-solo-el-24-cree-que-el-cambio-de-gabinete-marca-un-nuevo-ciclo/"
+  },
+  {
+   "fecha": "2026-12-25",
+   "tema": "Apuestas en línea",
+   "medio": "Cooperativa",
+   "titulo": "Casinos online ya son ilegales: fútbol tiene hasta marzo para terminar auspicios",
+   "resumen": "La Ley 21.866 prohíbe las plataformas no autorizadas y obliga a bancos y medios de pago a rechazar esas transacciones.",
+   "url": "https://www.cooperativa.cl/noticias/pais/juegos-de-azar/casinos-online-ya-son-ilegales-futbol-tiene-hasta-marzo-para-terminar/2026-12-25/123239.html"
+  },
+  {
+   "fecha": "2026-12-26",
+   "tema": "Previsión",
+   "medio": "Diario Constitucional",
+   "titulo": "Proponen retiro de fondos previsionales para cesantes de largo plazo",
+   "resumen": "Reforma constitucional (boletín 19.011-07) para retiros mensuales de hasta tres sueldos mínimos tras agotar el seguro de cesantía.",
+   "url": "https://www.diarioconstitucional.cl/legislativo/proponen-retiro-de-fondos-previsionales-para-cesantes-de-largo-plazo"
+  },
+  {
+   "fecha": "2026-12-20",
+   "tema": "Sumarios administrativos",
+   "medio": "Diario Constitucional",
+   "titulo": "Proponen plazos y responsabilidad para fiscales de sumarios administrativos",
+   "resumen": "Moción de cinco senadores que modifica el Estatuto Administrativo y el municipal para acotar demoras de los fiscales.",
+   "url": "https://www.diarioconstitucional.cl/legislativo/proponen-plazos-y-responsabilidad-para-fiscales-de-sumarios-administrativos"
+  }
+ ]
+}
