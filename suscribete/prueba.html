@@ -29,7 +29,7 @@ window.GFORM = {
     whatsapp: 'entry.334444731',
     organizacion: 'entry.352747317',
     cargo: 'entry.1180534546',
-    sector: '', // el formulario de Google aún no tiene esta pregunta: mientras esté vacío, el campo no se muestra
+    sector: 'entry.1557924178',
     region: 'entry.879589994',
     recibir: 'entry.1967569405',
     consentimiento: 'entry.714714282'
@@ -90,9 +90,9 @@ if (!window.GFORM.accion) location.replace(window.TALLY + location.search);
       <input id="correo" name="correo" type="email" autocomplete="email" placeholder="nombre@correo.cl" required>
     </div>
     <div class="campo">
-      <label for="whatsapp">WhatsApp</label>
+      <label for="whatsapp">WhatsApp <span class="req">*</span></label>
       <p class="ayuda">Para recibir el carrusel.</p>
-      <div class="tel"><span>+56</span><input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel-national" inputmode="tel" placeholder="9 1234 5678"></div>
+      <div class="tel"><span>+56</span><input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel-national" inputmode="tel" placeholder="9 1234 5678" required></div>
     </div>
     <div class="campo">
       <label for="organizacion">Organización</label>
@@ -186,8 +186,8 @@ if (!window.GFORM.accion) location.replace(window.TALLY + location.search);
     if (!nombre) return fallo('Escribe tu nombre y apellido.', form.elements.nombre);
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(correo)) return fallo('Revisa tu correo electrónico.', form.elements.correo);
     if (wsp.startsWith('56')) wsp = wsp.slice(2);
-    if ((recibir === 'Whatsapp' || recibir === 'Ambos') && wsp.length < 8) return fallo('Para recibirlo por WhatsApp, escribe tu número.', form.elements.whatsapp);
-    if (wsp && (wsp.length < 8 || wsp.length > 9)) return fallo('Revisa tu número de WhatsApp (9 dígitos).', form.elements.whatsapp);
+    if (!wsp) return fallo('Escribe tu número de WhatsApp: lo necesitamos para enviarte el Radar.', form.elements.whatsapp);
+    if (wsp.length !== 9 || wsp[0] !== '9') return fallo('Revisa tu número de WhatsApp: son 9 dígitos y empieza con 9.', form.elements.whatsapp);
     if (!val('consentimiento')) return fallo('Para suscribirte, debes aceptar el uso de tus datos.', form.elements.consentimiento);
 
     const datos = { nombre, correo, whatsapp: wsp ? '+56' + wsp : '', organizacion: val('organizacion'), cargo: val('cargo'), sector: val('sector'), region: val('region'), recibir, consentimiento: val('consentimiento') };
