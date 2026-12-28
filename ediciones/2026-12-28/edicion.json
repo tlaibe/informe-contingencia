@@ -63,22 +63,41 @@
     "color": "naranjo",
     "texto": "Partió la **segunda etapa** de las mesas de revisión, con casos de **educación** y **salud**. El Gobierno solo **recomienda**: decide cada jefe de servicio. La ANEF prevé que las mesas sigan en **enero**.",
     "proximo": "fin de las contratas no renovadas · jue 31 dic"
-   }
+   },
+   "detalle": "Datos del mismo informe del Servicio Civil (14 dic) que no habían salido en la edición anterior: de las 2.848 personas no renovadas en los 183 servicios con información completa, 57% son mujeres, cerca de 60% tiene entre 30 y 49 años y 13% tiene cinco años o más de antigüedad (ANEF, 15 dic)."
   },
   {
    "id": "los-bronces",
    "frente": "Crisis de Los Bronces en el río Mapocho",
    "pasos": "Derrames|Medidas de la SMA|Fiscalización del Congreso|Sanciones y reparación",
    "paso_actual": 3,
-   "en_que_va": "Lo nuevo de la semana: en una sesión especial con los ministros de Minería, Medio Ambiente, Salud, Agricultura y Segegob, la Cámara aprobó siete resoluciones sobre los derrames de Los Bronces (Anglo American Sur). Piden, entre otras cosas, mantener la paralización de la mina, garantizar agua potable y de riego a costa de la empresa, hacer efectivas las responsabilidades de la compañía y las responsabilidades políticas y administrativas de la ministra del Medio Ambiente, y apoyar a los agricultores afectados (Cámara, 23 dic). También aprobó crear una comisión investigadora, que se constituyó el miércoles 23 de diciembre y eligió como presidente al diputado Cristián Araya (Cámara, 24 dic). El sábado 26 la Superintendencia del Medio Ambiente (SMA) pidió al Segundo Tribunal Ambiental renovar por hasta 30 días corridos la paralización de la mina, que vence el lunes 28. El superintendente, Emanuel Ibarra, dijo que la empresa \"no ha dado las garantías suficientes\" (The Clinic, 26 dic).",
+   "en_que_va": "Lo nuevo de la semana: en una sesión especial con los ministros de Minería, Medio Ambiente, Salud, Agricultura y Segegob, la Cámara aprobó siete resoluciones sobre los derrames de Los Bronces (Anglo American Sur). Piden, entre otras cosas, mantener la paralización de la mina, garantizar agua potable y de riego a costa de la empresa, hacer efectivas las responsabilidades de la compañía y las responsabilidades políticas y administrativas de la ministra del Medio Ambiente, y apoyar a los agricultores afectados (Cámara, 23 dic). También aprobó crear una comisión investigadora, que se constituyó el miércoles 23 de diciembre y eligió como presidente al diputado Cristián Araya (Cámara, 24 dic). El sábado 26 la Superintendencia del Medio Ambiente (SMA) pidió al Segundo Tribunal Ambiental renovar por hasta 30 días corridos la paralización de la mina, que vence el lunes 28. El superintendente, Emanuel Ibarra, dijo que la empresa \"no ha dado las garantías suficientes\" (The Clinic, 26 dic). El sábado 26 el expresidente Gabriel Boric llamó al Presidente Kast para ofrecer colaboración y le entregó un documento firmado junto a diez exministros. Propone, entre otras medidas, convocar al Comité Nacional para la Gestión del Riesgo de Desastres, evaluar un estado de catástrofe, no recortar fondos a los organismos fiscalizadores, crear un fondo de mitigación y compensación para agricultores y vecinos afectados y exigir a Anglo American fianzas para las reparaciones (BioBioChile, 26 dic). Presidencia le reprochó no reconocer la falta de fiscalización durante su gobierno; el ministro de Minería, Daniel Mas, agradeció las propuestas y dijo que muchas \"ya estaban implementadas\" (El Desconcierto, 27 dic). Mas descartó por ahora el estado de catástrofe: \"aporta ciertos componentes de control territorial, pero no aporta la solución\", y dijo que la emergencia \"no está controlada, pero va evolucionando en un estado de mayor estabilidad\" (T13, 28 dic). También anunció que el Gobierno revisará el acuerdo entre Codelco y Anglo American para operar en conjunto las minas Andina y Los Bronces: \"Vamos a tener que revisar la situación de ese acuerdo\" (Emol, 27 dic).",
    "que_viene": "La comisión investigadora sesiona el lunes 28 de diciembre a las 13:00 con los ministros del Interior, Medio Ambiente y Minería y el gobernador de la Región Metropolitana, y a las 16:00 con los ministros de Salud y Agricultura (Cámara, 24 dic). El Tribunal Ambiental debe resolver el pedido de la SMA.",
-   "que_hacer": "Gremios de salud, agricultura y medio ambiente (Seremi, SAG, SMA): reunir antecedentes sobre las cargas de trabajo y los riesgos de los funcionarios que atienden la emergencia, por si la comisión los invita a declarar.",
+   "que_hacer": "Gremios de salud, agricultura y medio ambiente (Seremi, SAG, SMA, Sernageomin): reunir antecedentes sobre cargas de trabajo y riesgos de los funcionarios que atienden la emergencia, y pedir que no se recorten los presupuestos de fiscalización.",
    "carrusel": {
     "titulo": "Crisis de Los Bronces en el Mapocho",
     "etiqueta": "Fiscalización",
     "color": "naranjo",
-    "texto": "La Cámara aprobó **7 resoluciones** y creó una **comisión investigadora**. La **SMA** pidió extender por **hasta 30 días** la paralización de la mina: dice que la empresa no ha dado garantías suficientes.",
+    "texto": "La Cámara creó una **comisión investigadora** y la **SMA** pidió extender la paralización de la mina. El Gobierno **descartó el estado de catástrofe** que sugirió Boric y **revisará el acuerdo con Codelco**.",
     "proximo": "comisión investigadora · lun 28 dic, 13:00"
+   },
+   "detalle": "El Plan Minero Conjunto entre Codelco y Anglo American se anunció en septiembre de 2025 y quedó cerrado en junio de 2026. No fusiona la propiedad: coordina la extracción y reparte en partes iguales costos y producción. Proyecta 2,7 millones de toneladas adicionales de cobre fino entre 2030 y 2051 y al menos US$5.000 millones de valor adicional antes de impuestos, a repartir entre ambas empresas (Emol, 27 dic). Según el ministro Mas, el primer derrame fue de unos 5.000 m³ y el segundo de 55.000 m³ (T13, 28 dic)."
+  },
+  {
+   "id": "empleo-publico",
+   "frente": "Modernización del empleo público (Estatuto Administrativo)",
+   "pasos": "Comisión asesora|Informe final|Proyecto de ley|Congreso|Ley",
+   "paso_actual": 1,
+   "en_que_va": "Lo nuevo de la semana: la Comisión Asesora Ministerial para la Modernización del Empleo Público, que encabeza Hacienda con la Dipres como secretaría ejecutiva, extendió su trabajo hasta fines de enero. Sus 12 expertos deben proponer un nuevo régimen de empleo público que podría dar pie a una reforma al Estatuto Administrativo, vigente desde 1989. Seis subcomisiones tienen propuestas en revisión sobre ingreso, evaluación y metas de desempeño, movilidad, teletrabajo, uso de inteligencia artificial y asesores de gobierno. La comisión escuchó a 69 expositores y realizó 7 diálogos con 113 participantes (BioBioChile, 24 dic).",
+   "que_viene": "La comisión debe entregar su informe final a más tardar el 29 de enero de 2027 (BioBioChile, 24 dic).",
+   "que_hacer": "Pedir a la Dipres las propuestas de las subcomisiones antes del informe final y preparar una postura sobre ingreso, evaluación de desempeño y teletrabajo.",
+   "detalle": "Integran la comisión Heidi Berner, Matías Acevedo, Cristina Torres, Ramiro Mendoza, Jorge Rodríguez, Ernesto Silva, Fernando Claro, Enrique Rajevic, María Jaraquemada, Francisca Díaz del Río, María Francisca Yáñez y Enrique Paris Horvitz, que reemplazó a Macarena Lobos (BioBioChile, 24 dic).",
+   "carrusel": {
+    "titulo": "Reforma al empleo público",
+    "etiqueta": "Comisión asesora",
+    "color": "azul",
+    "texto": "La comisión de Hacienda que prepara un **nuevo Estatuto Administrativo** extendió su trabajo. Revisa propuestas sobre **ingreso**, **evaluación de desempeño**, **movilidad** y **teletrabajo**.",
+    "proximo": "informe final · hasta el 29 ene"
    }
   },
   {
@@ -88,14 +107,7 @@
    "paso_actual": 3,
    "en_que_va": "Lo nuevo de la semana: el lunes 21 de diciembre, tras reunirse con la directiva de la CUT, el ministro del Trabajo, Diego Schalper, corrigió sus dichos de la semana anterior: \"Nosotros vamos a perseverar en el cronograma establecido por ley para que el año 2028 esté vigente la Ley de 40 horas\". Reconoció que usar la palabra \"revisar\" generó una interpretación equivocada. El presidente de la CUT, José Manuel Díaz, dijo: \"Nosotros somos totalmente contrarios a flexibilizar para crear empleo\" (Radio U. de Chile, 21 dic).",
    "que_viene": "No se anunciaron nuevas reuniones ni proyectos del Gobierno sobre la jornada (Radio U. de Chile, 21 dic).",
-   "que_hacer": "Para los gremios regidos por el Código del Trabajo: pedir que el compromiso con el cronograma quede por escrito en la mesa con el ministro.",
-   "carrusel": {
-    "titulo": "Ley de 40 horas",
-    "etiqueta": "Sin cambios",
-    "color": "azul",
-    "texto": "Tras reunirse con la **CUT**, el ministro **Schalper** corrigió sus dichos: \"vamos a **perseverar en el cronograma** establecido por ley\" para llegar a **40 horas en 2028**. La CUT rechaza flexibilizar.",
-    "proximo": "sin nuevas reuniones anunciadas"
-   }
+   "que_hacer": "Para los gremios regidos por el Código del Trabajo: pedir que el compromiso con el cronograma quede por escrito en la mesa con el ministro."
   },
   {
    "id": "mk4",
@@ -275,6 +287,14 @@
    "titulo_carrusel": "Colegio de Profesores anuncia acciones judiciales por despidos en el SLEP Santiago Centro",
    "carrusel": true,
    "orden_carrusel": 6
+  },
+  {
+   "fecha": "2026-12-24",
+   "tema": "Empleo público",
+   "medio": "BioBioChile",
+   "titulo": "Comisión asesora para modernizar el empleo público extiende sus funciones hasta fines de enero",
+   "resumen": "Prepara propuestas para reformar el Estatuto Administrativo: ingreso, desempeño, movilidad y teletrabajo.",
+   "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/24/comision-asesora-para-modernizar-el-empleo-publico-extiende-sus-funciones-hasta-fines-de-enero.shtml"
   },
   {
    "fecha": "2026-12-21",
