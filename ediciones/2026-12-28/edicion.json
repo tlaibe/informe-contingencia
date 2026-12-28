@@ -29,7 +29,7 @@
    }
   ],
   "cierre_titulo": "Lo clave de la semana",
-  "cierre": "El Congreso despachó el reajuste y la reforma al mercado de capitales. Esta semana vencen las contratas no renovadas y las mesas de revisión seguirán en enero."
+  "cierre": "El Congreso despachó el reajuste y la reforma al mercado de capitales. Esta semana vencen las contratas no renovadas, y las mesas de revisión seguirán en enero."
  },
  "frentes": [
   {
@@ -57,14 +57,23 @@
    "en_que_va": "Lo nuevo de la semana: el martes 22 de diciembre partió la segunda etapa de las mesas de reconsideración entre la ANEF y el Gobierno, con casos de educación presentados por Andime, Afaeb y la asociación de trabajadores del SLEP Magallanes. Se revisan las no renovaciones que, según las asociaciones, no tenían una fundamentación sólida. El equipo de Gobierno (Subsecretaría de Hacienda, Servicio Civil y Dipres) evalúa cada caso y emite una recomendación: la decisión de reincorporar o no queda en manos de cada jefe de servicio. Se fijó un cronograma, que no se hizo público, y la ANEF considera muy probable que las mesas sigan en enero de 2027 (ANEF, 23 dic). Después, la ANEF y asociaciones de funcionarios de Salud revisaron sus casos con el Gobierno bajo el mismo procedimiento (Ovejero Noticias, 26 dic). No se informaron cifras de casos revisados ni de reincorporaciones.",
    "que_viene": "Las contratas no renovadas terminan el jueves 31 de diciembre. Las mesas de revisión continuarían en enero, sin fechas públicas (ANEF, 23 dic).",
    "que_hacer": "Pedir por escrito a cada jefe de servicio su decisión sobre las recomendaciones de la mesa, y llevar registro de los casos que sigan pendientes después del 31 dic.",
-   "carrusel": {
-    "titulo": "Renovación de contratas 2027",
-    "etiqueta": "Vencimiento",
-    "color": "naranjo",
-    "texto": "Partió la **segunda etapa** de las mesas de revisión, con casos de **educación** y **salud**. El Gobierno solo **recomienda**: decide cada jefe de servicio. La ANEF prevé que las mesas sigan en **enero**.",
-    "proximo": "fin de las contratas no renovadas · jue 31 dic"
-   },
    "detalle": "Datos del mismo informe del Servicio Civil (14 dic) que no habían salido en la edición anterior: de las 2.848 personas no renovadas en los 183 servicios con información completa, 57% son mujeres, cerca de 60% tiene entre 30 y 49 años y 13% tiene cinco años o más de antigüedad (ANEF, 15 dic)."
+  },
+  {
+   "id": "contrato-emergencia",
+   "frente": "Contrato de emergencia laboral",
+   "pasos": "Propuesta|Revisión del Ministerio del Trabajo|Proyecto de ley|Congreso|Ley",
+   "paso_actual": 2,
+   "en_que_va": "Nuevo frente: el miércoles 23 de diciembre el ministro del Trabajo, Diego Schalper, recibió de la Sofofa (Rosario Navarro) y de tres centrales sindicales, la CAT (Ricardo Maldonado), la CTCh (Claudio Sánchez) y la UNT (Abraham Armijo), una propuesta de \"contrato de emergencia\": una modalidad transitoria, con inicio y término fijados por ley según la tasa de desempleo, para abrir empleo formal a quienes están fuera del mercado laboral. Schalper dijo que la van a \"revisar con mucha detención\" (Ministerio del Trabajo, 23 dic). Según The Clinic, se activaría cuando el desempleo llegue a 10% y aplicaría a nuevas contrataciones de personas sin contrato en los 60 días previos, trabajadores informales o quienes buscan su primer empleo. La CUT expresó \"preocupación y rechazo\": advierte que crearía \"un sistema paralelo de relaciones laborales\" y cuestiona jornadas de hasta 45 horas semanales en ciertos períodos, la polifuncionalidad, los acuerdos individuales por sobre la negociación sindical y que no se paguen vacaciones proporcionales en contratos de menos de un año. Aun así, dijo estar dispuesta a participar en espacios de diálogo social (The Clinic, 24 dic).",
+   "que_viene": "El Ministerio del Trabajo revisará la propuesta, sin plazo informado. Si avanza, requeriría una ley especial (The Clinic, 24 dic).",
+   "que_hacer": "Para los gremios regidos por el Código del Trabajo: pedir el texto completo de la propuesta y fijar postura sobre jornada, vacaciones, fuero y cotizaciones antes de que el Gobierno decida si la patrocina.",
+   "carrusel": {
+    "titulo": "Contrato de emergencia laboral",
+    "etiqueta": "Propuesta",
+    "color": "azul",
+    "texto": "La **Sofofa** y tres centrales (**CAT**, **CTCh** y **UNT**) propusieron un **contrato de emergencia** que se activaría con **10% de desempleo**. Schalper lo **revisará**. La **CUT** lo rechaza: advierte jornadas de hasta **45 horas**.",
+    "proximo": "revisión del Ministerio del Trabajo · sin plazo"
+   }
   },
   {
    "id": "los-bronces",
@@ -311,6 +320,14 @@
    "titulo": "Schalper compromete mantener cronograma de las 40 horas y CUT rechaza propuestas de flexibilización laboral",
    "resumen": "El ministro corrigió sus dichos tras reunirse con la CUT: las 40 horas llegarán en 2028.",
    "url": "https://radio.uchile.cl/2026/12/21/schalper-compromete-mantener-cronograma-de-las-40-horas-y-cut-rechaza-propuestas-de-flexibilizacion-laboral/"
+  },
+  {
+   "fecha": "2026-12-24",
+   "tema": "Contrato de emergencia",
+   "medio": "The Clinic",
+   "titulo": "Dispar acogida a contrato de emergencia: ministro dice que lo revisará y CUT se opone",
+   "resumen": "Propuesta de la Sofofa con la CAT, la CTCh y la UNT; se activaría con 10% de desempleo. La CUT advierte un \"sistema paralelo\".",
+   "url": "https://www.theclinic.cl/2026/12/24/dispar-acogida-a-contrato-de-emergencia-ministro-dice-que-lo-revisara-y-cut-se-opone/"
   },
   {
    "fecha": "2026-12-27",
