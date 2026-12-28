@@ -16,16 +16,16 @@
     "texto": "El Senado aprobó el acuerdo de la comisión mixta por 37 votos a 0 y la Cámara por 133 a 1. No incluye IFE para cesantes, pero sí un bono por hijo. Es la Ley 21.866, publicada el 24 dic (The Clinic; Cooperativa)."
    },
    {
-    "cifra": "4%",
-    "etiqueta": "impuesto que se mantiene",
-    "titulo": "Senado frena la exención más cara",
-    "texto": "Rechazó eliminar el impuesto de 4% a los intereses de créditos con bancos extranjeros, que costaba $173.759 millones el primer año. La reforma al mercado de capitales ya es ley (The Clinic; Cámara, 22 dic)."
+    "cifra": "15%",
+    "etiqueta": "aprueba a Kast",
+    "titulo": "Criteria: nuevo mínimo del Presidente",
+    "texto": "La aprobación cayó de 19% a 15% y la desaprobación subió de 72% a 75%, sus peores cifras desde que asumió en marzo (Agenda Criteria, 24 dic)."
    },
    {
-    "cifra": "7",
-    "etiqueta": "resoluciones de la Cámara",
-    "titulo": "Los Bronces: el Congreso fiscaliza",
-    "texto": "La Cámara aprobó 7 resoluciones y creó una comisión investigadora por los derrames de Los Bronces. La SMA pidió extender por hasta 30 días la paralización de la mina (Cámara, 23 dic; The Clinic, 26 dic)."
+    "cifra": "92%",
+    "etiqueta": "desaprueba a Anglo American",
+    "titulo": "Mapocho: la empresa, la peor evaluada",
+    "texto": "80% culpa a Anglo American y 82% cree que ocultó información. Los mejor evaluados son Aguas Andinas (60%) y el gobernador Claudio Orrego (52%); la ministra Toledo, solo 11% (Cadem, 27 dic)."
    }
   ],
   "cierre_titulo": "Lo clave de la semana",
@@ -185,9 +185,9 @@
     "pregunta": "¿Cómo ve la gente al Gobierno?",
     "valor": "21%",
     "semaforo": "rojo",
-    "estado": "Aprobación más baja",
-    "texto": "Aprueba al Presidente Kast; 75% lo desaprueba, su nuevo máximo.",
-    "fuente": "Cadem, Plaza Pública (20 dic)"
+    "estado": "Sigue baja",
+    "texto": "Aprueba al Presidente Kast, igual que la semana anterior; 74% lo desaprueba.",
+    "fuente": "Cadem, Plaza Pública N° 710 (27 dic)"
    },
    {
     "pregunta": "¿Seguirá parada Los Bronces?",
@@ -207,7 +207,7 @@
    }
   ],
   "sintesis": "El bono por hijo llega en enero y la reforma al mercado de capitales premia el ahorro para la vivienda. El miércoles 30 el INE publica el desempleo.",
-  "fuentes": "Cámara de Diputadas y Diputados (notas del 22 y 24 de diciembre), Cadem Plaza Pública (20 de diciembre, vía CNN Chile), Superintendencia del Medio Ambiente (26 de diciembre, vía The Clinic), Ministerio de Desarrollo Social (22 de diciembre, vía Página 7) y Duplos (27 de diciembre, fecha del próximo informe de empleo del INE)."
+  "fuentes": "Cámara de Diputadas y Diputados (notas del 22 y 24 de diciembre), Cadem Plaza Pública N° 710 (27 de diciembre, vía BioBioChile), Superintendencia del Medio Ambiente (26 de diciembre, vía The Clinic), Ministerio de Desarrollo Social (22 de diciembre, vía Página 7) y Duplos (27 de diciembre, fecha del próximo informe de empleo del INE)."
  },
  "noticias": [
   {
@@ -285,12 +285,12 @@
    "url": "https://radio.uchile.cl/2026/12/21/schalper-compromete-mantener-cronograma-de-las-40-horas-y-cut-rechaza-propuestas-de-flexibilizacion-laboral/"
   },
   {
-   "fecha": "2026-12-20",
+   "fecha": "2026-12-27",
    "tema": "Encuestas",
-   "medio": "CNN Chile",
-   "titulo": "Cadem: Kast llega al 21% de aprobación y solo el 24% cree que el cambio de gabinete “marca un nuevo ciclo”",
-   "resumen": "La desaprobación sube a 75%, su máximo; 67% rechaza que parlamentarios en ejercicio asuman como ministros.",
-   "url": "https://www.cnnchile.com/pais/cadem-kast-llega-al-21-de-aprobacion-y-solo-el-24-cree-que-el-cambio-de-gabinete-marca-un-nuevo-ciclo/"
+   "medio": "BioBioChile",
+   "titulo": "Cadem: 76% cree que Gobierno reaccionó tarde a crisis del Mapocho y 90% apoya clausura de Los Bronces",
+   "resumen": "Kast se mantiene en 21% de aprobación; 92% desaprueba la actuación de Anglo American y 82% cree que ocultó información.",
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/27/cadem-76-cree-que-gobierno-reacciono-tarde-a-crisis-del-mapocho-y-90-apoya-clausura-de-los-bronces.shtml"
   },
   {
    "fecha": "2026-12-25",
