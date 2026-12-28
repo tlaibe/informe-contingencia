@@ -248,10 +248,7 @@
    "medio": "ANEF",
    "titulo": "ANEF y asociaciones se reúnen con gobierno para dar inicio a segunda etapa de mesas de reconsideración: se revisarán casos sin fundamentación sólida",
    "resumen": "Parte la revisión de casos de educación; el Gobierno recomienda y cada jefe de servicio decide. Las mesas seguirían en enero.",
-   "url": "https://anef.cl/anef-y-asociaciones-se-reunen-con-gobierno-para-dar-inicio-a-segunda-etapa-de-mesas-de-reconsideracion-se-revisaran-casos-sin-fundamentacion-solida/",
-   "titulo_carrusel": "ANEF y Gobierno inician la segunda etapa de revisión de contratas no renovadas",
-   "carrusel": true,
-   "orden_carrusel": 2
+   "url": "https://anef.cl/anef-y-asociaciones-se-reunen-con-gobierno-para-dar-inicio-a-segunda-etapa-de-mesas-de-reconsideracion-se-revisaran-casos-sin-fundamentacion-solida/"
   },
   {
    "fecha": "2026-12-26",
@@ -262,7 +259,7 @@
    "url": "https://www.theclinic.cl/2026/12/26/sma-solicita-autorizacion-judicial-para-renovar-la-paralizacion-del-proyecto-los-bronces-de-anglo-american",
    "titulo_carrusel": "SMA pide renovar por hasta 30 días la paralización de Los Bronces",
    "carrusel": true,
-   "orden_carrusel": 3
+   "orden_carrusel": 2
   },
   {
    "fecha": "2026-12-22",
@@ -273,7 +270,7 @@
    "url": "https://www.latercera.com/pulso/noticia/gobierno-aprueba-en-menos-de-cuatro-meses-reforma-al-mercado-de-capitales-en-el-congreso-y-empiezan-a-correr-plazos-para-su-implementacion/",
    "titulo_carrusel": "La reforma al mercado de capitales ya es ley y crea un fondo estatal para la vivienda",
    "carrusel": true,
-   "orden_carrusel": 4
+   "orden_carrusel": 3
   },
   {
    "fecha": "2026-12-24",
@@ -284,7 +281,7 @@
    "url": "https://biobiochile.cl/noticias/nacional/chile/2026/12/24/sala-cuna-universal-lista-para-ser-ley-tc-da-luz-verde-y-supera-ultima-etapa-tras-8-anos-de-tramite.shtml",
    "titulo_carrusel": "Sala Cuna Universal supera el Tribunal Constitucional y queda lista para ser ley",
    "carrusel": true,
-   "orden_carrusel": 5
+   "orden_carrusel": 4
   },
   {
    "fecha": "2026-12-23",
@@ -295,7 +292,7 @@
    "url": "https://g5noticias.cl/2026/12/23/colegio-de-profesores-acusa-arbitrariedad-del-slep-santiago-centro-por-despidos-sobre-el-limite-legal-y-anuncia-acciones-judiciales/",
    "titulo_carrusel": "Colegio de Profesores anuncia acciones judiciales por despidos en el SLEP Santiago Centro",
    "carrusel": true,
-   "orden_carrusel": 6
+   "orden_carrusel": 5
   },
   {
    "fecha": "2026-12-24",
@@ -359,7 +356,10 @@
    "medio": "Cooperativa",
    "titulo": "Casinos online ya son ilegales: fútbol tiene hasta marzo para terminar auspicios",
    "resumen": "La Ley 21.866 prohíbe las plataformas no autorizadas y obliga a bancos y medios de pago a rechazar esas transacciones.",
-   "url": "https://www.cooperativa.cl/noticias/pais/juegos-de-azar/casinos-online-ya-son-ilegales-futbol-tiene-hasta-marzo-para-terminar/2026-12-25/123239.html"
+   "url": "https://www.cooperativa.cl/noticias/pais/juegos-de-azar/casinos-online-ya-son-ilegales-futbol-tiene-hasta-marzo-para-terminar/2026-12-25/123239.html",
+   "carrusel": true,
+   "orden_carrusel": 6,
+   "titulo_carrusel": "Casas de apuestas en línea ya son ilegales: el fútbol tiene hasta marzo para dejar sus auspicios"
   },
   {
    "fecha": "2026-12-26",
