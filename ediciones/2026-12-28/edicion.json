@@ -85,19 +85,19 @@
   },
   {
    "id": "empleo-publico",
-   "frente": "Modernización del empleo público (Estatuto Administrativo)",
+   "frente": "Reforma al empleo público y a la estructura del Estado",
    "pasos": "Comisión asesora|Informe final|Proyecto de ley|Congreso|Ley",
    "paso_actual": 1,
-   "en_que_va": "Lo nuevo de la semana: la Comisión Asesora Ministerial para la Modernización del Empleo Público, que encabeza Hacienda con la Dipres como secretaría ejecutiva, extendió su trabajo hasta fines de enero. Sus 12 expertos deben proponer un nuevo régimen de empleo público que podría dar pie a una reforma al Estatuto Administrativo, vigente desde 1989. Seis subcomisiones tienen propuestas en revisión sobre ingreso, evaluación y metas de desempeño, movilidad, teletrabajo, uso de inteligencia artificial y asesores de gobierno. La comisión escuchó a 69 expositores y realizó 7 diálogos con 113 participantes (BioBioChile, 24 dic).",
-   "que_viene": "La comisión debe entregar su informe final a más tardar el 29 de enero de 2027 (BioBioChile, 24 dic).",
-   "que_hacer": "Pedir a la Dipres las propuestas de las subcomisiones antes del informe final y preparar una postura sobre ingreso, evaluación de desempeño y teletrabajo.",
+   "en_que_va": "Lo nuevo de la semana: la Comisión Asesora Ministerial para la Modernización del Empleo Público, que encabeza Hacienda con la Dipres como secretaría ejecutiva, extendió su trabajo hasta fines de enero. Sus 12 expertos deben proponer un nuevo régimen de empleo público que podría dar pie a una reforma al Estatuto Administrativo, vigente desde 1989. Seis subcomisiones tienen propuestas en revisión sobre ingreso, evaluación y metas de desempeño, movilidad, teletrabajo, uso de inteligencia artificial y asesores de gobierno. La comisión escuchó a 69 expositores y realizó 7 diálogos con 113 participantes (BioBioChile, 24 dic). En paralelo, la Comisión para la Nueva Arquitectura del Estado, que preside Bettina Horst (Libertad y Desarrollo) y que el Presidente Kast creó el 26 de agosto, tiene un primer borrador que propone pasar de 25 a 17 ministerios, sin contar los ministerios políticos. Obras Públicas, Transportes, Vivienda y Bienes Nacionales formarían un solo Ministerio de Infraestructura y Conectividad; Economía, Minería y Energía se unirían en Economía, y Desarrollo Social, Culturas y Deporte quedarían en un solo ministerio. Mujer, Medio Ambiente, Ciencia y Educación se mantienen. El borrador también plantea crear subsecretarías en reemplazo de los ministerios fusionados. La comisión aún lo afina (La Tercera, 28 dic).",
+   "que_viene": "La Comisión de Empleo Público debe entregar su informe final a más tardar el 29 de enero de 2027 (BioBioChile, 24 dic). La Comisión de Arquitectura del Estado entregaría su propuesta al Presidente en los primeros días de enero, y el Gobierno la enviaría al Congreso (La Tercera, 28 dic).",
+   "que_hacer": "Las asociaciones de los ministerios que se fusionarían (Obras Públicas, Transportes, Vivienda, Bienes Nacionales, Economía, Minería, Energía, Desarrollo Social, Culturas y Deporte) deben pedir que la propuesta diga qué pasa con las dotaciones, las plantas y las contratas. Además, conviene pedir a la Dipres las propuestas sobre ingreso, desempeño y teletrabajo antes del informe final.",
    "detalle": "Integran la comisión Heidi Berner, Matías Acevedo, Cristina Torres, Ramiro Mendoza, Jorge Rodríguez, Ernesto Silva, Fernando Claro, Enrique Rajevic, María Jaraquemada, Francisca Díaz del Río, María Francisca Yáñez y Enrique Paris Horvitz, que reemplazó a Macarena Lobos (BioBioChile, 24 dic).",
    "carrusel": {
     "titulo": "Reforma al empleo público",
-    "etiqueta": "Comisión asesora",
+    "etiqueta": "Comisiones",
     "color": "azul",
-    "texto": "La comisión de Hacienda que prepara un **nuevo Estatuto Administrativo** extendió su trabajo. Revisa propuestas sobre **ingreso**, **evaluación de desempeño**, **movilidad** y **teletrabajo**.",
-    "proximo": "informe final · hasta el 29 ene"
+    "texto": "La comisión del **nuevo Estatuto Administrativo** extendió su trabajo hasta fines de enero. Otra comisión, la de **arquitectura del Estado**, propone en un borrador bajar de **25 a 17 ministerios**.",
+    "proximo": "propuesta de ministerios · primeros días de enero"
    }
   },
   {
@@ -295,6 +295,14 @@
    "titulo": "Comisión asesora para modernizar el empleo público extiende sus funciones hasta fines de enero",
    "resumen": "Prepara propuestas para reformar el Estatuto Administrativo: ingreso, desempeño, movilidad y teletrabajo.",
    "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/24/comision-asesora-para-modernizar-el-empleo-publico-extiende-sus-funciones-hasta-fines-de-enero.shtml"
+  },
+  {
+   "fecha": "2026-12-28",
+   "tema": "Estructura del Estado",
+   "medio": "La Tercera",
+   "titulo": "De 25 a 17 ministerios: el borrador de la comisión para la nueva arquitectura del Estado",
+   "resumen": "Propone fusionar Obras Públicas, Transportes, Vivienda y Bienes Nacionales, y unir Economía, Minería y Energía.",
+   "url": "https://www.latercera.com/politica/noticia/de-25-a-17-ministerios-el-borrador-de-la-comision-para-la-nueva-arquitectura-del-estado/"
   },
   {
    "fecha": "2026-12-21",
