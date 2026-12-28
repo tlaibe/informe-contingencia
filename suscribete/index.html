@@ -21,17 +21,17 @@
   Mientras "accion" esté vacía, la página sigue llevando al formulario de Tally.
 */
 window.GFORM = {
-  accion: '',
+  accion: 'https://docs.google.com/forms/d/e/1FAIpQLSf7nJtFprMfmmPcga8x8kqNBps62EN-itNam9ypMozSwO7BWg/formResponse',
   campos: {
-    nombre: '',
-    correo: '',
-    whatsapp: '',
-    organizacion: '',
-    cargo: '',
-    sector: '',
-    region: '',
-    recibir: '',
-    consentimiento: ''
+    nombre: 'entry.276703210',
+    correo: 'entry.186476355',
+    whatsapp: 'entry.334444731',
+    organizacion: 'entry.352747317',
+    cargo: 'entry.1180534546',
+    sector: 'entry.1557924178',
+    region: 'entry.879589994',
+    recibir: 'entry.1967569405',
+    consentimiento: 'entry.714714282'
   }
 };
 window.TALLY = 'https://tally.so/r/RWzeRj';
@@ -89,9 +89,9 @@ if (!window.GFORM.accion) location.replace(window.TALLY + location.search);
       <input id="correo" name="correo" type="email" autocomplete="email" placeholder="nombre@correo.cl" required>
     </div>
     <div class="campo">
-      <label for="whatsapp">WhatsApp</label>
+      <label for="whatsapp">WhatsApp <span class="req">*</span></label>
       <p class="ayuda">Para recibir el carrusel.</p>
-      <div class="tel"><span>+56</span><input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel-national" inputmode="tel" placeholder="9 1234 5678"></div>
+      <div class="tel"><span>+56</span><input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel-national" inputmode="tel" placeholder="9 1234 5678" required></div>
     </div>
     <div class="campo">
       <label for="organizacion">Organización</label>
@@ -101,15 +101,15 @@ if (!window.GFORM.accion) location.replace(window.TALLY + location.search);
     <fieldset class="campo">
       <legend>Cargo</legend>
       <div class="opciones">
-        <label><input type="radio" name="cargo" value="Presidente(a)"> Presidente(a)</label>
-        <label><input type="radio" name="cargo" value="Secretario(a)"> Secretario(a)</label>
-        <label><input type="radio" name="cargo" value="Tesorero(a)"> Tesorero(a)</label>
-        <label><input type="radio" name="cargo" value="Director(a)"> Director(a)</label>
-        <label><input type="radio" name="cargo" value="Socio(a)"> Socio(a)</label>
+        <label><input type="radio" name="cargo" value="Presidente (a)"> Presidente(a)</label>
+        <label><input type="radio" name="cargo" value="Secretario (a)"> Secretario(a)</label>
+        <label><input type="radio" name="cargo" value="Tesorero (a)"> Tesorero(a)</label>
+        <label><input type="radio" name="cargo" value="Director (a)"> Director(a)</label>
+        <label><input type="radio" name="cargo" value="Socio (a)"> Socio(a)</label>
         <label><input type="radio" name="cargo" value="Otro"> Otro</label>
       </div>
     </fieldset>
-    <fieldset class="campo">
+    <fieldset class="campo" id="campo-sector">
       <legend>Sector</legend>
       <div class="opciones">
         <label><input type="radio" name="sector" value="Gobierno central"> Gobierno central</label>
@@ -125,29 +125,29 @@ if (!window.GFORM.accion) location.replace(window.TALLY + location.search);
       <label for="region">Región</label>
       <select id="region" name="region">
         <option value="">Elige tu región</option>
-        <option>Arica y Parinacota</option>
-        <option>Tarapacá</option>
-        <option>Antofagasta</option>
-        <option>Atacama</option>
-        <option>Coquimbo</option>
-        <option>Valparaíso</option>
-        <option>Metropolitana de Santiago</option>
-        <option>Libertador General Bernardo O'Higgins</option>
-        <option>Maule</option>
-        <option>Ñuble</option>
-        <option>Biobío</option>
-        <option>La Araucanía</option>
-        <option>Los Ríos</option>
-        <option>Los Lagos</option>
-        <option>Aysén del General Carlos Ibáñez del Campo</option>
-        <option>Magallanes y de la Antártica Chilena</option>
+        <option value="Arica y Parinacota">Arica y Parinacota</option>
+        <option value="Tarapacá">Tarapacá</option>
+        <option value="Antofagasta">Antofagasta</option>
+        <option value="Atacama">Atacama</option>
+        <option value="Coquimbo">Coquimbo</option>
+        <option value="Valparaíso">Valparaíso</option>
+        <option value="Metropolitana">Metropolitana de Santiago</option>
+        <option value="O'Higgins">Libertador General Bernardo O'Higgins</option>
+        <option value="Maule">Maule</option>
+        <option value="Ñuble">Ñuble</option>
+        <option value="Biobío">Biobío</option>
+        <option value="Araucanía">La Araucanía</option>
+        <option value="Los Ríos">Los Ríos</option>
+        <option value="Los Lagos">Los Lagos</option>
+        <option value="Aysén">Aysén del General Carlos Ibáñez del Campo</option>
+        <option value="Magallanes">Magallanes y de la Antártica Chilena</option>
       </select>
     </div>
     <fieldset class="campo">
       <legend>¿Cómo quieres recibirlo?</legend>
       <div class="opciones">
         <label><input type="radio" name="recibir" value="Correo"> Correo</label>
-        <label><input type="radio" name="recibir" value="WhatsApp"> WhatsApp</label>
+        <label><input type="radio" name="recibir" value="Whatsapp"> WhatsApp</label>
         <label><input type="radio" name="recibir" value="Ambos"> Ambos</label>
       </div>
     </fieldset>
@@ -174,6 +174,7 @@ if (!window.GFORM.accion) location.replace(window.TALLY + location.search);
   const err = document.getElementById('error');
   const btn = document.getElementById('enviar');
   const val = (n) => { const el = form.elements[n]; if (!el) return ''; if (el instanceof RadioNodeList) return el.value || ''; if (el.type === 'checkbox') return el.checked ? el.value : ''; return el.value.trim(); };
+  if (!G.campos.sector) document.getElementById('campo-sector').hidden = true;
   const fallo = (msg, foco) => { err.textContent = msg; err.hidden = false; if (foco) foco.focus(); };
 
   form.addEventListener('submit', async (e) => {
@@ -184,8 +185,8 @@ if (!window.GFORM.accion) location.replace(window.TALLY + location.search);
     if (!nombre) return fallo('Escribe tu nombre y apellido.', form.elements.nombre);
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(correo)) return fallo('Revisa tu correo electrónico.', form.elements.correo);
     if (wsp.startsWith('56')) wsp = wsp.slice(2);
-    if ((recibir === 'WhatsApp' || recibir === 'Ambos') && wsp.length < 8) return fallo('Para recibirlo por WhatsApp, escribe tu número.', form.elements.whatsapp);
-    if (wsp && (wsp.length < 8 || wsp.length > 9)) return fallo('Revisa tu número de WhatsApp (9 dígitos).', form.elements.whatsapp);
+    if (!wsp) return fallo('Escribe tu número de WhatsApp: lo necesitamos para enviarte el Radar.', form.elements.whatsapp);
+    if (wsp.length !== 9 || wsp[0] !== '9') return fallo('Revisa tu número de WhatsApp: son 9 dígitos y empieza con 9.', form.elements.whatsapp);
     if (!val('consentimiento')) return fallo('Para suscribirte, debes aceptar el uso de tus datos.', form.elements.consentimiento);
 
     const datos = { nombre, correo, whatsapp: wsp ? '+56' + wsp : '', organizacion: val('organizacion'), cargo: val('cargo'), sector: val('sector'), region: val('region'), recibir, consentimiento: val('consentimiento') };

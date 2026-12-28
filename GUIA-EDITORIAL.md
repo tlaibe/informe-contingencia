@@ -88,7 +88,7 @@ Cada corrección de fondo que hacen Tomás o Andrés a un borrador se anota aqu�
 ## Links útiles
 
 - Sitio: https://tlaibe.github.io/informe-contingencia/
-- Suscripción: `suscribete/` en el sitio (redirige al formulario de Tally https://tally.so/r/RWzeRj).
+- Suscripción: `suscribete/` en el sitio. Es un formulario propio que guarda las respuestas en un Google Form (desde el 28 dic 2026; antes redirigía a Tally, https://tally.so/r/RWzeRj). La dirección del Google Form y los números `entry.` de cada pregunta están al inicio de `suscribete/index.html`. Si se cambia una pregunta u opción en Google, hay que actualizarla también ahí, con el mismo texto exacto. El WhatsApp es obligatorio: sin él no se puede enviar el Radar.
 - Una edición: `https://tlaibe.github.io/informe-contingencia/?ed=AAAA-MM-DD`
 - Carrusel de una edición: `https://tlaibe.github.io/informe-contingencia/ediciones/AAAA-MM-DD/carrusel/`
 - Vista previa de las láminas sin exportar: `plantillas/carrusel.html?ed=AAAA-MM-DD`
