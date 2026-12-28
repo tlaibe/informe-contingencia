@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suscríbete al Radar Informativo · Ingeniería Institucional</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Recibe gratis cada lunes el Radar Informativo de Ingeniería Institucional.">
+<link rel="icon" href="../assets/logo-color.png">
+<link rel="stylesheet" href="../assets/fonts.css">
+<script data-goatcounter="https://radar-ii.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+/*
+  Conexión con Google Forms.
+  Las respuestas se envían a un formulario de Google y quedan en su hoja de respuestas.
+  - accion: la dirección del formulario terminada en /formResponse
+    (https://docs.google.com/forms/d/e/<ID>/formResponse).
+  - campos: el número "entry.XXXX" de cada pregunta, que se saca del
+    "enlace rellenado previamente" del formulario.
+  Los textos de las opciones (cargo, sector, región, cómo recibirlo y el consentimiento)
+  deben ser idénticos a los del formulario de Google.
+  Mientras "accion" esté vacía, la página sigue llevando al formulario de Tally.
+*/
+window.GFORM = {
+  accion: 'https://docs.google.com/forms/d/e/1FAIpQLSf7nJtFprMfmmPcga8x8kqNBps62EN-itNam9ypMozSwO7BWg/formResponse',
+  campos: {
+    nombre: 'entry.276703210',
+    correo: 'entry.186476355',
+    whatsapp: 'entry.334444731',
+    organizacion: 'entry.352747317',
+    cargo: 'entry.1180534546',
+    sector: '', // el formulario de Google aún no tiene esta pregunta: mientras esté vacío, el campo no se muestra
+    region: 'entry.879589994',
+    recibir: 'entry.1967569405',
+    consentimiento: 'entry.714714282'
+  }
+};
+window.TALLY = 'https://tally.so/r/RWzeRj';
+if (!window.GFORM.accion) location.replace(window.TALLY + location.search);
+</script>
+<style>
+  :root { --navy: #0B2D5E; --orange: #F15A0C; --orange-text: #C2410C; --muted: #5B6470; --bg: #F4F5F7; --line: #E1E5EB; --bad: #B42318; --ok: #1A7F4B; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--navy); font-family: 'Montserrat', system-ui, sans-serif; line-height: 1.45; }
+  main { max-width: 40rem; margin: 0 auto; padding: clamp(16px, 4vw, 40px); }
+  a { color: var(--orange-text); }
+  .hero { background: var(--navy); color: #fff; border-radius: 14px; padding: clamp(24px, 4vw, 36px); }
+  .hero img { height: 48px; width: auto; display: block; margin-bottom: 20px; }
+  .hero h1 { margin: 0; font-size: clamp(1.6rem, 5vw, 2.2rem); font-weight: 800; line-height: 1.1; }
+  .hero .rule { width: 3.5rem; height: 4px; background: var(--orange); border-radius: 2px; margin: 14px 0; }
+  .hero p { margin: 0; color: rgba(255,255,255,.88); }
+  form, .gracias { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: clamp(20px, 4vw, 32px); margin-top: 20px; display: grid; gap: 22px; }
+  .campo { display: grid; gap: 6px; border: 0; padding: 0; margin: 0; min-width: 0; }
+  .campo > label, .campo > legend { font-weight: 700; font-size: .95rem; padding: 0; }
+  .ayuda { color: var(--muted); font-size: .85rem; margin: -2px 0 2px; }
+  .req { color: var(--orange-text); }
+  input[type=text], input[type=email], input[type=tel], select { font: inherit; color: var(--navy); background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 11px 14px; width: 100%; }
+  input:focus, select:focus { outline: 2px solid var(--orange); outline-offset: 1px; border-color: var(--orange); }
+  .opciones { display: grid; gap: 8px; }
+  .opciones label, .campo > .check { display: flex; gap: 10px; align-items: flex-start; font-weight: 500; cursor: pointer; }
+  .opciones input, .check input { accent-color: var(--orange); width: 18px; height: 18px; margin: 2px 0 0; flex: none; }
+  .tel { display: flex; gap: 8px; }
+  .tel span { border: 1px solid var(--line); border-radius: 10px; padding: 11px 12px; background: var(--bg); font-weight: 600; }
+  .error { color: var(--bad); font-size: .85rem; font-weight: 600; }
+  button { font: inherit; font-weight: 700; background: var(--orange); color: #fff; border: 0; border-radius: 999px; padding: 13px 26px; cursor: pointer; justify-self: start; }
+  button:hover { background: var(--orange-text); }
+  button[disabled] { opacity: .6; cursor: wait; }
+  .gracias h2 { margin: 0; font-size: 1.4rem; }
+  .gracias p { margin: 0; }
+  .volver { display: inline-block; margin-top: 18px; font-weight: 700; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <img src="../assets/logo-blanco.png" alt="Ingeniería Institucional">
+    <h1>Suscríbete al Radar Informativo</h1>
+    <div class="rule"></div>
+    <p>Lo que todo dirigente necesita saber para empezar la semana. Llega gratis cada lunes: datos en fácil, resumen político, seguimiento legislativo y las noticias de la semana.</p>
+  </header>
+
+  <form id="form" novalidate>
+    <div class="campo">
+      <label for="nombre">Nombre y apellido <span class="req">*</span></label>
+      <input id="nombre" name="nombre" type="text" autocomplete="name" placeholder="Ej.: María González" required>
+    </div>
+    <div class="campo">
+      <label for="correo">Correo electrónico <span class="req">*</span></label>
+      <input id="correo" name="correo" type="email" autocomplete="email" placeholder="nombre@correo.cl" required>
+    </div>
+    <div class="campo">
+      <label for="whatsapp">WhatsApp</label>
+      <p class="ayuda">Para recibir el carrusel.</p>
+      <div class="tel"><span>+56</span><input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel-national" inputmode="tel" placeholder="9 1234 5678"></div>
+    </div>
+    <div class="campo">
+      <label for="organizacion">Organización</label>
+      <p class="ayuda">Asociación, sindicato, federación o gremio.</p>
+      <input id="organizacion" name="organizacion" type="text" autocomplete="organization">
+    </div>
+    <fieldset class="campo">
+      <legend>Cargo</legend>
+      <div class="opciones">
+        <label><input type="radio" name="cargo" value="Presidente (a)"> Presidente(a)</label>
+        <label><input type="radio" name="cargo" value="Secretario (a)"> Secretario(a)</label>
+        <label><input type="radio" name="cargo" value="Tesorero (a)"> Tesorero(a)</label>
+        <label><input type="radio" name="cargo" value="Director (a)"> Director(a)</label>
+        <label><input type="radio" name="cargo" value="Socio (a)"> Socio(a)</label>
+        <label><input type="radio" name="cargo" value="Otro"> Otro</label>
+      </div>
+    </fieldset>
+    <fieldset class="campo" id="campo-sector">
+      <legend>Sector</legend>
+      <div class="opciones">
+        <label><input type="radio" name="sector" value="Administración central"> Administración central</label>
+        <label><input type="radio" name="sector" value="Salud"> Salud</label>
+        <label><input type="radio" name="sector" value="Educación"> Educación</label>
+        <label><input type="radio" name="sector" value="Municipal"> Municipal</label>
+        <label><input type="radio" name="sector" value="Empresas del Estado"> Empresas del Estado</label>
+        <label><input type="radio" name="sector" value="Privado"> Privado</label>
+        <label><input type="radio" name="sector" value="Otro"> Otro</label>
+      </div>
+    </fieldset>
+    <div class="campo">
+      <label for="region">Región</label>
+      <select id="region" name="region">
+        <option value="">Elige tu región</option>
+        <option value="Arica y Parinacota">Arica y Parinacota</option>
+        <option value="Tarapacá">Tarapacá</option>
+        <option value="Antofagasta">Antofagasta</option>
+        <option value="Atacama">Atacama</option>
+        <option value="Coquimbo">Coquimbo</option>
+        <option value="Valparaíso">Valparaíso</option>
+        <option value="Metropolitana">Metropolitana de Santiago</option>
+        <option value="O'Higgins">Libertador General Bernardo O'Higgins</option>
+        <option value="Maule">Maule</option>
+        <option value="Ñuble">Ñuble</option>
+        <option value="Biobío">Biobío</option>
+        <option value="Araucanía">La Araucanía</option>
+        <option value="Los Ríos">Los Ríos</option>
+        <option value="Los Lagos">Los Lagos</option>
+        <option value="Aysén">Aysén del General Carlos Ibáñez del Campo</option>
+        <option value="Magallanes">Magallanes y de la Antártica Chilena</option>
+      </select>
+    </div>
+    <fieldset class="campo">
+      <legend>¿Cómo quieres recibirlo?</legend>
+      <div class="opciones">
+        <label><input type="radio" name="recibir" value="Correo"> Correo</label>
+        <label><input type="radio" name="recibir" value="Whatsapp"> WhatsApp</label>
+        <label><input type="radio" name="recibir" value="Ambos"> Ambos</label>
+      </div>
+    </fieldset>
+    <fieldset class="campo">
+      <legend>Consentimiento <span class="req">*</span></legend>
+      <label class="check"><input type="checkbox" name="consentimiento" id="consentimiento" value="Acepto que Ingeniería Institucional use mis datos solo para enviarme el Radar Informativo. Puedo darme de baja cuando quiera." required> Acepto que Ingeniería Institucional use mis datos solo para enviarme el Radar Informativo. Puedo darme de baja cuando quiera.</label>
+    </fieldset>
+    <p class="error" id="error" role="alert" hidden></p>
+    <button type="submit" id="enviar">Suscribirme</button>
+  </form>
+
+  <section class="gracias" id="gracias" hidden tabindex="-1">
+    <h2>¡Listo, ya estás inscrito(a)!</h2>
+    <p>Desde el próximo lunes recibirás el Radar Informativo. Mientras tanto, puedes leer la edición vigente.</p>
+    <a class="volver" href="../">Ir al Radar Informativo →</a>
+  </section>
+</main>
+
+<script>
+(function () {
+  const G = window.GFORM;
+  if (!G.accion) return;
+  const form = document.getElementById('form');
+  const err = document.getElementById('error');
+  const btn = document.getElementById('enviar');
+  const val = (n) => { const el = form.elements[n]; if (!el) return ''; if (el instanceof RadioNodeList) return el.value || ''; if (el.type === 'checkbox') return el.checked ? el.value : ''; return el.value.trim(); };
+  if (!G.campos.sector) document.getElementById('campo-sector').hidden = true;
+  const fallo = (msg, foco) => { err.textContent = msg; err.hidden = false; if (foco) foco.focus(); };
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    err.hidden = true;
+    const nombre = val('nombre'), correo = val('correo'), recibir = val('recibir');
+    let wsp = val('whatsapp').replace(/[^\d]/g, '');
+    if (!nombre) return fallo('Escribe tu nombre y apellido.', form.elements.nombre);
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(correo)) return fallo('Revisa tu correo electrónico.', form.elements.correo);
+    if (wsp.startsWith('56')) wsp = wsp.slice(2);
+    if ((recibir === 'Whatsapp' || recibir === 'Ambos') && wsp.length < 8) return fallo('Para recibirlo por WhatsApp, escribe tu número.', form.elements.whatsapp);
+    if (wsp && (wsp.length < 8 || wsp.length > 9)) return fallo('Revisa tu número de WhatsApp (9 dígitos).', form.elements.whatsapp);
+    if (!val('consentimiento')) return fallo('Para suscribirte, debes aceptar el uso de tus datos.', form.elements.consentimiento);
+
+    const datos = { nombre, correo, whatsapp: wsp ? '+56' + wsp : '', organizacion: val('organizacion'), cargo: val('cargo'), sector: val('sector'), region: val('region'), recibir, consentimiento: val('consentimiento') };
+    const cuerpo = new URLSearchParams();
+    Object.keys(G.campos).forEach((k) => { if (G.campos[k] && datos[k]) cuerpo.append(G.campos[k], datos[k]); });
+
+    btn.disabled = true; btn.textContent = 'Enviando…';
+    try {
+      // Google Forms no responde a sitios externos: el envío se hace "a ciegas" (no-cors).
+      await fetch(G.accion, { method: 'POST', mode: 'no-cors', body: cuerpo });
+      try { if (window.goatcounter && goatcounter.count) goatcounter.count({ path: 'suscripcion/enviada', title: 'Suscripción enviada', event: true }); } catch (x) {}
+      form.hidden = true;
+      const g = document.getElementById('gracias'); g.hidden = false; g.focus();
+    } catch (x) {
+      btn.disabled = false; btn.textContent = 'Suscribirme';
+      fallo('No pudimos enviar tus datos. Revisa tu conexión e inténtalo de nuevo.');
+    }
+  });
+})();
+</script>
+</body>
+</html>
