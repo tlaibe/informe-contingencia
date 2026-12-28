@@ -64,6 +64,7 @@ Como plantilla se usa la edición anterior: se copia su `edicion.json` y se actu
 5. Hacer commit y push a `main`. El borrador queda visible solo en `?ed=<lunes>`; la portada del sitio sigue mostrando la última edición publicada.
 6. Enviar el aviso de revisión, con el link del borrador, las 5 imágenes, un resumen de los cambios respecto de la semana anterior, la lista de lo que se mantuvo de la edición anterior y por qué, y las dudas o datos que no se pudieron confirmar.
 7. **Publicar solo con aprobación explícita:** cambiar `estado` a `"publicada"` en `edicion.json` y en `index.json`, y hacer commit y push. Desde ese momento la edición pasa a ser la vigente en la portada.
+8. **Al publicar, siempre queda el PDF del carrusel** (`ediciones/<lunes>/carrusel/radar-informativo-<lunes>.pdf`, pedido de Tomás, 28 dic 2026). El PDF es **solo del carrusel** (las 5 láminas), no del sitio completo. Si se cambió algo después de generar el carrusel, volver a correr el script antes de publicar para que PNG y PDF coincidan.
 
 ## Registro de correcciones
 
@@ -79,6 +80,10 @@ Cada corrección de fondo que hacen Tomás o Andrés a un borrador se anota aqu�
 - El sitio y las páginas del carrusel cuentan visitas con GoatCounter (sin cookies): https://radar-ii.goatcounter.com
 - Las descargas de láminas se registran como `descarga/AAAA-MM-DD/nombre-de-la-lámina`.
 - Para saber qué canal funciona mejor, se distribuye un link por canal agregando `?ref=`: por ejemplo `?ref=whatsapp`, `?ref=linkedin`, `?ref=correo`. En una edición específica: `?ed=AAAA-MM-DD&ref=whatsapp`.
+
+## Cambios al diseño del sitio
+
+- Si se modifica `assets/site.css`, `assets/site.js` o `assets/comun.js`, subir la versión `?v=` con que los carga `index.html`. Si no, los navegadores siguen usando la copia antigua y el sitio se ve o funciona mal (pasó el 28 dic 2026 con el botón de descarga).
 
 ## Links útiles
 
