@@ -53,8 +53,15 @@
   $('ic-borrador').hidden = ed.estado === 'publicada';
   $('ic-anterior').hidden = !(ed.estado === 'publicada' && vig && ed.id !== vig.id && !especial);
   const desc = $('ic-descarga');
-  desc.href = 'ediciones/' + ed.id + '/carrusel/';
+  const base = 'ediciones/' + ed.id + '/carrusel/';
+  $('ic-descarga-img').href = base;
+  const pdf = $('ic-descarga-pdf');
+  pdf.href = base + 'radar-informativo-' + ed.id + '.pdf';
+  pdf.setAttribute('data-goatcounter-click', 'descarga/' + ed.id + '/pdf');
   desc.hidden = false;
+  // Cierra el menú al elegir una opción o al hacer clic fuera.
+  desc.addEventListener('click', (e) => { if (e.target.closest('a')) desc.open = false; });
+  document.addEventListener('click', (e) => { if (!desc.contains(e.target)) desc.open = false; });
 
   if (especial) { edicionEspecial(ed); return; }
 

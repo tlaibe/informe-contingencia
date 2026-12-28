@@ -22,13 +22,21 @@ a { color: var(--orange-text); }
 .ic-title { font-size: clamp(2.2rem, 6vw, 3.6rem); font-weight: 800; line-height: 1.05; letter-spacing: -.02em; margin-top: 8px; position: relative; }
 .ic-rule { width: 4rem; height: 4px; background: var(--orange); border-radius: 2px; margin: 18px 0; }
 .ic-bajada { font-size: clamp(1.05rem, 2.4vw, 1.3rem); color: rgba(255,255,255,.88); max-width: 40rem; position: relative; }
-.ic-acciones { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; position: relative; }
+.ic-acciones { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 10px; margin-top: 20px; position: relative; }
 .ic-suscribe { display: inline-block; background: #fff; color: var(--navy); text-decoration: none; font-weight: 700; font-size: .9rem; border-radius: 999px; padding: 10px 18px; }
 .ic-suscribe:hover { background: #FFF4EE; }
 .ic-suscribe-foot { margin-top: 10px; background: var(--orange); color: #fff; }
 .ic-suscribe-foot:hover { background: var(--orange-text); }
 .ic-descarga { display: inline-block; background: var(--orange); color: #fff; text-decoration: none; font-weight: 700; font-size: .9rem; border-radius: 999px; padding: 10px 18px; position: relative; }
 .ic-descarga[hidden] { display: none; }
+.ic-descarga-menu { display: inline-block; vertical-align: top; }
+.ic-descarga-menu > summary { list-style: none; cursor: pointer; }
+.ic-descarga-menu > summary::-webkit-details-marker { display: none; }
+.ic-descarga-menu > summary::after { content: ""; display: inline-block; margin-left: 8px; border: 5px solid transparent; border-top-color: currentColor; border-bottom: 0; vertical-align: middle; transition: transform .15s; }
+.ic-descarga-menu[open] > summary::after { transform: rotate(180deg); }
+.ic-descarga-opciones { margin-top: 8px; min-width: 220px; background: #fff; border-radius: 12px; box-shadow: 0 8px 24px rgba(11,45,94,.18); padding: 6px; display: grid; }
+.ic-descarga-opciones a { color: var(--navy); text-decoration: none; font-weight: 600; font-size: .9rem; padding: 10px 12px; border-radius: 8px; }
+.ic-descarga-opciones a:hover, .ic-descarga-opciones a:focus { background: #FFF4EE; color: var(--orange-text); }
 .ic-borrador, .ic-anterior { margin-top: 16px; border-radius: var(--radius); padding: 12px 18px; font-weight: 600; font-size: .9rem; }
 .ic-borrador { background: #FFF4E5; color: var(--warn); border: 1px solid #F5C98A; }
 .ic-anterior { background: var(--panel); border: 1px solid var(--line); color: var(--muted); }

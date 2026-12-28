@@ -6,7 +6,7 @@ Esta guía la sigue la tarea automática de cada domingo, y sirve también para 
 
 - **Qué es:** informe semanal de Ingeniería Institucional para dirigentes sindicales y gremiales, nacionales y regionales, sobre todo del sector público.
 - **Bajada:** "Lo que todo dirigente necesita saber para empezar la semana."
-- **Formatos:** sitio web (este repositorio, con GitHub Pages) y carrusel de 5 imágenes (1080 × 1350).
+- **Formatos:** sitio web (este repositorio, con GitHub Pages) y carrusel de 5 imágenes (1080 × 1350), que también se descarga como un PDF con todas las láminas.
 - **Ciclo:** se prepara el domingo y queda listo a las 21:00 como **borrador**. Se publica cuando Tomás Laibe o Andrés Smith lo aprueban, y se distribuye el lunes a primera hora.
 - **Secciones, en este orden:**
   1. Datos en fácil (economía sobre todo, pero no solo: también otros datos duros de la semana)
@@ -59,7 +59,7 @@ Como plantilla se usa la edición anterior: se copia su `edicion.json` y se actu
 
 1. Leer la edición anterior completa y anotar qué se publicó. Luego investigar la semana con las fuentes de arriba: qué pasó, qué viene en los próximos 7 días y qué datos se publicaron. Quedarse solo con lo nuevo o lo que cambió.
 2. Crear `ediciones/<lunes>/edicion.json` con `estado: "borrador"` y agregarla a `ediciones/index.json` con el mismo estado.
-3. Generar el carrusel con `node scripts/generar-carrusel.js <lunes>`. Si el script avisa de desbordes, acortar los textos indicados y repetir hasta que no haya avisos.
+3. Generar el carrusel con `node scripts/generar-carrusel.js <lunes>`. El script deja los PNG, el PDF (`radar-informativo-<lunes>.pdf`) y la página de descarga. Si avisa de desbordes, acortar los textos indicados y repetir hasta que no haya avisos. Para rehacer solo el PDF de una edición ya publicada, sin tocar sus imágenes: `node scripts/generar-carrusel.js <id> --solo-pdf`.
 4. Revisar las imágenes generadas, mirándolas, antes de dar la edición por lista.
 5. Hacer commit y push a `main`. El borrador queda visible solo en `?ed=<lunes>`; la portada del sitio sigue mostrando la última edición publicada.
 6. Enviar el aviso de revisión, con el link del borrador, las 5 imágenes, un resumen de los cambios respecto de la semana anterior, la lista de lo que se mantuvo de la edición anterior y por qué, y las dudas o datos que no se pudieron confirmar.
