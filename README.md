@@ -21,7 +21,7 @@ Lo que todo dirigente necesita saber para empezar la semana: datos en fácil, re
 
 1. **Domingo, 21:00:** la tarea automática deja lista la edición nueva como borrador, con su carrusel, y avisa.
 2. **Revisión:** Tomás o Andrés revisan el borrador en `?ed=AAAA-MM-DD` y lo aprueban o piden cambios.
-3. **Publicación:** al aprobarlo, la edición pasa a `publicada` y se vuelve la vigente del sitio.
+3. **Publicación:** una vez aprobada, la edición pasa a `publicada` y se vuelve la vigente del sitio.
 4. **Lunes temprano:** se distribuyen el link del sitio y las imágenes.
 
 ## Generar el carrusel a mano
